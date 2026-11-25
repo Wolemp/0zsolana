@@ -1,0 +1,38 @@
+account,reason,token_balance,token_pct_supply,sample_tx,plain_sol_sends,distinct_recipients,plain_sol_receipts,distinct_senders
+imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH,"program account or program-derived address (pool / curve / vault), not a keypair wallet",41619135.705398,6.3053
+mP4tnNkwAtRLpSZG5CqcH3CVPJHgVw7XH3j6YRyayQP,"program account or program-derived address (pool / curve / vault), not a keypair wallet",1549997.099759,0.2348
+2ojv9BAiHUrvsm9gxDe7fJSzbNZSJcxZvf8dqmWGHG8S,CEX hot wallet (Binance),,,,,,,
+3TW4n3GhKHCTN9ZenJ2NEiz9mxT1bkrcepAMuPNM2Q7j,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,57,61,4,1
+3mjvZSUfYwibX2B5V7b1qgnUZr4SWzsmETbwnqtqNJwf,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,7,7,27,26
+4KXxiKLFE2UBQpQ58BMe7RMjvVyg39Xm9kJ73syPh6Zs,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,39,38,2,1
+5DS8Sx8VrE51DsMAeZLM9aXGk1fF7Tfu2BXi46kXGEjQ,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,50,56,2,1
+5SqEJWiqtrP3ztwKHebS5gV5dsVVo1q3ZAvSVJXff7ei,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,45,55,4,2
+5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9,CEX hot wallet (Binance),,,,,,,
+771zujoMQDHMGyBWu363HNHr3PPXbSkA7X5kiQBpPNSz,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,37,36,21,21
+7ozoNcVqgptbAUHjLR1vNHgEfKiE5aYufStEHzJhxKeG,program account or program-derived address,,,,,,,
+8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU,"high-frequency self-signing service wallet (>=1000 tx inside 24h), not used as a link",,,80,19,33,12,12
+8xnDNGprmKYCC5g9nUmNLDappY4jcuCiTrUWYhfxhJke,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,28,27,1,1
+9E4ji2JGG5rfPYBATKUaDew8NMHyxKpA9xiATrcQrSA8,program account or program-derived address,,,,,,,
+9eDvAaedeFPLNQbgZMbWizRAWULgd6frSLaytVf2zUTt,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,73,125,2,1
+A77HErqtfN1hLLpvZ9pCtu66FEtM8BveoaKbbMoZ4RiR,CEX hot wallet (Bitget),,,,,,,
+ALpUXHw8v739Dkt4oS8sjew1V8ymm7Bb7UKpJ6S4VAb7,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,7,7,73,73
+AMrWYhuEETZDBEwbajGuxHXH3nZHDNk99nYwpb3hDzrU,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,44,42,2,1
+ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ,CEX hot wallet (MEXC),,,,,,,
+B2tXnksbKvet1VL8NLXYbtFbgW7D7LvG2AdJ1nehGbdd,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,54,45,13,13
+BTLG71P7eH7hxT4MMv1DUaSkH6G2aYp7hRKqocjeYrSy,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,48,57,5,2
+BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6,CEX hot wallet (KuCoin),,,,,,,
+BrGihgGjCmpu2p96rou6GQj3sQpwgeud937jf4RvZP9G,"high-frequency self-signing service wallet (>=1000 tx inside 24h), not used as a link",,,80,0,0,0,0
+DuX1wcoQrJ6XypxLNq3GRrmHFAAMgCqAKbzboabyCtzB,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,1,1,68,68
+Efro8JBq5qLdr1BM7xEQ3uBMPuL44wXv5fkMWd1wbPgn,program account or program-derived address,,,,,,,
+EgcZBA1Dy2QLVkhQMwLrH2BX4RxaooiSMz6Q5z2Up5EW,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,26,20,4,3
+Evamno6in8wQGBKUnVbu3FQV5eNwn2ttE5456yDbnodR,program account or program-derived address,,,,,,,
+F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe,"high-frequency self-signing service wallet (>=1000 tx inside 24h), not used as a link",,,80,17,17,0,0
+FTX71y5HDqzrLWytu82DVe7ixZWnAXfTnhQ9RZdbBY3G,program account or program-derived address,,,,,,,
+FncazAs6omJJjtLVzquzT9KoyXn6tFixr9kGjr42ktLj,"high-frequency self-signing service wallet (>=1000 tx inside 24h), not used as a link",,,80,0,0,0,0
+G5GFpTfMFPU31nmXzu5C7198RqXiVC49ToUA1h5pGyph,"high-frequency self-signing service wallet (>=1000 tx inside 24h), not used as a link",,,80,0,0,0,0
+G9X7F4JzLzbSGMCndiBdWNi5YzZZakmtkdwq7xS3Q3FE,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,24,20,43,43
+GB7SkZMTwZVZxdXfrsPpQFNqEWV88fK5jwQHsPKJU28G,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,60,56,4,3
+HBQ2TC2gmX9qeNuCsY9gRTk9hiZLRZaKhvHGj2ZbVoWB,"high-frequency self-signing service wallet (>=1000 tx inside 24h), not used as a link",,,80,0,0,0,0
+J1BDJEdvTmmcjeTMVTHLPaaNvuQ3mdxeuWEM1YyMksLy,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,57,56,0,0
+ZfctMHBkZNTqeYGE47ekxtydgXgpo9xKJCAasjaCLTU,program account or program-derived address,,,80,0,0,0,0
+iGdFcQoyR2MwbXMHQskhmNsqddZ6rinsipHc4TNSdwu,"exchange-like wallet by behaviour (plain SOL sends/receipts to many distinct counterparties in an 80-tx sample), not used as a link",,,80,58,40,22,21
