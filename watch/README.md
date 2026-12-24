@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 03:41:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 03:42:14 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:14:02　4jssi7DHT4wCNYyu23B4QXS94W7JoVGmaNfubdQspump　creator [HkyphPf8…Vd9U6](https://solscan.io/account/HkyphPf8SH68pKmKUAS9jbe4wwG4re9ao8iExvpVd9U6)　[署名](https://solscan.io/tx/4wPFHgiNZ3Hk2odFVUUvR5xodqXYsDX1E6G7Q22GaPVhHK2L8bCGNvwvR1CnHoTJEDa2tWiRgzXHQtTgGoUhtrkN)
+- 2026-12-25T00:13:54　4FhD9uS8EQJdodF8xG1RK9qSASAUgb6J2wfwL1Sppump　creator [okUSDPgJ…kSh49](https://solscan.io/account/okUSDPgJdhRgpVmpT3jh95TjFXpeGshDQmDj4ckSh49)　[署名](https://solscan.io/tx/4sKCGoPvLp3fZFLj7PVDSm3BaYFvf15PBvW4j5H5wVqPnst7aGo7dta7PXNbJwivUhXsxrFRfeg744WGE2aKNqLo)
+- 2026-12-25T00:13:53　B73tGxidHiChsggzGyW6GzW2uuDjgtz5xCgxgNchpump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/CP7MEye3bLLpV6xrevTi7PGp1U9J3BSzvTBWDv7Qtf59zfuL1MWr3Y5rgkqcssZC7QFKt6KARYuPd6oxaZNsTBz)
 - 2026-12-25T00:13:51　FbNX8kPUR3Fg9og3pv4qgNLNrx24q6uioNUgk9Upump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/EP4fh2v5B6cxHqov6TgAFi8xCTQUhKEFuKKiKSB1Ppcvxr8dM51U1kGpXYixj1rW4Tt6zj1Fsp7HqhRVTUWnA7h)
 - 2026-12-25T00:13:51　DZioqmzorT9zxV8QZWb7YtJLfu7AoEmY5vyLs3Fppump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/3cw6zkSzsMntxxmfxfHWdMUDNBQej2u66ZfTSz7STDLuTh73yhgxdm7R5q6Gkogd1wxDgfQbTsakg22zzrPKEZuH)
 - 2026-12-25T00:13:47　DCjhZ33gyPuKc5KVCYdGRxFxYvcPCK9jDwVfCYnWpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/4PyHnhwf36PVvQmMgyZMh9GW6yaAMHt4zUi9smCdzryZ8sJPBEwYmtMe9mirqQuZRYQDZGs4WAEJRWVbUYyWJQhC)
