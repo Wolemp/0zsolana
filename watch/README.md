@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-24 23:14:30 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-24 23:15:08 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -9,7 +9,7 @@
 |対象|署名した件数|SOL純増減|USDC|USDT|ZReaL|nSAI|
 |---|---:|---:|---:|---:|---:|---:|
 |[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|11|7.838743009|-0.08763|0|19589.818142|0|
-|[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|1|5.646310143|0|0.0002|239.06643|465244.124343|
+|[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|1|5.646310143|0|0.0002|551.69153|465244.124343|
 
 ## 発行者とCAの検証
 
