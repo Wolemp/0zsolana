@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 21:16:16 より後、**2026-12-24 21:16:16 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 21:17:09 より後、**2026-12-24 21:17:09 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,6 +21,7 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|21:17:03|ChxczxSf…2iiVm|あり|SOL -0.620005116|[取引](https://solscan.io/tx/3V5gkKPqaiVtZLBjtMrurAsk4YS2CRYppWALgJ9QYh2xBL664GcNCt81ToMMTekeYBUxweM6eG99ZHdeFd7NS5oG)|
 |21:16:13|ChxczxSf…2iiVm|あり|SOL 0.663918663 / ZReaL -20598.489375|[取引](https://solscan.io/tx/oy3euTR2dgTcYMVYP2oRF9UsuQZr9CxN6mnxkxPwqf37j1McNV197yvCgGxPSeVZwQ3WXPxo5kJdbFAp2LdKro6)|
 |21:15:08|32tRbPR3…XYrSb|あり|SOL 0.218011216 / 別トークン残高変動|[取引](https://solscan.io/tx/2hqhYyUjDdc4gDxcKoJUd5DWWFHFZ1psxhGschdbJsxpRMCsu8CTFq52kvX9gNTQ8oXWphvEjJPBhaQ4X86mGj1j)|
 |21:07:01|8psNvWTr…aVRtf|なし|ZReaL 0.000031|[取引](https://solscan.io/tx/4cTQ7hBaHFfosWK5WVTrFkJSg71H262x7FYkxhPAtE9gTwVAdZwuq5foWQ7sy9SbRrrJKeF1DHckuxMLXNtLR15C)|
@@ -46,7 +47,7 @@
 
 ## 追加で追跡した送金先
 
-新たに追跡条件を満たした送金先なし。
+- 第1層　ChxczxSf…2iiVm → [CpEuG8PEk4Bn5rPJJZG2odeyvLJqPTUcdsBL1mxrBhNt](https://solscan.io/account/CpEuG8PEk4Bn5rPJJZG2odeyvLJqPTUcdsBL1mxrBhNt)　[取引](https://solscan.io/tx/3V5gkKPqaiVtZLBjtMrurAsk4YS2CRYppWALgJ9QYh2xBL664GcNCt81ToMMTekeYBUxweM6eG99ZHdeFd7NS5oG)
 
 ## 7日間のZReaL純増減（絶対値上位10件）
 
@@ -68,4 +69,4 @@
 - 重点31アドレスと元のZReaLミント等をWebSocketで購読。主要2件は約30秒おき、他の重点先も定期的に署名照会。過去分は19:09の調査を使用。追加175件は主にZReaLの動きに限定。
 - 19:09以降の署名付き送金から最大3層まで。単純なSOL送金は0.001 SOL以上、USDC・USDT・ZReaLは各1単位以上。高頻度の集約口座、交換経路等は追跡を制限。共通の取引先や類似アドレスは本人の証明にならない。
 - 取得できた成功取引を集計。署名単位で重複を除き、アドレスごとに記録。通知遅延、接続断、非標準口座、複合命令による漏れがあり得る。別銘柄の名称や画像だけで認定しない。
-- 重点先等の最終署名照会は31件。処理待ち0件、照会等のエラー6件、高頻度で追跡を見送った送金先0件、追跡上限による見送り0件。
+- 重点先等の最終署名照会は32件。処理待ち0件、照会等のエラー6件、高頻度で追跡を見送った送金先0件、追跡上限による見送り0件。
