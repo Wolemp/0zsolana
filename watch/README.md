@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:47:31 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:48:18 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:16:00　JDPvyPfMNbN8vtyqpZdt9SkG62F4wXd8eAXyZCwUpump　creator [E1cQdYZU…Egn53](https://solscan.io/account/E1cQdYZUdZ5NefETnXdNRfZUvyXeiKuEVDQFdQxEgn53)　[署名](https://solscan.io/tx/2bFJ2r8ro2ePGDYSV4mmjKABdpDAYtgGHRh6v6gjaPpjaKZYuE8J93JDtKzCKrUJ17RnRjWJG4PeGM2UeXspX5f1)
+- 2026-12-25T01:15:59　EH1paVpEtKc3avSrNDFnrnX4QVFo3T42NexuGWJcpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/wNLwgM2hz9byMHisz8xnr1rko6yTXsEw1W9QbxN37bhwdMx8f2rKrTHhvVKGRdRuwDCk6WkhYatX4r6Amw4XeCz)
+- 2026-12-25T01:15:56　HRrkrV4U9r3QzShAZVsi2VPv4HsZR7CRs2AYuUjepump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/5Jau3zhkMa2QYsb9fsQMmxRze1CK22gNAnaXcBMSvkANLsJpvwKWJ6jqm6dfWP3bo5cFZE3Bh18fBGAPgtXz7SED)
 - 2026-12-25T01:15:44　AUeK2VKZHoVmr91XAjnetRnFREY6veACTqY7XLy4pump　creator [ANyJeyjN…2ssu9](https://solscan.io/account/ANyJeyjNtUFBenVGBoH4x7jJ1UaQupa5PrkLXFJ2ssu9)　[署名](https://solscan.io/tx/YyQL3yyi4B8K53tdFJRaZyc638mDYJwfGXffWNYZK5hFbbuN5X6BHjB65r4Muk3NkPTy99cCS7jeTDGjFAL7eaV)
 - 2026-12-25T01:15:39　B69MuP3nPe93cgJQRwtmfzCpRgXBm1WaXs3S1AXjpump　creator [UE1hw6rx…7HfVa](https://solscan.io/account/UE1hw6rxL2Wrh4uLda49NPKz8eTYQh8NFb8EAB7HfVa)　[署名](https://solscan.io/tx/3HBGC4uhyQXRXVaLx6PC6QL7EwSi29ymqyAWn5dKjpjDtsqhcoGiwrhV8NE3ituV3NV2NrfbkFoQTkou4tFEjcb9)
 - 2026-12-25T01:15:37　7BkhxmnGCQ3CdzCkUDQLdZ9RD5KaopnQ1yx6N5MXpump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/4w7VsxaXyj5zenCG5Nz3HxgM9fR9N7pJYsAbiHUmLAwdut7S7Xh3442PZWKH7YrUhAdr5Wq8ZfLQCK8oF3Yu6uHx)
