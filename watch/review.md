@@ -94,3 +94,18 @@
 監視異常: Windows実行環境への接続に失敗し、ローカル3フォルダと `verified.json` の確認・更新はこの回では実行不能。公開Gitの監視記録は2026-12-25 01:05:11 JSTまで更新されているため、公開情報の照合は継続できた。
 
 確信度: CA・creator・発行署名のオンチェーン一致 **高** / 公式2投稿との候補紐づけ **高** / 公式本文による正確なCA明示 **未独立確認** / creatorが公式devである最終認定 **中〜高だが未確定** / 最終確定 **保留**。
+
+
+## 12月25日 02:05 JST　重点2アドレスの連続大口移動
+
+**公式CA・devの最終判定は引き続き保留**。公式投稿本文の取得を再試行したがX側がHTTP 403を返し、正確なCAの本文明示を独立確認できなかった。候補CA、発行署名、指定creatorに変更はない。
+
+- 01:39:00、元creatorが署名した取引でSOL純増 **+3.311152703**。[署名](https://solscan.io/tx/wmaT1VVb6vxgovGFVYfX5ceGfcuA91Fz6DuKUFsSRn169b4rv9JWwLcTSZLvC18u7eCJAQ5sFaH7BvmQqmc4bxZ)
+- 01:41:02、元creator `53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4` から主要保有先 `7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY` へ **27.5 SOL**。[署名](https://solscan.io/tx/2cRa9uHtQ6PUCutgNTxhGTiEXJDGSpm3eMNY3bHSH3aQQ7sWzzuSCP5Ki3Uk9kHQZMmXPf6VoLRr5MHkgYMWwT75)
+- 01:41:32、主要保有先が署名し、合計 **27.481 SOL**を3先へ移動。[署名](https://solscan.io/tx/3fG47LmNgqsWRFzunEftHMkzzKoKRmqLWK6AjPhK2qY7jHr1FNnLAkqqFHPYKuPHTCdRUTzr4TpM7wyhUZEZVMKe)
+- 01:43:47、主要保有先から `D9yHVy87…dcybB` へ **1,686.363812 USDC**。[署名](https://solscan.io/tx/2HBHEJBhMens2dEg97YFKCTWxMAkyfXki8dNJEARV9xYRZT6duu7e1GgTENMrESaGE8GmrwackN6g7iupi9qkWLn)
+- `D9yHVy87…dcybB` は12月16日に元creatorから644.442644 USDCを受けた既観測先。ただし今回のUSDC移動と公式ペア発行資金の接続は未確認。
+
+監視異常: 実行環境は復旧したが、指定されたWindows作業フォルダは現在のワークスペース内に存在せず、ローカル監視状態を直接確認できない。公開監視記録は02:05:06 JSTまで更新済み。追跡件数上限による一部履歴未収録も継続。
+
+確信度: 上記送金 **高** / 公式候補CA・発行署名のオンチェーン一致 **高** / 公式本文での正確なCA明示 **未独立確認** / 最終確定 **保留**。
