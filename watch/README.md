@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:41:18 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:42:04 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:14:38　2YciznVxgL63WnwiNbbS1FDNf4qcNtznFN481X6Npump　creator [Dg3QF1w5…qTw3j](https://solscan.io/account/Dg3QF1w5Ya8XuoYKN3VDnPjtBzAKxBxFaqDG1evqTw3j)　[署名](https://solscan.io/tx/YWQScShunb3Qhde4sNejt9ciQczXQL7gEHJFeNbCk6MjYu7khXQDSKyk3FderQgKu7rVsLd4ZdF6MbnYBMActwJ)
+- 2026-12-25T01:14:32　DFyTe1eDA1wLsPPnhunTprfWTHQVrfUddi2CyvPcpump　creator [ANyJeyjN…2ssu9](https://solscan.io/account/ANyJeyjNtUFBenVGBoH4x7jJ1UaQupa5PrkLXFJ2ssu9)　[署名](https://solscan.io/tx/5keHKEQc4NJ2kd8CeQJbBdfd2EZnJhRkPgLBwTNcpqkpFeebo3y392suJCU5YKZaDyKWDMsKgCBFoPrrr4x7LBWF)
+- 2026-12-25T01:14:30　J17qpCmUKGrqmPuhWgcTE5wQ11aGRgbWgVEr2462pump　creator [6WWRNdW3…G4aYK](https://solscan.io/account/6WWRNdW3bc7Ko4RyazBgcNX6W9tUerLSEUE2UntG4aYK)　[署名](https://solscan.io/tx/211oAL46BAYtb2TNgoZVu2DbBMVZBYX2KUfr414DfxbyyXBMNkRZcu2WVGgXqRv7yHScSMQkQDYJqaMRvp3ReUoC)
 - 2026-12-25T01:14:29　N8PzijJ1cML2YwZe9JMTkzZ1gyERHPp8LtDAQmmpump　creator [GSqcJ7nH…oK37D](https://solscan.io/account/GSqcJ7nHZxckm9VvKfZ7V8rQg9vEuL7YEqaZLThoK37D)　[署名](https://solscan.io/tx/2HJLeXHfVqpdWAWty7wnsvtKnAia5h9AHx4ZEHKX1skrSimSfq9ZJ3KNLu79UGpmNMtYCS6LQHNBmr2cwXh4TgNC)
 - 2026-12-25T01:14:28　7iC2trzmJYctgz2VsMgzXPfbuPZyy2yJpVvjgiuGpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/8WqYzLYHofjhzLbLcS9JSB9xdTqiEeotyTZ1Rj94ReaYETcPHzCeQsUPBvTukvm288dfvhDUxkbDTuJuYKHNY79)
 - 2026-12-25T01:14:26　BHy1fg1zozMEZP9aChsbqdQRLM4oB5yD21Tuu5YNpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/kA9oSRQ6kmcVb3aAyc8L8z6k1UhPcqyGvnDgvxTg4N4eYxqSknBj9KQ11E19TfGZLi2m57pT4wFT1uNQfv99XXf)
