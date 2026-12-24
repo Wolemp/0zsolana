@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:54:28 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:55:12 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:30:08　cZeWK92QtQ5aEyavK7XjrPVoucZGXfp5QFpGFcJpump　creator [BpmqDkGD…FydZM](https://solscan.io/account/BpmqDkGDfs1dgCq48HQM97uqLPYjWLWRz5RUZ1yFydZM)　[署名](https://solscan.io/tx/293mTFTnjG1zJgAiKCghUo7AEi8a8APhbe2dqTVi7WWWe94jjMats3EppEZT5z8hUfRh75K6d6ei7dxhRsn1P7U7)
+- 2026-12-25T00:30:08　9XnnAQrDPDZxsXdM5HduRd7Qqm3W2bucD8qNBWi3pump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/5tNRYpKQ334tc5VTHnZv9c6NhMoC5pYZsRSw7jyaGmpJSJwQ6HMfQ42KbjgGPHYTxUsXoNWssbJys4dWvYCpKdhF)
+- 2026-12-25T00:30:04　9N3fnTbDyEh8fauS8YXc3zb2nvHPpBJpopuPxcaKpump　creator [6WWRNdW3…G4aYK](https://solscan.io/account/6WWRNdW3bc7Ko4RyazBgcNX6W9tUerLSEUE2UntG4aYK)　[署名](https://solscan.io/tx/25iutwu6ziu8PHtrpo3EDux6XLAnJABkabxkxhEiux1MfPBzR9RnS5FjBuQLGMnHNs9MkNtSCFUgL9DE335T8RDr)
 - 2026-12-25T00:30:01　DXm94Knbbu9ozc86o4YJefBQSV4SgmgfAdS7seavpump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/KXTWs7kzBzKhWojSCGaGmaLLkdbifYwhw4YUqnxrjXCZkPTKBKSEDuRQdpmZUAGfJiUy2nU4TMj1zHjtYjSKu4k)
 - 2026-12-25T00:29:58　3WtrKpxtPudarQKrZ1jAXancrXtVF5ohf2TjhQBdpump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/3xhixnuvQ43iGgychcgAaByurBTv1kii5iYATmEWrodRZFk5bu4oWrKqSCqcE5jTKHRiQkAZLwQgfTtjTB5Rg6We)
 - 2026-12-25T00:29:53　BMKvAn2vGjXwxWnbMiUHpPk1M75EaAvUBPisgD86pump　creator [4V2GNnzW…rq7Mt](https://solscan.io/account/4V2GNnzWmuAToZ9Ki2E1Ej1DsThGr2s99dxAJwHrq7Mt)　[署名](https://solscan.io/tx/2SxzyiuGe3RyedeKf4rgSHSSpEuWoTDzdeiijHAEVuHtmakeSH3E5rZoMehdZVCTJQjohQz63C8eEBoTAUToP72c)
