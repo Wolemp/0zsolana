@@ -1,6 +1,6 @@
 # ZReaLを相手通貨とする発行記録と資金元
 
-**2026-12-24 21:57:16 JST までの取得分（21:48以降の複数回の和集合）** ｜ [検算用CSV](pairs.csv) ｜ [重点先の速報](live.md) ｜ [元の発行者](creator.md)
+**2026-12-24 21:58:29 JST までの取得分（21:48以降の複数回の和集合）** ｜ [検算用CSV](pairs.csv) ｜ [重点先の速報](live.md) ｜ [元の発行者](creator.md)
 
 [DEX Screener](https://api.dexscreener.com/token-pairs/v1/solana/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump) と [GeckoTerminal](https://api.geckoterminal.com/api/v2/networks/solana/tokens/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump/pools) で相手通貨が元のZReaLのものを抽出。27プール、重複を除いて26ミント。うち12月24日発行は23件。全件で [PumpのCreateEvent](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json) の quote_mint と初期化命令を照合。元の2アドレスと一致する署名者・creatorは0件。取引ペアの存在だけで公式とは判定できない。
 
@@ -13,6 +13,8 @@
 3. 20:16:27　DhVJZE7z… → [CBHACgVj…2b4x](https://solscan.io/account/CBHACgVje7KUh3iqDC6qz5iHJ4iWmfZTuS36d5Xe2b4x) に [4.664603661 SOL](https://solscan.io/tx/3RT3JxLbws7pudgWuhT1dvetU7TeqKFmwGU82koAx6ZJPkCUkcPVUFCDo4an8UvsCZtkNRKR5pPUzKbJ6ZDsZBxD)。21:12:15に [ZODIAC発行時に署名](https://solscan.io/tx/29ME7YatoLz7kV8qidJVRzUSxyskck5EsojtADaewTTUrWuH7FbZ8LmiNUi6gNhCtaogPYeuk8bdokqt4uyWKete) し145,721,945.376265枚取得。指定creatorは別の [8xGvKjY9…6CZA](https://solscan.io/account/8xGvKjY9QAdv8sMVUZc8rxXPcNfRYKSbozPTMTtm6CZA)。
 4. 21:24:21　[同数のZODIACが減り、26.734525393 SOL純増](https://solscan.io/tx/3PXPzhLjmixZ6Zuib4HTrx1xcjZNCZ9e6BZuqdeBk3tx9af2hu5a8yqQCFga1bhCjpo35vbDJCjznSC88H29GKGU)。21:45:00に [CBHACgVj…2b4x](https://solscan.io/account/CBHACgVje7KUh3iqDC6qz5iHJ4iWmfZTuS36d5Xe2b4x) → [61aZGLEf…R9AM](https://solscan.io/account/61aZGLEfZJZYPKQhzmfze7cHd3p9F6JXWVBzqGcAR9AM) へ [26.993859967 SOL](https://solscan.io/tx/4GRp5r6Vk8yNEyLcat2rJroQBrXsNcV4pburjiMr4hW6t4LUhQiCCgrU5Rdarzozeev9uhhMUCvf2wendx9uGbuV)。従前の残高分も含まれる。
 5. 21:51:17　受取先が [ZENITHを発行](https://solscan.io/tx/3KjMVCJZcsmu2851oxe8xuD8gcGLauvANYGYRj2TZ2e5zTXBTgdwbZrDAEeeg8p58KQEjKq3zsw2fat4Dk4cEV6a)。creator、user、手数料負担者が一致。初回取引で213,545,510.450703枚を取得。新規ミントは `BWzwDNhJWbNSpAV5q2gFYbSZTHJTCMgZ1cvdVWLppump`。
+
+6. 21:56:50　同じ発行者が [213,545,510.450703枚を売却](https://solscan.io/tx/3Xckucupmruv9X2HyGdxRnFkyq8Th8EiEmwym8f7SjhajCQJ7NHqdDBfQuzz8DJtg3D8W7oG2bwZiHCJHfSHaFpU)。初回取得と同数で、発行から5分33秒後。MultiHopJupiterSell が記録され、SOL純増は7.229969442。画像の近さだけで公式と判断すべきではない。
 
 ## 他の候補と根拠
 
