@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:02:50 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:03:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:19:29　2x5Ef3QUCyQLqFv9h4Rfsqm3gDenRDfpG2q3okP4pump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/32SLtDZjDN9EmZBhuEPoF6rrzvwLUUkwFXt7Q5YyuDo6CRM7YVWs1eyGUmnKGWUoVnq51UHecRxSNmp3uKR9DuHu)
+- 2026-12-25T00:19:24　DkB2mo7sxYPccKxG2wj2oeLZMLvfuGcwHdPy51aJpump　creator [DHJ2dPX7…RYK6f](https://solscan.io/account/DHJ2dPX72w1n9VDksJ9GdPgL4bbJughtz3dYLJ7RYK6f)　[署名](https://solscan.io/tx/pTYZh41HdnuxmAMpFSCUofehUiTnWSh22D3cX6N9tJjgvNM2t1YsRWbRbyRrau5S8TXqJGT5RyCLVWcMBLEnGHJ)
+- 2026-12-25T00:19:23　Ej6dipsSjZos45XhMyKjxMzok8rnwA4svcY3Mw4qpump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/qLqcH9b8nwUVMNJ1JWWtsipuLZ6baUyu3MfQJXQ1aUKiz5bfcBbcdKpm1AwBWmQHZyf3QFLAVK7hT4eJCDXFL3T)
 - 2026-12-25T00:19:17　4wfHBis859TV5ZCsZMSnhFfFdSnfgJf7BXsbU6cFpump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/62NacWtsNZrNHukCWZSEdxE5vWRmxbSwWcXstBaGNTsz3gwTqunJ5bMxy74vx9RGnCDZwPJ3N9XjiHQq95QoAfqn)
 - 2026-12-25T00:19:15　7T1toNtMz9phcXDVLoH6iCXcETva9hXqUtomGsCpump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/5j9FXX5uRZDr1bKykkLpi4ojbT5X46fpVUCme6fwhGPkapRP7uDJGZoFnANrRKZJMHohxywhWCHE3DWhqqQuS4ce)
 - 2026-12-25T00:19:10　CrN8nK2wx6Y7x5cn8aFUXq1BrNwhGLK6gwhL1THBpump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/2ePNZLCrgCtDgQZQtr1qAv7E98ZHDtuLcEud6Sn8P6oBRMJa9D8e134qQzkJaVzwd5RSMYiQpTu2bTeHtVvnPJbG)
