@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:04:19 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:05:13 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:06:38　HxZaBD7DFQgwHMGgJiCJdK1p3VoNJSqdaiAAFht8pump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/3t6zV5eWJjV1RaSCcKfQJJw5kLQbzYVAMFPhgr77dNXcVjqA4L6bwgWazrjXbuR6aYitEN2MsMhyyc4VehJq8Tmk)
+- 2026-12-25T01:06:31　Eg9f8BpNELRSawjmxsTpatGfGmxS2evqBQti8AJmpump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/2dDhM1gPjUimmvjD1ouvNUnCxeyMWdisxgrmX3CZ1iFYMz81UfwkuSY3gKcWEvfrDBamhfS8bjt5W2kBWrbus7r3)
+- 2026-12-25T01:06:29　5c3o68wcd3n1zw9E7sz2VrrB4UpG8Un8DNRBRUr5pump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/45yqZxPyACcMd7kBnP1uL628BUB4trvxg14pfnCyp179hZc1r34KvwHnSZeoRijdMiyWrBC4Fu1WmwWAYkJn7NoC)
 - 2026-12-25T01:06:18　EUTzhcKpevVoq1AkLsMsb2azC3nZwMj6t6AR3aP8pump　creator [Gwd6FYyL…cBFSx](https://solscan.io/account/Gwd6FYyLqDPiuEvuyi7S5n7NqdXnHXJNJYk2hdKcBFSx)　[署名](https://solscan.io/tx/iYnUSe99r18aUWu4PEAEUtvZgFkeEMu3zETYuzpg17GCfXKJ3tRtPg1hf6FZ7eoe8oKWpDLBAajtj34kmFMPb6v)
 - 2026-12-25T01:06:18　CqHgzwVMC7wxTapgnhMyoh1fT91wS6Md1QigVMXXpump　creator [DFDnL7Ch…VNs5j](https://solscan.io/account/DFDnL7ChvAxoKFYY5HnfkV6Rf6Z77wZK6dR4Xv8VNs5j)　[署名](https://solscan.io/tx/4XuvKDwZLeLNVgWmHohcbdLaEUnFi2narKDHLSPsYShJJK9gpQwDzmrrRgWbeCq4rwDpsxLQ9fxMHXYPh2b7yLb1)
 - 2026-12-25T01:06:15　28umPmEi4ka1qA2J2ZUvcZ4svZmujiJ1RXXYwAx5pump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/2CHHjR9pmcyzNEG7edry2187jX8hfAecD8CA7EAigLQcEn9Uif2ZsNpWABbK6i1PAHAyZsXueq6MU1ENLFhs7VmF)
