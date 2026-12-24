@@ -1,8 +1,8 @@
 # ZReaLを相手通貨とする発行記録と資金元
 
-**2026-12-24 21:54:25 JST 取得** ｜ [検算用CSV](pairs.csv) ｜ [重点先の速報](live.md) ｜ [元の発行者](creator.md)
+**2026-12-24 21:57:16 JST までの取得分（21:48以降の複数回の和集合）** ｜ [検算用CSV](pairs.csv) ｜ [重点先の速報](live.md) ｜ [元の発行者](creator.md)
 
-[DEX Screener](https://api.dexscreener.com/token-pairs/v1/solana/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump) と [GeckoTerminal](https://api.geckoterminal.com/api/v2/networks/solana/tokens/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump/pools) で相手通貨が元のZReaLのものを抽出。23プール、重複を除いて22ミント。うち12月24日発行は19件。全件で [PumpのCreateEvent](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json) の quote_mint と初期化命令を照合。元の2アドレスと一致する署名者・creatorは0件。取引ペアの存在だけで公式とは判定できない。
+[DEX Screener](https://api.dexscreener.com/token-pairs/v1/solana/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump) と [GeckoTerminal](https://api.geckoterminal.com/api/v2/networks/solana/tokens/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump/pools) で相手通貨が元のZReaLのものを抽出。27プール、重複を除いて26ミント。うち12月24日発行は23件。全件で [PumpのCreateEvent](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json) の quote_mint と初期化命令を照合。元の2アドレスと一致する署名者・creatorは0件。取引ペアの存在だけで公式とは判定できない。
 
 ## 最も明確な資金のつながり　ZODIAC → ZENITH
 
@@ -17,9 +17,16 @@
 ## 他の候補と根拠
 
 - **Zignal と ZPULSE**　同じ交換経路の利用は高確度。20:54:38と20:56:27に同じ2署名者 8Upjji1E… と5jahCqsA… を含む取引で、それぞれ0.156454313 SOLと0.156267756 SOLを受け取った。上流の支払いは9.528350 USDTと9.522237 USDC。8Upjji1E… の直近100件の標本では35dszeQQ… 経由で0.01 SOL超を受け取るオンカーブの鍵が19件あり、同一運営という推定は弱い。
-- **反復発行**　同日、同じ手数料負担者で複数の対象銘柄が作られている。FDkjASp4… 4件、DTFnwSSX… 4件、CviKTo9D… 3件、2fuRx7sx… 2件。同じ署名鍵の関与は高確度だが、発行代行を含み得る。ZODIACの同名別ミントを混同しない。
+- **反復発行**　同日、同じ手数料負担者で複数の対象銘柄が作られている。DTFnwSSX… 6件、FDkjASp4… 5件、CviKTo9D… 3件、2fuRx7sx… 2件。同じ署名鍵の関与は高確度だが、発行代行を含み得る。ZODIACの同名別ミントを混同しない。
 - **元の鍵の動き**　21:49:54に7PwmbVPr… → 53q5wUjL… へ [0.5 SOL](https://solscan.io/tx/5FcS8HDRiQ3k7DPdbJTv7CaU58MhRQmVCwJUgLf31WNmjVFjSTd9wPNvYNXLevZsEvLUvBibEtJfX9NbyHyRrcga)。21:50:17の [作成者手数料回収](https://solscan.io/tx/4FvyXwGwj77KJ66aoET8K6wdK3xYdSxDqXjTnEUGRVRJRBh9kxqMKLy5g2Lot8ch5ZzTxpDjcNPiv2HuErUEpJ96) で5.412666718 SOL増加。上記ZENITH側の資金受領はこれより前。経路上の直接接点は確認できなかった。
 - [公式アカウントの予告](https://x.com/ZReaL_OFFICIAL/status/2136075736436109659) と名称・画像が似ていても、告知された正確なミントとの一致が必要。上記の確信度はオンチェーンで観測した関係についての評価で、投資判断の確率ではない。
+
+## 誤認しやすい入金
+
+- 元の主要保有先7PwmbVPr…への [19:28の239.06643 ZReaL](https://solscan.io/tx/5vefVteRQTRUKCnZPwHKNbLmztsouJCS5BuRShWZEXzGDGcvpL6Q6E1JxYJYdEmtXUsuXZTjVicTJToC6BUMc1Zw) は、CRBTCの指定creator 8Hpxrtq8… から15先への DistributeFeeToHolders に含まれる。
+- [21:43の19,299.728344 ZReaL](https://solscan.io/tx/3XD6u9NxvxArUZScsBNXa6Yco6HSq4Berr15Q8cKm2h8zKFK4YeFrebvXr9xmZ9KxdfoVffgwdUQqD8GgMCMePxS) もZODIACの指定creator 8xGvKjY9… から12先への同じ分配命令に含まれる。受取人は旧調査のFd6kGCC…。
+- いずれも指定creatorはオフカーブで、発行時署名者とは異なる。分配先を発行者の資金提供元として扱う根拠はない。
+- 21:48ごろにZReaL全体の通知が集中。21:50から重点先の署名照会を優先し、周辺は206件の標準ZReaL口座を遡及照会して補完した。個々のアドレスの全履歴を保証するものではない。ペアの発行検証はこの通知キューに依存せず、各ミントから直接遡った。
 
 ## 一覧
 
@@ -27,6 +34,10 @@
 
 |発行 JST|銘柄とCA先頭|手数料負担|指定creator|入金元・金額|確信度|
 |---|---|---|---|---|---|
+|12-24 21:54:54|[ZUC 5BkJjJx](https://solscan.io/tx/3MQQpcVe3ZoLdpShtHjhVyehXVn52ydBL679oYpFN7iopuNgE1yY2BmyshbnvTusA36unKNQqa68duNZRYp5NfJn)|[DTFnwSSX…2E52](https://solscan.io/account/DTFnwSSXqowCHzm6DZFitjcQLeLxEbPri5YqYyZf2E52)|同左|[6tckHFBp…LoDQ](https://solscan.io/account/6tckHFBpiJ8YgYN8FUskvtvTpXQZ55g5LHeo1kvELoDQ) [9.570718846 SOL](https://solscan.io/tx/jQTJ8sEA9Mgu5duatCwh1ooGn9HxXGfecSLhgK3JNHGD2nQTV7arc9RrKP7aLQ7MNnjhMxcp9KmzLGj2M17pT6B)|高・送金命令|
+|12-24 21:54:46|[ZUC AwokaYo](https://solscan.io/tx/3jEEdFdEwcMn7Cv4DLjy624HAttGbd3oS1xFCBsiuA659AotFFgxaGAxpBUzkyQ4f1bNPT2EThnzqV246Ahj9Qd7)|[FDkjASp4…DGve](https://solscan.io/account/FDkjASp44bJTvS6kCfcqM2zh4Zgnhhg9KNtNe43tDGve)|同左|[4AV2Qzp3…vfGh](https://solscan.io/account/4AV2Qzp3N4c9RfzyEbNZs2wqWfW4EwKnnxFAZCndvfGh) [0.9905 SOL-net](https://solscan.io/tx/5WHNJxn1sEJ1BWPa6STfoMPV8QCZd2A3HFHoN51uCvBLJzQa3mD2ApVfreT5SgjnhnG3cYRFptXtAPGyt5KKv79y)|中・同一取引の残高差|
+|12-24 21:54:39|[Xignal 5SNRgBW](https://solscan.io/tx/3jjJGJ8eq7A4huLQuCBo8kAAUSJzjSZ7grfsXGRBSoMRDeYqSQyk1xrMvTt1F9yeJNTbQDoMTdJeXthXm7HqBetu)|[DTFnwSSX…2E52](https://solscan.io/account/DTFnwSSXqowCHzm6DZFitjcQLeLxEbPri5YqYyZf2E52)|同左|[6tckHFBp…LoDQ](https://solscan.io/account/6tckHFBpiJ8YgYN8FUskvtvTpXQZ55g5LHeo1kvELoDQ) [9.570718846 SOL](https://solscan.io/tx/jQTJ8sEA9Mgu5duatCwh1ooGn9HxXGfecSLhgK3JNHGD2nQTV7arc9RrKP7aLQ7MNnjhMxcp9KmzLGj2M17pT6B)|高・送金命令|
+|12-24 21:54:36|[Xignal GoHxqqa](https://solscan.io/tx/2dssCBuPCtXnxnAfAKeVwfBmLdwGZK8mZyvmySWa1yqRNN6BLVtyqC948FGPVaLSE4njGg7Dm8T8eUbeG8ogAkmd)|[7sPLXboM…dzPG](https://solscan.io/account/7sPLXboMk8aPv9BjVWxFdpJ4Q4y15TQKgrWaTeRmdzPG)|同左|[BmDYcavQ…kPxA](https://solscan.io/account/BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA) [3.525898 SOL](https://solscan.io/tx/3VKjrEE65ATEgarKUkgVmiSXKFrnn2xvmotFFxV3BU4cEPg2SVMbbiQfBf9ZG3aoLpJDW5MSVVHgQjoTcn8TSqW9)|高・送金命令|
 |12-24 21:51:49|[SIGNAL 4dUJK9q](https://solscan.io/tx/5eFMqykLWdmdfHfmJKekM8Cfn4wo7o9TRSWxq5FhguXHuSahgrLjK9qaP7gfYyeeA2rizV8dy11K7stVG3qNnCYd)|[2fuRx7sx…UDiW](https://solscan.io/account/2fuRx7sxMi4xiAgx4NrWWaTu5v4PQg16c9HPAZFCUDiW)|同左|[HWUKdfTz…zvxv](https://solscan.io/account/HWUKdfTzXBxsGV4uMi4MheAzzLcvFMG5Hj7vtGZZzvxv) [2.516216812 SOL](https://solscan.io/tx/3bHW2g4DHrenuHeMyzcLTRy2xtMyjLkJAtv8aKgmoko4Z98hsQw87d5qMmCJTTcz9jxnJAoWiv7Yq9Lfr5Z1W8Jh)|高・送金命令|
 |12-24 21:51:17|[ZENITH BWzwDNh](https://solscan.io/tx/3KjMVCJZcsmu2851oxe8xuD8gcGLauvANYGYRj2TZ2e5zTXBTgdwbZrDAEeeg8p58KQEjKq3zsw2fat4Dk4cEV6a)|[61aZGLEf…R9AM](https://solscan.io/account/61aZGLEfZJZYPKQhzmfze7cHd3p9F6JXWVBzqGcAR9AM)|同左|[CBHACgVj…2b4x](https://solscan.io/account/CBHACgVje7KUh3iqDC6qz5iHJ4iWmfZTuS36d5Xe2b4x) [26.993859967 SOL](https://solscan.io/tx/4GRp5r6Vk8yNEyLcat2rJroQBrXsNcV4pburjiMr4hW6t4LUhQiCCgrU5Rdarzozeev9uhhMUCvf2wendx9uGbuV)|高・送金命令|
 |12-24 21:49:37|[SpaceZ nGWbaWX](https://solscan.io/tx/5t7hwcqUtnAFE7Q5bt328mgB8zDiv3KPwNNc6ERuQuZfk2e2vrbWBxZ4fNXqhr7S8nPA589g8binbT6h5vVHFfHY)|[DTFnwSSX…2E52](https://solscan.io/account/DTFnwSSXqowCHzm6DZFitjcQLeLxEbPri5YqYyZf2E52)|同左|[6tckHFBp…LoDQ](https://solscan.io/account/6tckHFBpiJ8YgYN8FUskvtvTpXQZ55g5LHeo1kvELoDQ) [9.570718846 SOL](https://solscan.io/tx/jQTJ8sEA9Mgu5duatCwh1ooGn9HxXGfecSLhgK3JNHGD2nQTV7arc9RrKP7aLQ7MNnjhMxcp9KmzLGj2M17pT6B)|高・送金命令|
