@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:23:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:24:15 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:23:51　BRoResD1xLqe4TpykbnND2HJPQkL8LT4TkBh9ijppump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/2odmvK4irqArSMSTSsZfAghYEWSPdu9bzEp5aP1Syd3uHLGbGziBuWt6RuUYsvkD1qhNTi1KoMRJUb5fNKw7oLPN)
+- 2026-12-25T00:23:51　53B6GBkrC2ok4Yi8of4pdKQJMXb7r3wqkWDAtkgypump　creator [2r5h1y2b…GLvzE](https://solscan.io/account/2r5h1y2bp8y7jmQw4cam9fYitfqmMLcmKLQvxJ1GLvzE)　[署名](https://solscan.io/tx/63eRw9tgSjP6KWCa9wSQjSvnQ21zynfnsFzQReVneHigFAjQkoX5N2SLSt3si6CN7FHKZFCcC22pBBDEi9AtcrZZ)
+- 2026-12-25T00:23:50　5KM4XYxpNrcuh45uE3uVxf593f96UhwucGJ8K2zXpump　creator [FBaNKE49…zWXub](https://solscan.io/account/FBaNKE49kgeXaXNb7NssT5uPHvmfA3VHfqM8sfwzWXub)　[署名](https://solscan.io/tx/2axyxGNaA11jxAiJGZeWLrbmVX21SHTJHFDsBPrDn7h3UAzV5WHQP1AxMpFs2q6Dqu6fVH5ZY4t1qfwo7m4mZguZ)
 - 2026-12-25T00:23:40　52rUWMRjxr4oTwEHkbUGdeg4hPzNo8kSRMFyY5gppump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/2YTLDffcSeSRqonSv3yAwHv69cMokzbLysxdY2aM9y6xeiwCW1N75q7Ye6eJujJH9RFzihnbJGwABeL3Qmzg1XnC)
 - 2026-12-25T00:23:38　Cgq41XnDd3665aFRd47jty8vYNsUaNFm8efHwBi1pump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/3aTwmZQ94HQSeVAQMU1tCRUgoEHv2axyAVEVAYB6bAJJaiwC6mabQSpxTGM6K47PaMM4ipSPrJyc3KzWMHL3PDDu)
 - 2026-12-25T00:23:32　3fvUjqKLvx9W69EXGfkpMzzAKSkmHHE6LCdv9EhMpump　creator [ARbNUY1J…4Tbnr](https://solscan.io/account/ARbNUY1JH7mwVPVNAPYsVUA6BRVep8f6zRKSZaP4Tbnr)　[署名](https://solscan.io/tx/2pKHA1iaeVHec5NxmhRBJfKMBCsaMv4JGbM4KubJApDuWDvs29Uju8iWk2CVyo53gbn681jnpQ3cwek1sALRM2cs)
