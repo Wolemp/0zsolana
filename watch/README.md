@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 03:07:49 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 03:08:34 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:05:26　5W2ozFxRdbHokeB8ki6QvNk2xyy8qqyZ2CBEF8gopump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/5ViBUqMbcPS33KcrRrFhjMsnrcUMWmuenxMUBMezNR59M5VKcXtZAc48m8pCkgDCnoiD6QNKhmT7PtXTx7B7NH9H)
+- 2026-12-25T00:05:25　J59QM7RWxVPPv5dfzwxhnHqxgCcQswgzKReWDzk5pump　creator [2VGmLjrS…3XrDQ](https://solscan.io/account/2VGmLjrSmAV5iMhdKwQqoJCVDGqy8mw1WpAew4h3XrDQ)　[署名](https://solscan.io/tx/9HS1UbCiQ69HQm6VUzvxmsWzcch4mKjxCPzGNWpAZEmGWdujtsrxhddkhodVa3pa1U1CL7rQ4kPFaosDXfX2bNw)
+- 2026-12-25T00:05:25　ACPC6pQvczJqwS5TZk3d6WEbzgvqhNSxRWP9TMqTpump　creator [Di3cU9LQ…7phNh](https://solscan.io/account/Di3cU9LQXm9S1ivukTTyMULbMqsKKDbhQCPH4ag7phNh)　[署名](https://solscan.io/tx/3HtoNuc8zszWjGTJkxqaBioNAZrQEVPmNFQnPxzdtBz5ehL3XWEf3zhfrGFY5iiZ45TPoniDCKafJu11bHypucYB)
 - 2026-12-25T00:04:54　5KrBAVw7bq7TayE5pWd5JtYXn3KrD2dPaDJDoQkTpump　creator [3bVFLFF7…2n5p1](https://solscan.io/account/3bVFLFF7X1y2X5aXdap2SWXr5ZHK4L1CWD9SzFk2n5p1)　[署名](https://solscan.io/tx/5aXXs4SchQvT9BQpLM2XG6BUnAXQVWhKmhBpVeL4f96n6ArkXC4BdQqzXokLVYTA5whsp2JKHzdeJ3zCd7kvR1tG)
 - 2026-12-25T00:04:53　CWAkKcbULE6JUaPrJopMFr9k6k4epb7FEQDyKfTApump　creator [7FVfSdnR…mnGt9](https://solscan.io/account/7FVfSdnR9VPGjMtmBP1Hz9C2DFTpoNX8gVVRmnimnGt9)　[署名](https://solscan.io/tx/2M5qwj4gKweXBnonTUysgGbiXyXFQ38Z6M6D5jFkARK6CRzAtoSHquPJeW1tkCjVa23xEqWjZJn8vCQrx7Zun93r)
 - 2026-12-25T00:04:49　aHAASTnd81FGe9AtpCzCMCUeFxnPZotTMmkbKEUpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/nSiCp1NrpX1uuTj48FSvmeEGHJ9HDME5cULvAc8GJkzDCgWKT82Ygn3SzworDJ6WXtwhjbrDLc8D5QtXT4WCqdt)
