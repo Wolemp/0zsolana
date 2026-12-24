@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 06:01:41 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 06:02:27 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:42:52　DWAsmX41N7UVKVcFdZ5Cih7fVLxTtsdz35Vtt4wfpump　creator [86skmaeU…QW96W](https://solscan.io/account/86skmaeUh7GtyhF3Gr9E3b8QKwzHqn83cuwEupGQW96W)　[署名](https://solscan.io/tx/ymrVMZNmmBwP2U4G8H5bwikLSwrFCCPVFs4KsjBEhnYB8smVAswp3M7GJnwf1xcXGiZfTpSBmiZLP2r2SJbrVz4)
+- 2026-12-25T00:42:52　HJuesGZsRrRCjFgLGaVZP18jfKC9w3KtkiYteufHpump　creator [76Fpb6jH…JZ7mn](https://solscan.io/account/76Fpb6jHhqjRU6voQm5mbPxtyV3kghmxugmUywTJZ7mn)　[署名](https://solscan.io/tx/9vEDq9qeuQ8jqiByM549ZiL3Bx78Nb83SooWrhCiKLCYLufDpK6K1RS7b22LUKwH4dBUaQFqfm9KBUVeY4DrcjQ)
+- 2026-12-25T00:42:50　AbWZgnsuwW1UD5e3qzBjjU56pkfYwroR3PnXk6rupump　creator [Di3cU9LQ…7phNh](https://solscan.io/account/Di3cU9LQXm9S1ivukTTyMULbMqsKKDbhQCPH4ag7phNh)　[署名](https://solscan.io/tx/3xuBCcsJrYTwRteXv7hTLJaHiivD5j543ivZJKpMvLo9drd3gijptVh5dmL2duhAzH8g2C87kjverQLkgTnyvWza)
 - 2026-12-25T00:42:46　9BM9MyRMoUjL2FkE6yZBeaambZRXWDu25osPX59ppump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/33Vg92bmCtvtFGfnjsowi24t5H353n6kcJAFXLEfrC2uGtQdAoBKiAgGawqiPgpoBremHa4kVpSNUtRRxKZL8EqC)
 - 2026-12-25T00:42:42　67P6GwC8XAz8MqkwTqozRhVncuhRHreGnGkji8sqpump　creator [5dUeXcpR…eFSus](https://solscan.io/account/5dUeXcpRxngvNB1wD4AeQTqryC5HEPp17ojbaCweFSus)　[署名](https://solscan.io/tx/5pbCdJLmjrY15QKVAPtpw1puLZey8adcjtLsUfGqdGTRiHkPbDbdr1JjuXaHmPrCUPBHb8AHg2PQtEwSgZnSUQiZ)
 - 2026-12-25T00:42:41　HGo5mi34vdtk4gmVEyqMUawmsi4TUBMiN54RQhXzpump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/5bCxUej72ddqsQegqYoWG5ep8QzftibBZ62nYWERCCpJBDdcCNWe2xyiHFxHmL13t6c2KgcgYBrcmpgGFuebwAEV)
