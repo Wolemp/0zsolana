@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 02:27:03 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 02:27:44 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -505,6 +505,8 @@
 - 2026-12-25T01:41:32　7PwmbVPr…7m1mY → HWEoBxYs…L5yoY 0.001 SOL…SOL  → 69xpHRvB…UbLar 0.08244 SOL…SOL  → 4AMGF2hf…avx1d 27.39756 SOL…SOL　[署名](https://solscan.io/tx/3fG47LmNgqsWRFzunEftHMkzzKoKRmqLWK6AjPhK2qY7jHr1FNnLAkqqFHPYKuPHTCdRUTzr4TpM7wyhUZEZVMKe)
 - 2026-12-25T01:41:02　53q5wUjL…C8WM4 → 7PwmbVPr…7m1mY 27.5 SOL…SOL　[署名](https://solscan.io/tx/2cRa9uHtQ6PUCutgNTxhGTiEXJDGSpm3eMNY3bHSH3aQQ7sWzzuSCP5Ki3Uk9kHQZMmXPf6VoLRr5MHkgYMWwT75)
 - 2026-12-25T01:39:00　53q5wUjL…C8WM4　SOL純増減 3.311152703　[署名](https://solscan.io/tx/wmaT1VVb6vxgovGFVYfX5ceGfcuA91Fz6DuKUFsSRn169b4rv9JWwLcTSZLvC18u7eCJAQ5sFaH7BvmQqmc4bxZ)
+- 2026-12-24T23:55:23　KfHbT5Jr…rzMFQ　SOL純増減 -0.0000053　[署名](https://solscan.io/tx/XDdKA8ZkRQpie2BiQEQSDAJAi5eWeEjffZdSA66oDYqqXMqREWsZrk5Hs8JnYDFNx2eYvsYNBaxko4PD63fNHox)
+- 2026-12-24T23:55:20　KfHbT5Jr…rzMFQ → HFWW48Ws…XMDww 6.819942552 SOL…SOL　[署名](https://solscan.io/tx/L4pXkHhKjw5E7Y1uYriNu7tF3Gq3iTyYVmcxBFHNYJUyGS3aLa4JJQuwGZfdpXH1e22KpogYGooPYn7AgMxAMf2)
 - 2026-12-24T23:55:16　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 465.817717 USDC　[署名](https://solscan.io/tx/uwkPZC9TXixS4jvyd3e9Hapg3YfRWKH2wJFShpsuJ9w54FJC4onK6RjMs1bPdFvEVMLHgTug2K5QYphAa9SmZQZ)
 - 2026-12-24T23:49:43　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 342.327641 USDC　[署名](https://solscan.io/tx/22Zpt7mSFXvgkMniKwtiQsjW1bvrDh1HfdHYhc9g9oi7qng9Xe22sV7mkx5ddo7xYwKxcUsWEZpsKKU4W633Doxa)
 - 2026-12-24T23:48:16　53q5wUjL…C8WM4　SOL純増減 24.740734661　[署名](https://solscan.io/tx/2boUvLCurbQAWUDHaaCfD38rEcnPYybrUcPaXLK4pVuW4ftQyheJsZBj6PGx2JCkxuraKu6rwPnWz51sXpDXHMtJ)
@@ -534,8 +536,6 @@
 - 2026-12-24T22:44:24　53q5wUjL…C8WM4　SOL純増減 2.222145291　[署名](https://solscan.io/tx/4SRsLkxF913Y2bAGYFTmpYKGgJVGEhVQiCEziaeDqrZZLFua4mCpBwxtY3NV6TVkRu8HqspByu43FoPZnKYTo5Z)
 - 2026-12-24T21:50:17　53q5wUjL…C8WM4　SOL純増減 5.412666718　[署名](https://solscan.io/tx/4FvyXwGwj77KJ66aoET8K6wdK3xYdSxDqXjTnEUGRVRJRBh9kxqMKLy5g2Lot8ch5ZzTxpDjcNPiv2HuErUEpJ96)
 - 2026-12-24T21:49:54　7PwmbVPr…7m1mY → 53q5wUjL…C8WM4 0.5 SOL…SOL　[署名](https://solscan.io/tx/5FcS8HDRiQ3k7DPdbJTv7CaU58MhRQmVCwJUgLf31WNmjVFjSTd9wPNvYNXLevZsEvLUvBibEtJfX9NbyHyRrcga)
-- 2026-12-24T16:53:22　53q5wUjL…C8WM4 → 7PwmbVPr…7m1mY 6.146302231 SOL…SOL　[署名](https://solscan.io/tx/57X2gt9q2oDn1SwGWuySymNghDjywx1bKVkG3ZXhgCEfiaffWdmQHFuwcSrWiTw3UgL3CN1Aqhvaq6DCj5rVHK88)
-- 2026-12-24T16:46:22　53q5wUjL…C8WM4　SOL純増減 0.012642655　[署名](https://solscan.io/tx/sUitffU77pzxMoXte2aUD9u9iP7kdF9vZhb9EC2fBjhRd6m43PZDves4PLkKyaahgrwt2cApeMqHSPyS7UNNqkR)
 
 ## 調査条件
 
