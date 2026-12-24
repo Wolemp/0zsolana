@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 21:37:00 より後、**2026-12-24 21:37:00 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 21:37:43 より後、**2026-12-24 21:37:43 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,6 +21,7 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|21:29:25|Ep1gqk8E…H6EWL|あり|SOL 1.952818042 / ZReaL -50000|[取引](https://solscan.io/tx/3XT1GvPAsgfvN5DAHWLHuN4uksB1HeiqRPoyRP91bFCLn2FppdGZjbqid3RD7EfQp6XQ1Sqfwcm1M8qq4ZbSarap)|
 |21:29:07|D31ooGQ4…3hNZg|あり|SOL -0.001784369 / ZReaL -94032 / 別トークン残高変動|[取引](https://solscan.io/tx/5oJDzntQv3Ka6K6rmP7M7oY3DqZG4kwipb2r3hDYUrPwFBZF3VQ6gvRpxmvCuPkYgoErYb9vSdmC34jbBQMyv3Ms)|
 |21:28:38|HDjrSeWB…MPV8t|あり|SOL -0.00156195 / ZReaL -159458.100267|[取引](https://solscan.io/tx/5ns2BerCiX6UhKkKbFTKrFvZh4vLCfxt7KS3RzXKambNyG1B3RyHLmuJyvgNptrAHhezt3E8NW6kNRAGAc7dSWpj)|
 |21:28:38|GkmnYHLL…ng7sp|あり|ZReaL -159458.100267|[取引](https://solscan.io/tx/5oyaTBGHSVypafd7ptqvwPVDuU41nZGYkYRH2jWoxzZuonCDUGFqNNMPsY4wnyQzTvvDUobCqvXmXEyJvwNgG3X8)|
@@ -46,7 +47,6 @@
 |20:43:44|32tRbPR3…XYrSb|なし|別トークン残高変動|[取引](https://solscan.io/tx/7NRPrWGEWJjNoxV6aqf68b2RyHfbEWz3VDkD23hgTzzdE6iwFxRKM6aLrJ3wYVeLYcu4LrtybofrmCUDcpXXcGE)|
 |20:34:26|ADFFcgPE…M3TLZ|あり|SOL 16.066302531 / ZReaL -500000|[取引](https://solscan.io/tx/3j7A3gfuRAYNaRmBG5Y2Hod4GP1ihUqLUcXR5zNpKxwze4FRG4Zw9S7qwdqj8RWAoPJzes621oeAcmPGRwciuP9A)|
 |20:29:32|32tRbPR3…XYrSb|あり|SOL -0.002323014 / USDC -10 / 別トークン残高変動|[取引](https://solscan.io/tx/2K96omD6d4G3NL7qxFVhkHy8sCgfai1jN9BwhS7jTWwS8JzNXq9dUpaQGq7SoQ8SZNhPsEstSD4Pw62Nh4aPERHy)|
-|20:13:23|32tRbPR3…XYrSb|あり|SOL 0.194159105 / 別トークン残高変動|[取引](https://solscan.io/tx/42rYYqZD6EiyWfSXa4bSp59xXp1Zrr9mcuyXyGaZLZaXjRMxH9ck6BydQghXqhmAFxemueSi2EkbFxQcqPw1nDJu)|
 |19:28:36|7PwmbVPr…7m1mY|なし|ZReaL 239.06643|[取引](https://solscan.io/tx/5vefVteRQTRUKCnZPwHKNbLmztsouJCS5BuRShWZEXzGDGcvpL6Q6E1JxYJYdEmtXUsuXZTjVicTJToC6BUMc1Zw)|
 
 ## 追加で追跡した送金先
@@ -74,4 +74,4 @@
 - 重点31アドレスと元のZReaLミント等をWebSocketで購読。主要2件は約30秒おき、他の重点先も定期的に署名照会。過去分は19:09の調査を使用。追加175件は主にZReaLの動きに限定。
 - 19:09以降の署名付き送金から最大3層まで。単純なSOL送金は0.001 SOL以上、USDC・USDT・ZReaLは各1単位以上。高頻度の集約口座、交換経路等は追跡を制限。共通の取引先や類似アドレスは本人の証明にならない。
 - 取得できた成功取引を集計。署名単位で重複を除き、アドレスごとに記録。通知遅延、接続断、非標準口座、複合命令による漏れがあり得る。別銘柄の名称や画像だけで認定しない。
-- 重点先等の最終署名照会は33件。処理待ち1779件、照会等のエラー6件、高頻度で追跡を見送った送金先0件、追跡上限による見送り0件。
+- 重点先等の最終署名照会は33件。処理待ち1789件、照会等のエラー6件、高頻度で追跡を見送った送金先0件、追跡上限による見送り0件。
