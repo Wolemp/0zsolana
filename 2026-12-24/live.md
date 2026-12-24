@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 21:52:33 より後、**2026-12-24 21:52:33 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 21:53:17 より後、**2026-12-24 21:53:17 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,7 +21,9 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|21:52:35|9MNSTiWg…Wpkiw|あり|SOL 1.765146947 / ZReaL -50000|[取引](https://solscan.io/tx/5ymzKTwRwHGtyPwEE4smbNeVEjxKX49dVsyaGjHya2Ybgi4YaZ9csW4R6WqyXfFZQCx7GcfX8BMGerNGCKr9MxYB)|
 |21:52:01|7PwmbVPr…7m1mY|なし|SOL 0.000011111|[取引](https://solscan.io/tx/58KTPky7tUaaohXGTL4Q8CjisVhSNduzAp8GakirTsp7gEsU9tcgH8RN6DgjPtkKvBkAyqwiQykyaURjidFkHN8H)|
+|21:51:28|5cMC89Ln…hSiwo|あり|SOL 3.562466061 / ZReaL -100000|[取引](https://solscan.io/tx/4tHuMDhKfPyGCeuQw9JPbTL2dNXj7BoqPVwSiq6Z6YoDrhFHsdqrrZVKusZqWZzvRCmf9d5RmY9zY1CmxeRnEgcD)|
 |21:51:02|7PwmbVPr…7m1mY|なし|SOL 0.000000001|[取引](https://solscan.io/tx/5ch2zuCjmpyXmCQH7pcjUUnz8VS4LDcRGKURoukNr4dCj2p63zDbdLYH2P1dXxNdJwiJZkH1HSGXGkbpkMiC3HtR)|
 |21:50:37|53q5wUjL…C8WM4|なし|SOL 0.000000001|[取引](https://solscan.io/tx/5BEnX9K76VNcXHJQiaP2okaZnnjRZSdY8M9dx4YHvqKC2xFK63AVHarQzk9ZXajx71n7rwcoqDx5DGCDgR9vXdoL)|
 |21:50:17|53q5wUjL…C8WM4|あり|SOL 5.412666718|[取引](https://solscan.io/tx/4FvyXwGwj77KJ66aoET8K6wdK3xYdSxDqXjTnEUGRVRJRBh9kxqMKLy5g2Lot8ch5ZzTxpDjcNPiv2HuErUEpJ96)|
@@ -55,8 +57,6 @@
 |21:34:21|Ep1gqk8E…H6EWL|あり|SOL 0.383829333 / ZReaL -10000|[取引](https://solscan.io/tx/2xuyCCtSS8c5a9Nskh5gRZysddyMBQ9HUupU4C63fpT5pZJBjke9KG7n3bAihm4wPFbjC5JL6zUyHMpka8LqLsXY)|
 |21:33:55|Ep1gqk8E…H6EWL|あり|SOL 0.388406337 / ZReaL -10000|[取引](https://solscan.io/tx/5fdLQozkBXUib6MdyUawge79kRHEoRARvjcmYJMi7FUvVN2MgVY2PaWo4TEVWUo1sDr4Lq3XJJaHvZTRfCpYbEk)|
 |21:33:06|Ep1gqk8E…H6EWL|あり|SOL 0.367251644 / ZReaL -10000|[取引](https://solscan.io/tx/52wNRr73PY9bvY2mgYhVGVYbmxzAq6QZ7yri1k4afPLYLHsfcXrGzYdLvpNUf2qK8Edt5hXKYdsTJ77x3Mw61zbz)|
-|21:32:44|EFgEEsiX…i4CXH|あり|SOL 7.347551962 / ZReaL -203036.769256|[取引](https://solscan.io/tx/2mg9v8KKftciczmpti3ZMcdJ17oN4wREdkfLXMo2QuRVyo6VPvtcc9Dc4EJB94tFKU2qF3TqirPg7oW62EuVpjN7)|
-|21:31:06|Ep1gqk8E…H6EWL|あり|SOL 4.031526962 / ZReaL -100000|[取引](https://solscan.io/tx/3NtU7b2zt7JkxppgabRkqVvaLCWGm85RdwniHEkFUJ4ZgFxNTxAeV274aFacucexC55h5zW9fyYuyEz87KErz5Sq)|
 |21:28:38|HDjrSeWB…MPV8t|あり|SOL -0.00156195 / ZReaL -159458.100267|[取引](https://solscan.io/tx/5ns2BerCiX6UhKkKbFTKrFvZh4vLCfxt7KS3RzXKambNyG1B3RyHLmuJyvgNptrAHhezt3E8NW6kNRAGAc7dSWpj)|
 |21:28:38|HDjrSeWB…MPV8t|なし|SOL 0.001822475|[取引](https://solscan.io/tx/4Gv7VvrNkKwbDJ7QrYvmE9J3ZS7zQPZS2PN9wrHccMW86TmwGmqvZs2csTxLUNchsBC9dn6PsuhQvH2vRxMyz7oZ)|
 |21:28:38|HDjrSeWB…MPV8t|あり|SOL 0.000516825|[取引](https://solscan.io/tx/5k16p4MSQQJcX1hQyESEqutmzUgw1oAaQU29tiisTjCA5qRrhqQqpGwaZ1ur9oNpugFyTQCbmK7hTzVQmezSPkX)|
