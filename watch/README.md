@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 01:52:52 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 01:53:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-24T23:47:08　EeMCsN3GASuwRoKQzWRA2enWNSCzAUvho53JE4L6pump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/3V8jPYnRxyDDcy4x4fufpn1X4C7gke8RZZM9VRxCqDrcptge57n26scsYP9UAWFc6ZxN7Y2MNvHdLd64pt5PWriy)
+- 2026-12-24T23:47:06　DgA8gyvgsYePaGzCdRcMQ1RfFjJ5rxfEGNsKb5LWpump　creator [Hf6APHyM…iniy6](https://solscan.io/account/Hf6APHyMSS2b4vDkTtwnN8MpSA8btnBmXxbH3Gdiniy6)　[署名](https://solscan.io/tx/44YdRkDoqbkjsSD5dtgnX2yjmDws3SGEcggKN1ivnTHtVDDHLend8QjoAbvJpqXhmDtBFdxJXDzLtuDioWecyYUz)
+- 2026-12-24T23:47:03　fECnofM3rNGcjnJVAtaRcKh1t1zqahm2hqqFfBupump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/ps7j7MxA2gn3QxPBb7Hc3DCs5veLeAUnZTKKVsPbRb4ExbvNVJU9oxKEa5diqhbXcYaytN8h9fJqQsntmVckz5o)
 - 2026-12-24T23:46:59　5EKTMGdrgsG5BafRvGDf3YzcCFVTvz6V1wk8FTQfpump　creator [FM6cmRKE…PrDxU](https://solscan.io/account/FM6cmRKEaRwwX4f1k38A5noDTf71nFkHLvsWCJDPrDxU)　[署名](https://solscan.io/tx/S3k1iot3v9LDBVFQPwFSvQkRvnGzUuAdbnyAJwPKMotxgdFS8NwKcAADY7UXqDiAQNzz1jXnchjpDExYqCUPtLD)
 - 2026-12-24T23:46:55　EnQbQyuU3KTxQGnvykhoPXHNzNeDuuncMSUSqfF8pump　creator [2UMC9B6V…tVpsy](https://solscan.io/account/2UMC9B6VF8jhskNUQqgkkkCKRA6PnUXM3EHxwnWtVpsy)　[署名](https://solscan.io/tx/3J8mrheX9RHLeheUyzaZSwTQafHAtZQzsKju7iZurG5CFoJvhC1NheBn1uwn5PTsWpu4v9m8HtHhmJhfQef5HLKF)
 - 2026-12-24T23:46:52　HxHohjjZgZ8CHxtzunVo9q1EGwLancGQST5STtsSpump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/7T3RPHkHrSVeeeimSV6hJPMc1nx7KpogARHoAsK3cpBR4F9htpvaGq9K9Pv3LfS4y9tYhiEnF2xQ7mdE7Zw2Ycq)
