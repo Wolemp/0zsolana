@@ -53,3 +53,19 @@
 - 22:59:11、ZENITH・ZPULSEと同じ `61aZGLEfZJZYPKQhzmfze7cHd3p9F6JXWVBzqGcAR9AM` が別ミント `BQAtN7c4Zy7SAzyQghnHyo6BU3SkWdFczVXAJA77pump` を発行。[署名](https://solscan.io/tx/2W1rw4x7BoL5hUiehisn1HwbDkGvybZ4H4mNnZmhfWxhnn1EoybWPoEHPBQYREckMartrHpbJv4Gyvoei3ocmM7G)。この取引では指定creator・user・署名鍵が一致する。反復発行のため、画像や名称だけで同鍵を公式devと認定できない。
 
 確信度: 上記オンチェーン増減・発行関与 **高** / 旧creatorと新規候補devの接続 **未確認** / 公式CA **未確定**。
+
+
+## 12月25日 00:05 JST　公式URL付き候補と重点先の大口移動
+
+**最終判定は未確定**。監視記録にZReaL公式アカウントの投稿URLを伴う発行候補が初めて現れたが、監視条件自身が「告知候補のURLは公式認定を意味しない」としており、投稿本文での正確なCA表示をこの確認経路から独立取得できていない。また、発行鍵を公式devへ結び付ける別根拠も未確認。
+
+- 公式URL付き候補CA: `Ek8QmaxXJpYZjYjjpjtbxViijHm4d9zdpHoCyMjypump`
+- 発行署名: [3SsPYJj9…f17UjTa](https://solscan.io/tx/3SsPYJj9Tu6ovwVtSfZwengLcJZhcuVX8Wum626Ng45VwR4Amy2PkJc9SvLCRW8U1cCUNSm9ceSn1pbP1f17UjTa)
+- 公式投稿候補: https://x.com/ZReaL_OFFICIAL/status/2136105310838194679
+- 発行時のfee payer・user・指定creator・署名鍵: `HrTp5UBJgyvchgpTLJfrPUfm58jNY9aBMFPQEeyVcn1b`（この発行では同一）
+- 指定creatorは元ZReaL creator `53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4` と異なる。既知の旧候補creator一覧との一致も未確認。
+- 23:17:56、元ZReaL creatorが署名し、合計約9.919782238 SOLを3先へ移動。[署名](https://solscan.io/tx/Cjh5u8BKgz9GLLofS5dA1mu198WyLjN1xjiVjuYYZaEB4L6XN5T1KLdTXWF4VHcaGPe2t7CD4F8ZgQmd1RzxZ7C)
+- 23:19:24、主要保有先 `7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY` が署名し、合計約5.646269143 SOLを3先へ移動。[署名](https://solscan.io/tx/5QYxHZFNCf418x8FtLNtkJqcb4sMpK1tAbdVZu6sL4WQudXZCGSreyWpdEvxPRFnQbGyjQt1yaVKj83FhjfXhAQg)
+- 監視は追跡件数上限に達し、一部履歴が未収録。このため下流4層の完全性は保証できない。
+
+確信度: 発行署名・発行時の鍵一致 **高** / 公式投稿URLとの自動紐づけ **中〜高** / 投稿本文による正確なCA明示 **未独立確認** / `HrTp5UBJ…` が公式devである判断 **未確認** / 最終確定 **不可**。
