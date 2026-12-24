@@ -1,0 +1,47 @@
+# ZReaL　発行記録と資金移動の続報
+
+2026-12-24 22:09:50 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+
+[残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
+
+## 元の2アドレス
+
+|対象|署名した件数|SOL純増減|USDC|USDT|ZReaL|nSAI|
+|---|---:|---:|---:|---:|---:|---:|
+|[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|8|3.82920419|-0.08763|0|0|0|
+|[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|1|5.646310143|0|0.0002|239.06643|465244.124343|
+
+## 発行者とCAの検証
+
+発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
+
+追跡対象の収録取引で新規ミント初期化を検出していない。
+
+### 22時の一覧にない候補（最新20件）
+
+|作成時刻 JST|CA|指定creator|旧一覧のcreatorと一致|発行記録|
+|---|---|---|---|---|
+|2026-12-24T22:03:20|[8JuhBKZe…Lpump](https://solscan.io/account/8JuhBKZesg7R8ESVz55ydfUVcdTfuedZt6G5SWpLpump)|[61aZGLEf…AR9AM](https://solscan.io/account/61aZGLEfZJZYPKQhzmfze7cHd3p9F6JXWVBzqGcAR9AM)|あり|[署名](https://solscan.io/tx/EjwUUsVSiR96TyAN1rej5QN6yoTYy8H3QDcJWHqRPfFnVViFFqdPLRo1CzmefxUCBjGhaGnB6JhJvapjcTorvcS)|
+|2026-12-24T22:02:58|[CEPSRNeU…Kpump](https://solscan.io/account/CEPSRNeUPjbucBAtzkoxq6ne3WbVqFoEr2bXY7cKpump)|[4yFCNBVN…wvwym](https://solscan.io/account/4yFCNBVNLPF9kdJdtbkvagCZPpDTDimcWckGHBxwvwym)|未確認|[署名](https://solscan.io/tx/3WzFu6c49cccMzDo7yXqJAPuTKMygQBahA6yJZWzNFk5wnDTmZaj7cQFHvH3qxqLNPUVWBQxgYqrb1ERMxU4Hmej)|
+|2026-12-24T22:01:29|[EbfHbXjp…9pump](https://solscan.io/account/EbfHbXjp9XAkmcDcpoBZgV9H2irG4Hmr47dauhm9pump)|[6tKhG9gp…fThLx](https://solscan.io/account/6tKhG9gpLK2jSDkXJCUummRbg3YvDWeCH8XSdzLfThLx)|未確認|[署名](https://solscan.io/tx/435TUnQ2dEHy6asDamF8yCUX2uMq31xnrM44ZPGKxJQ3LFHz3kntExmzw4t7hQBtaAbPSaMByUxJp3UGEHva5PH3)|
+
+## 署名を伴う主な送金・交換
+
+手数料や口座整理を含む純増減は残高差CSVを参照。取引内の移動は受取側と送信側から重複して見えることがある。
+
+- 2026-12-24T21:50:17　53q5wUjL…C8WM4　SOL純増減 5.412666718　[署名](https://solscan.io/tx/4FvyXwGwj77KJ66aoET8K6wdK3xYdSxDqXjTnEUGRVRJRBh9kxqMKLy5g2Lot8ch5ZzTxpDjcNPiv2HuErUEpJ96)
+- 2026-12-24T21:49:54　7PwmbVPr…7m1mY → 53q5wUjL…C8WM4 0.5 SOL…SOL　[署名](https://solscan.io/tx/5FcS8HDRiQ3k7DPdbJTv7CaU58MhRQmVCwJUgLf31WNmjVFjSTd9wPNvYNXLevZsEvLUvBibEtJfX9NbyHyRrcga)
+- 2026-12-24T16:53:22　53q5wUjL…C8WM4 → 7PwmbVPr…7m1mY 6.146302231 SOL…SOL　[署名](https://solscan.io/tx/57X2gt9q2oDn1SwGWuySymNghDjywx1bKVkG3ZXhgCEfiaffWdmQHFuwcSrWiTw3UgL3CN1Aqhvaq6DCj5rVHK88)
+- 2026-12-24T16:46:22　53q5wUjL…C8WM4　SOL純増減 0.012642655　[署名](https://solscan.io/tx/sUitffU77pzxMoXte2aUD9u9iP7kdF9vZhb9EC2fBjhRd6m43PZDves4PLkKyaahgrwt2cApeMqHSPyS7UNNqkR)
+- 2026-12-24T16:46:21　53q5wUjL…C8WM4　SOL純増減 0.000628825　[署名](https://solscan.io/tx/8a5ag6dD6u93XfXkWABBaDeLKYXKiAzbGH4X7hBwMo8xtpPLp59ow3wbULbceUC6sqECZJFxp4qGE8fo1BE57x3)
+- 2026-12-24T16:46:20　53q5wUjL…C8WM4　SOL純増減 6.114863417　[署名](https://solscan.io/tx/2A8VGxydRMYkKJSXyvE3ew4zsWSoZJ2dQ9cp1BkdrddFFFMp31PssxRb8WSSCYPJsNDUnxfyzv4LwUwjyQYWZd5b)
+- 2026-12-16T03:42:43　D9yHVy87…dcybB → 7uTT8Xi5…Xi8pZ 644.442644 USDC　[署名](https://solscan.io/tx/5fdqd5Kvpp3zUupBakekyx2mYsyGuTyYtoz31NdyhTruK1GvwtKJM2VbbpnxsLjwV3V6VBhFHFtnbkyyUHMS6CYd)
+- 2026-12-16T03:42:41　53q5wUjL…C8WM4 → D9yHVy87…dcybB 644.442644 USDC　[署名](https://solscan.io/tx/RsKqP8eoDkf3ztWjr9hNSpeMmAPLBXibCLGAxrqoMGnXq2jnsYpXXfxVAVmPVo3jJHzEijwqZa34uYNz7SPKZWf)
+- 2026-12-16T03:42:05　53q5wUjL…C8WM4 → 95cfoy47…cRmRg 0.001002388 SOL…SOL  → 69xpHRvB…UbLar 0.034826527 SOL…SOL  → 4AMGF2hf…avx1d 11.574016109 SOL…SOL　[署名](https://solscan.io/tx/2aeXKfApA34hZvjqFYFbdxWRMLLhbTCowSVvqRmeuf3Dz6v7A6xpGCFGDru5uuWzcmvtJsceUa81pdzeYKns8Mbk)
+- 2026-12-16T03:40:26　53q5wUjL…C8WM4　SOL純増減 9.545379106　[署名](https://solscan.io/tx/2WzKz3SmpEh5zMhPW8ggKqM5LBbjMntUscZcGbZFgbAVv8YP6SdnY5fdocTb6zV6GaF8FeyY2WsV6a6PxEtRC3bq)
+
+## 調査条件
+
+- 署名済みの送金から最大4層。単純送金と交換内の移動を分け、オフカーブの宛先は記録だけ残し、取引が集中する宛先は最初の標本で止める。第三者からの少額着金は受取人の活動とみなさない。
+- 重点先の残高をHeliusの成功取引・関連口座を含む履歴で再照合。接続断、履歴取得の上限、非標準口座、複合命令による漏れがあり得る。集計期間外の追跡経路は枝の記録に残る。
+- 新規候補はDEX Screenerで元のZReaLを相手通貨とするプール、または公開投稿から取得。公式投稿のミラーは反映遅延があり、告知候補のURLは公式認定を意味しない。
