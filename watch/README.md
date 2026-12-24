@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:04:59 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:05:41 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:19:56　EXN7kJai66ko6fn73E1YsBuPTFuz18VUXpPNyCjBpump　creator [6WWRNdW3…G4aYK](https://solscan.io/account/6WWRNdW3bc7Ko4RyazBgcNX6W9tUerLSEUE2UntG4aYK)　[署名](https://solscan.io/tx/JSQkMWAmwu3S5kXjzmKJJrxd921VjJGctqLPpwme9j5fYus6XcxNfWuMtD4KtGiCe8LGrCm7JYqsRcS6gkzpsTJ)
+- 2026-12-25T00:19:54　EEpai9B2osrMAvEjDnTscdgXYJ5FtmzhFKXvrSjPpump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/7i55ETqu74wJfghyeXE1EniS7ZXPT2Nb5JtbqV3RqxkjzeNmoxD9bMs2czkxSYyLD4djvVrbeKZpHYuwEPQdyAB)
+- 2026-12-25T00:19:53　34rsHUEBz3YWpdykWWqMtagE3QKdRJDBUe7sJGUnpump　creator [4LfUwvWA…aPWqQ](https://solscan.io/account/4LfUwvWALw9sD4ubfWgzLpF474e561fwYEJ42EBaPWqQ)　[署名](https://solscan.io/tx/5MRwnbL1SrwfdMyueMo3e2MvgLuSxRxZFSqgbFDdEaxbzwHj5gh1ej5BoB5B6CUebcZaVPoeokZNiSnrsM37FMQj)
 - 2026-12-25T00:19:46　BoitFfR5WMjzGa5Wue8PWMNRXVJCun92eEHCpxdApump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/5bjW5EXfEPpB6SZHqFUiDZVUN3P2G7DZxqz6uTLMx1FWH2w9YddRHfAhudCAGam2zzqo6CLb8f8meWiBDpvNwswX)
 - 2026-12-25T00:19:42　HnEBHeExWVdoPe5xspkmEAYuq2Zxqr4b3Zfo7iTKpump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/viMsdK76vp5gMbdNWS8bTqpBsM8eQRotaCs1WkvSQE8WXy5fG1Z4RhrcBS9qL8YvAyasXnsX12Wnf3Cut4LZaW4)
 - 2026-12-25T00:19:42　AddWaKqAsVLDsztTa4zVzhyCu8AfuZRCs2mfpJGqpump　creator [Fc9UQeHd…23a1X](https://solscan.io/account/Fc9UQeHdMhKeRYKG6jxYe3FZmY9gKXh39BnLv9k23a1X)　[署名](https://solscan.io/tx/5ERi6N8xbeL8YgGS7DTsurM5L1LVAoQCrhnhrY6dPLH5FRpfTMPZUkmSDA3mkKsWWTkdnvYC1kQXrGaEQPirzLWw)
