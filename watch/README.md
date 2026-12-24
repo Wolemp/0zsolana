@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 07:58:07 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 07:58:53 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:05:14　C2LU6VygybnKJRRW2TvJACqJQxXDiY4LGbbJMkSApump　creator [Hf6APHyM…iniy6](https://solscan.io/account/Hf6APHyMSS2b4vDkTtwnN8MpSA8btnBmXxbH3Gdiniy6)　[署名](https://solscan.io/tx/3CZZLSs7wNchyqnMjSRD6QD91DVTPdCGu6MsPVJ8dkcbsfrqSaKaNe2cKFYJZRx2Lw7fFQ9q4hYmVGpvhLs6JXHz)
+- 2026-12-25T01:05:12　9LdFrGp32ZqVdjVc4bH4uVXswXkG8sqSkRprM1jFpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/5cmoRpc2EHiAEhtdTKTK3vJCHE22hJDncbWYtW7WXGtp2tiqfD7Sak3f2KZ4yYWX6oAKT3qwhKLQQthRnsxh6x8N)
+- 2026-12-25T01:05:04　5LvXos3FmmJPLD9Yb7GFyoh3KaF3SehvsWufboyApump　creator [Fw7SwQaA…wyoQu](https://solscan.io/account/Fw7SwQaA4JPaZDEjL3XJQDGLX9EDLq54QKTChuGwyoQu)　[署名](https://solscan.io/tx/211wBaWajqtyzMdyqVaKUb463QdBJ7omD2HXxUmcHcu4kFc2Ybod5BiLrxR1z5ELpDxAaifAoWgnnNWyp96pxe3t)
 - 2026-12-25T01:04:54　5ry4t8ZQdao7ddSu3Jz7MVtpCGLx479v5Q4VxjsXpump　creator [AifqffVt…3JDzU](https://solscan.io/account/AifqffVtd7pmj2Yd3VemY18K3y23VQvRHxDnZiC3JDzU)　[署名](https://solscan.io/tx/5PFVVt6ZA6B65WduwNYxJWKBPAbCX2w8Aoe2mVG53j3UjfP7YKK5UnPSHJqdmCiHUM2TsqJPFfsMR14FdPicLv2E)
 - 2026-12-25T01:04:53　BhSmRZ2zGCHZsHy1cyfHAJbGuUPQnGs7nu1LkwrUpump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/3KnWL29j8o8SQjNoXwWWAGBXBhjh2XQ7BZLTVUNsVha3KSwQ8DuvSxhAkrYZ3FtBACYpyyFzRMAFT2BKm6XhA4Mh)
 - 2026-12-25T01:04:44　Cya7h45ET4StNHxHgofqies9W6JhHHdFgJyX6ZCUpump　creator [CUp6ZZ5q…1fCda](https://solscan.io/account/CUp6ZZ5q3puwsjNfWsBQy3bY59CbcNbbFUJxcCo1fCda)　[署名](https://solscan.io/tx/4TiUd1S5bUHggdygrqX4rqktCka3T5CfBWwS8MDPFTC4L3WDi7dmjexwsXhHzdxotpC5aAdX8E2JzUTGrhQKW8is)
