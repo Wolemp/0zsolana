@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 03:40:50 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 03:41:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:13:51　FbNX8kPUR3Fg9og3pv4qgNLNrx24q6uioNUgk9Upump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/EP4fh2v5B6cxHqov6TgAFi8xCTQUhKEFuKKiKSB1Ppcvxr8dM51U1kGpXYixj1rW4Tt6zj1Fsp7HqhRVTUWnA7h)
+- 2026-12-25T00:13:51　DZioqmzorT9zxV8QZWb7YtJLfu7AoEmY5vyLs3Fppump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/3cw6zkSzsMntxxmfxfHWdMUDNBQej2u66ZfTSz7STDLuTh73yhgxdm7R5q6Gkogd1wxDgfQbTsakg22zzrPKEZuH)
+- 2026-12-25T00:13:47　DCjhZ33gyPuKc5KVCYdGRxFxYvcPCK9jDwVfCYnWpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/4PyHnhwf36PVvQmMgyZMh9GW6yaAMHt4zUi9smCdzryZ8sJPBEwYmtMe9mirqQuZRYQDZGs4WAEJRWVbUYyWJQhC)
 - 2026-12-25T00:13:33　33fLBvaCoJzRQZ7X5pifNH4oENd2GAwdAwzASnKzpump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/4KE4p5BfW2VbGbNDs6VokLQzp1xRR28p6bktkUWRvFSCPQUxbE3CDgdjx7FwHv3vRtJrpvSTTojBQwusU4ukTJ1k)
 - 2026-12-25T00:13:27　8ThoLyRPseacdhXCGqgKPHtimYabABMEwFVfnCGVpump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/Q9HdvxS5qnux3W6ckbpLh1684syy6nR1FD2vyMxL3jMRPPbiHW6L7Gr7xJzyyMtWSLYjES3QmE4uGBKV9YvncZX)
 - 2026-12-25T00:13:24　A8JViMCpEfY9bDQx6iw9YkU5gMNnmfdcUGB9bwXApump　creator [C4ixZECu…wSycA](https://solscan.io/account/C4ixZECuC1cLjwe1sLmSouuD5nHBduJfsYseQ3vwSycA)　[署名](https://solscan.io/tx/2w7JWoDLSezTvW3NBkqWp5VMYBNnd1MbKene8HeBtjpiFB1RA7U4aQ9BefMpNgvodAKvuRRQEqEtiqy8VeFW75pP)
