@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 07:24:37 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 07:25:23 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:58:29　9wJrnu5vMRv2qJ491mQwH6yuVZGajwxgpPBVUM2Gpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/2ZtHHBECHjFvaSjcZh1dJCxAHLL1XpS4FuMKctRxAJqXPEpMW4SWS1XAnhXrKh4J2uzPNjf2pUpHfXiffSsWPLt7)
+- 2026-12-25T00:58:27　Qi8WMf2jvL3vUwkct1hy6ERXV1K5T4K2dLEYbSSpump　creator [BpmqDkGD…FydZM](https://solscan.io/account/BpmqDkGDfs1dgCq48HQM97uqLPYjWLWRz5RUZ1yFydZM)　[署名](https://solscan.io/tx/4eEoeaNxe38u4ZZYAXQhAfmJfYLZ5AGXdZvyypJcAmAuGnpALKY1TTqnjpj33HrfdrdqjVVdNAvQVQ4uW7Zvj3J9)
+- 2026-12-25T00:58:25　699hzF2NLhzJKzoYU4ChfcW7RKBsTc6GogsJ51LHpump　creator [BuSVfzEr…Yfshg](https://solscan.io/account/BuSVfzErsPNWrZ9uZ7CnnVKmHxPQTcnQFex27SuYfshg)　[署名](https://solscan.io/tx/49AFH8ZQvgL62s8TqJszBfKD1VgL3zm6ce4DNXypzyXTiBqVwFPShRrjQDWCY7tMdEKAdJ1JxsDxgLC6N5nf19z1)
 - 2026-12-25T00:58:12　GcNzHg7uU8JRWnNCKp2shs1w6nETa7ZLWiGdaHLupump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/58Y65FsckQdjnj6MhdphngjGeZDofqE4XDRDXtr984T2YyaQFnapNo42LQrJCqgj9iWy6oRzqCRL4gT3HGqjt2Vs)
 - 2026-12-25T00:58:10　5yKeyfFfKUpzPv1w1upXZ6puQ4q137sRhdmd75uTpump　creator [BuVZccbs…qnpPW](https://solscan.io/account/BuVZccbss617YfAciabzmKEV2cAVZ411VRdHxgwqnpPW)　[署名](https://solscan.io/tx/2wntnmZCA7ZEvWEWEjV6wv9HgYZq1AFSLp8Tunp84T9HvJs9ZjkUgf3wUKuvtPQm5eAibLns2eoyikeG2qdbd5tf)
 - 2026-12-25T00:58:00　2nSvXmeCdTgMNXYM2JgG57mhaKMEzzCnoZAqtVm1pump　creator [BWg8Ho5L…8yors](https://solscan.io/account/BWg8Ho5Lz4CSz1d4pwJJVsYBx5oLzS3yshExFuY8yors)　[署名](https://solscan.io/tx/A21NN2uGF1dxxxv8GXXcrEbFQnugcndD2ce5weZg9dpJmJi5R5oRjC15kWaDyKvLRKRRcGwXb5YY8pRpZ9uuXc6)
