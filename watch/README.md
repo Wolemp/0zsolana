@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:38:12 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:38:58 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:13:53　DX5omL94m1FRkBC6eruZSmKFxorRw9qex2GTETxpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4NFi1p36fKoeppKsyDhj4Yk429H8xjaV891GgRA8r6cEWK8mesnKKPKCAC3dqPeWMkBfYxNGjYhJQephsa3kAbjk)
+- 2026-12-25T01:13:52　KkTiZkPX46AWsX6rZBt2Qkj7C8nhZVPGkenqxxzpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/5M9r3im1eodYkV8FBghvXNqukrMNdRVWnhDu2MUhxNAjTymxeDZGzeHNpmGmFePm3GUykvfMCGibZnkzMkgH2DEP)
+- 2026-12-25T01:13:51　H5fL7eY5hXWZuhutQK26Ugkkz6J8ejU7S4WQmBTgpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/2yi2wYXKd4RJz1u7tP8uSyjgAv7ScxtcRFvRNVLdLwT8xgZs9GaJiBhRytHSqsTSWWLXCWAraACTQuAgvSkXNPAR)
 - 2026-12-25T01:13:45　GvwxBTApfQPk5Nj2q9aozomfFP5u4AqLbnjoDsZzpump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/PuCKKCXwRCC7r4X7DwcpfW8Bu8BBbpwc18B7ZmiuABNxMf8U2zk9p13k1LYZDPEXETudosLu1ndzXeT9FL1Ntvu)
 - 2026-12-25T01:13:42　EsuFPKsrpS9JFPYBwNRXSCSaedrCqxtCEfY9WsDwpump　creator [2gQEVVk4…ghAYm](https://solscan.io/account/2gQEVVk42rVx5eSf2QG173wgK9H9JhdHxCmCXxFghAYm)　[署名](https://solscan.io/tx/vcGjh9fU2CZbJsYReFSLEdUTCN2FJGhfzqkT13xXbJteSXKnfZSHrFo8Fy5jg4jN4FT9jgfR1obUpFaN4vfyrWR)
 - 2026-12-25T01:13:40　DybaLs3kVath1Pa6arRKjbdX6gq3CgzRY2suZSCPpump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/Ec9w4JCsNRXPMV5Ur1FyUk1FraLFaVeZCXiCDkyrjSWv8DBcnEDjs32UxGo6byn8xcmbpZdY16fCUqD1EGmSqE9)
