@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 02:36:39 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 02:37:21 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-24T23:58:05　9y3E7Sk9x7fg37XTAFHEfRCVMAaCc6dsLLeb51Ahpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5TmX2cgXTG5NrNBAmunwxxSLSUgff4ktHRsH8YhpBFTKkfTAWModKYrUZeD9Fnjxc8mL4xQ4WEn2wicxM6qQfHmh)
+- 2026-12-24T23:58:04　EFUCeTQzxENZos78c3skQZhEUTvC6JjrRTq3uX8Kpump　creator [7x7kwsvp…e56kH](https://solscan.io/account/7x7kwsvpEzDMhTqArMc2rqTUiLV2piEfL4p1uKe56kH)　[署名](https://solscan.io/tx/3jWCDQR3Zt3YzqKqFd6dXcG1Wbnqz6KJTwBhTxNBUmLNnvL7N7zEyjXUnKHuHhMjpUdZ8mQAj3cS3rqa1QrVYJWY)
+- 2026-12-24T23:58:01　3DebjiXunSZyf164hUpKtahpnW41cpF4S92um3frpump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/2fLHwZTZeijrEebZyBZFWrJUsnfhNt5KWu4E5Uu7GkkVaSyVv8odHfmJMC4akcnnGWxVcWFxChcSX7LTFJQvMtbU)
 - 2026-12-24T23:57:57　4wSdVu78SCWaqDZ46vTxshWKFpsk1T7NpmNvoMF6pump　creator [GSqcJ7nH…oK37D](https://solscan.io/account/GSqcJ7nHZxckm9VvKfZ7V8rQg9vEuL7YEqaZLThoK37D)　[署名](https://solscan.io/tx/5Ff9fxzpdXtvuwz4hCNnAnSWKuRpaQtrAznzq3dpR1KpkSzCgfh7iKHLJFGyEqEezd5sWMSaATWiMv4TSMTp7K9N)
 - 2026-12-24T23:57:50　Gn2CuUHgo7ADtFPHH1dQ5YATUSP767SaSwsPwy8cpump　creator [6FXZL2Hs…sqGaN](https://solscan.io/account/6FXZL2HssY7RD4tCxuw8mr5nUNy4YdYFJip7XJCsqGaN)　[署名](https://solscan.io/tx/632Qj8fCEDvT1uptSvV4KPzpTug3vxuEgiJ72v1sU3ZtMNLxC2un68YnjR2VbxmUbrWt7taMR4oDxUfdbbcTdN2t)
 - 2026-12-24T23:57:49　CadR2ypo6ho9tytABnTUfVKKPbRhJdiMT7Apkr37pump　creator [FBaNKE49…zWXub](https://solscan.io/account/FBaNKE49kgeXaXNb7NssT5uPHvmfA3VHfqM8sfwzWXub)　[署名](https://solscan.io/tx/3CTeNsBBHqveGdghuW1XjmJ1RikxiLXJ3T3Jo6UYcB3SaMcaTimDKqmv53T5La5wtEgx7C2isn6C3mDKnbw3RSpx)
