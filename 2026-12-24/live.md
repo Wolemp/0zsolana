@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 21:57:23 より後、**2026-12-24 21:57:23 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 21:58:27 より後、**2026-12-24 21:58:27 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,6 +21,7 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|21:58:26|3UQUKjhM…pRtUd|なし|SOL 0.001|[取引](https://solscan.io/tx/3WETFkW6KpcBYWxFYRKqxRHvKKqRAsnVMwuzamwzfJ2AfXKLymj9H9Wy7Le3otMhQzHc1UGNorkMpBhot3AEqDVP)|
 |21:56:47|53q5wUjL…C8WM4|なし|SOL 0.000001|[取引](https://solscan.io/tx/4mwdQCTeZ2uuGUGaoQcSMowdkJZ64xHMQawAWUU24v61cxWTGxhZpy8EvmgpJ4Hv5P3j8Jb4ruTvRJov6dfHMYBD)|
 |21:56:41|53q5wUjL…C8WM4|なし|USDC 0.0001|[取引](https://solscan.io/tx/2Ejx7Lctsmxtik3pya7sznyzoAZzCoc8XCS8NFSyMagvMYDtMHpPuHiKUUdrTyeXTHj2Coz32GZSVmWUyr27Vysn)|
 |21:55:28|8psNvWTr…aVRtf|なし|ZReaL 1.724002 / 別トークン残高変動|[取引](https://solscan.io/tx/5jY4dP9snDbSKCNsZWTyYUjrt4oRxf7J5UTU31CXGevTTszJ8c4m3ppfSJqsJqrXSGvMYZHYCJjihhVJ6pJ3XzUq)|
