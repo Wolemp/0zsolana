@@ -1,13 +1,13 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 21:51:49 より後、**2026-12-24 21:51:49 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 21:52:33 より後、**2026-12-24 21:52:33 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
 |アドレス|署名数|SOL純増減|USDC純増減|USDT純増減|ZReaL純増減|
 |---|---:|---:|---:|---:|---:|
 |[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|5|5.894494382|0|0|0|
-|[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|1|5.646298032|0|0.0001|239.06643|
+|[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|1|5.646309143|0|0.0001|239.06643|
 
 ## 新規ミント確認
 
@@ -21,6 +21,7 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|21:52:01|7PwmbVPr…7m1mY|なし|SOL 0.000011111|[取引](https://solscan.io/tx/58KTPky7tUaaohXGTL4Q8CjisVhSNduzAp8GakirTsp7gEsU9tcgH8RN6DgjPtkKvBkAyqwiQykyaURjidFkHN8H)|
 |21:51:02|7PwmbVPr…7m1mY|なし|SOL 0.000000001|[取引](https://solscan.io/tx/5ch2zuCjmpyXmCQH7pcjUUnz8VS4LDcRGKURoukNr4dCj2p63zDbdLYH2P1dXxNdJwiJZkH1HSGXGkbpkMiC3HtR)|
 |21:50:37|53q5wUjL…C8WM4|なし|SOL 0.000000001|[取引](https://solscan.io/tx/5BEnX9K76VNcXHJQiaP2okaZnnjRZSdY8M9dx4YHvqKC2xFK63AVHarQzk9ZXajx71n7rwcoqDx5DGCDgR9vXdoL)|
 |21:50:17|53q5wUjL…C8WM4|あり|SOL 5.412666718|[取引](https://solscan.io/tx/4FvyXwGwj77KJ66aoET8K6wdK3xYdSxDqXjTnEUGRVRJRBh9kxqMKLy5g2Lot8ch5ZzTxpDjcNPiv2HuErUEpJ96)|
