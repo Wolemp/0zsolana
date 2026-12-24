@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:02:07 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:02:50 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:19:17　4wfHBis859TV5ZCsZMSnhFfFdSnfgJf7BXsbU6cFpump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/62NacWtsNZrNHukCWZSEdxE5vWRmxbSwWcXstBaGNTsz3gwTqunJ5bMxy74vx9RGnCDZwPJ3N9XjiHQq95QoAfqn)
+- 2026-12-25T00:19:15　7T1toNtMz9phcXDVLoH6iCXcETva9hXqUtomGsCpump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/5j9FXX5uRZDr1bKykkLpi4ojbT5X46fpVUCme6fwhGPkapRP7uDJGZoFnANrRKZJMHohxywhWCHE3DWhqqQuS4ce)
+- 2026-12-25T00:19:10　CrN8nK2wx6Y7x5cn8aFUXq1BrNwhGLK6gwhL1THBpump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/2ePNZLCrgCtDgQZQtr1qAv7E98ZHDtuLcEud6Sn8P6oBRMJa9D8e134qQzkJaVzwd5RSMYiQpTu2bTeHtVvnPJbG)
 - 2026-12-25T00:19:02　21DtQmcWk7yyS5HMLiTkh1Q4WJo4zT8rDpHSQ2Dfpump　creator [BuSVfzEr…Yfshg](https://solscan.io/account/BuSVfzErsPNWrZ9uZ7CnnVKmHxPQTcnQFex27SuYfshg)　[署名](https://solscan.io/tx/8xkM437Z4CUK8boZ5Fe2SotJcHREM9wiKCAcYEHFA58aMbQiUEKDJPpyAMqpkJf46Vjhk3YrUArBgbwbQ6Myjhp)
 - 2026-12-25T00:18:57　GGc4WoKqhn9hRt3jz8behHwT5RCDwbLuuLU1Q6f8pump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/7P6ZhCiDJyvzc5BPEpFmVC1TVghcFVxfCTTmcMGJGkmJMTbTDs3H6uruqEMqU1pnozuTDjpvB9skkKgq3XMzYFH)
 - 2026-12-25T00:18:52　7K2Ti4AuDDGWegzMRFLb4gYJajExzbr21Ktp6sZ1pump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/3Yxie7YDryc1gSP2UZyySgLJSUxDF3CvNmBkh5cnKK76LNDVBwgsuwWPw6b3sttJk5AvnzscivWMWWtpmkWiFn1R)
@@ -798,6 +801,7 @@
 - 2026-12-25T01:41:32　7PwmbVPr…7m1mY → HWEoBxYs…L5yoY 0.001 SOL…SOL  → 69xpHRvB…UbLar 0.08244 SOL…SOL  → 4AMGF2hf…avx1d 27.39756 SOL…SOL　[署名](https://solscan.io/tx/3fG47LmNgqsWRFzunEftHMkzzKoKRmqLWK6AjPhK2qY7jHr1FNnLAkqqFHPYKuPHTCdRUTzr4TpM7wyhUZEZVMKe)
 - 2026-12-25T01:41:02　53q5wUjL…C8WM4 → 7PwmbVPr…7m1mY 27.5 SOL…SOL　[署名](https://solscan.io/tx/2cRa9uHtQ6PUCutgNTxhGTiEXJDGSpm3eMNY3bHSH3aQQ7sWzzuSCP5Ki3Uk9kHQZMmXPf6VoLRr5MHkgYMWwT75)
 - 2026-12-25T01:39:00　53q5wUjL…C8WM4　SOL純増減 3.311152703　[署名](https://solscan.io/tx/wmaT1VVb6vxgovGFVYfX5ceGfcuA91Fz6DuKUFsSRn169b4rv9JWwLcTSZLvC18u7eCJAQ5sFaH7BvmQqmc4bxZ)
+- 2026-12-25T00:19:14　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 317.667396 USDC　[署名](https://solscan.io/tx/5ucWYTaeVgAZDwpzxftVZChRz3yucTv4a3LVQXHn1vVrgKgaZ89XeFrusmz4mnrz3udXxdAmNjA9MvEqDLP8xksc)
 - 2026-12-25T00:13:42　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 668.961312 USDC　[署名](https://solscan.io/tx/42JuvF39j1Ji4YDs1UiVx9kd9aESEgDcogdXhQHBMj8yNR2ksSPWXk5KTktfNWijvHbEPznfrEF5o4uYS3fLCAN)
 - 2026-12-25T00:13:10　KfHbT5Jr…rzMFQ　SOL純増減 -0.0000053　[署名](https://solscan.io/tx/5TroPuMP2qUrfNMd6NGoc8fWHZV56LTvCReuGB7SNe1GrJVrs7egf3hq3EFeeAdnr9BHRwcP8345VgoMPTmeZXoP)
 - 2026-12-25T00:13:08　KfHbT5Jr…rzMFQ → HFWW48Ws…XMDww 9.693121571 SOL…SOL　[署名](https://solscan.io/tx/5sNfCEq9rzvgwtz5XuochEMkac9xr6yx8zR43yCrmktPJoxmEEVTy7SGEjC5e2TKSxPDqo23x8fijKmsK5uceLSx)
@@ -828,7 +832,6 @@
 - 2026-12-24T23:23:30　KfHbT5Jr…rzMFQ　SOL純増減 -0.0000053　[署名](https://solscan.io/tx/5Dn5tnZCztLG6KvaLoQ1xkSSBXEhpVs2FNfQUEBiucE25zSWNaU4zyBJkGtkDkPMSzzPmRw3tvvFY4GikrX7G4Zf)
 - 2026-12-24T23:23:28　KfHbT5Jr…rzMFQ → HFWW48Ws…XMDww 5.268671806 SOL…SOL　[署名](https://solscan.io/tx/2dVodr24B9pdNDpCcZRayTxwjFRvqge9gBU2CbN5oZrapzCDGLY1e4j2t3LKyX4MrAEz7nPhRp9xgKYFq8v3NgQ7)
 - 2026-12-24T23:23:23　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 616.957977 USDC　[署名](https://solscan.io/tx/3ChrSgJyzQczw4o5ofQcehBkLBfNHjgDLaiyytyB3UMfthH3U5ZrnLH9HW1EEHurPPBRNzVgMgi13rSLDXyG7aqg)
-- 2026-12-24T23:19:24　7PwmbVPr…7m1mY → 69xpHRvB…UbLar 0.028226345 SOL…SOL  → EevaH38f…iof9P 5.617042798 SOL…SOL  → 3UQUKjhM…pRtUd 0.001 SOL…SOL　[署名](https://solscan.io/tx/5QYxHZFNCf418x8FtLNtkJqcb4sMpK1tAbdVZu6sL4WQudXZCGSreyWpdEvxPRFnQbGyjQt1yaVKj83FhjfXhAQg)
 
 ## 調査条件
 
