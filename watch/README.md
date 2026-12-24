@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-24 23:58:33 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-24 23:59:14 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -8,13 +8,15 @@
 
 |対象|署名した件数|SOL純増減|USDC|USDT|ZReaL|nSAI|
 |---|---:|---:|---:|---:|---:|---:|
-|[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|13|22.862821488|-0.08753|0|19589.818142|0|
+|[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|13|22.862822488|-0.08753|0|19589.818142|0|
 |[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|4|-0.018959|0|0.0002|551.69153|465244.124343|
 
 ## 発行者とCAの検証
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-24T23:23:02　5sG9DwMnJHKhfiqKZcqsg6BGgrg1TcWhMzbCiBzBpump　creator [B3gnLKLC…6XWRi](https://solscan.io/account/B3gnLKLCZfAvGuccwBFdNCYHeHn1169pXmGR8UV6XWRi)　[署名](https://solscan.io/tx/4XsKMCDja1uEaWZPgN48zpgq7fTm4nfJiqzeUEA6ZsNRKRd8g83141KT1443UANJaLaVVLhdBdJnmGeadhqAmRnE)
+- 2026-12-24T23:23:01　Ebt1yPbgJWfhgPbJG97Mmcqoi1SJnY6YsPtZQCbGpump　creator [CatSKZZA…uzBkc](https://solscan.io/account/CatSKZZALpGpRcL7jFBXNR8QcmCoQbLwVGE8ZviuzBkc)　[署名](https://solscan.io/tx/2dc56qZi4xMXAYP9XnCuNXxsPxoTsi4nKNCMURwdTEUFgYvAVXE9ucv4BUWnuk35EGsSihDHuPE2AgwC3AuKCp92)
 - 2026-12-24T23:22:55　6bUPvKK44WR6GkMdiuCfH5Xuijh3v9BAG2b1bFyopump　creator [AzU6wSSD…TNq1S](https://solscan.io/account/AzU6wSSDkeRBK2QT2yfiz8DJSNDcZsMHZoCAEgPTNq1S)　[署名](https://solscan.io/tx/2toL8s96c1QyyhwmWEM69buvHqCR7zDPTjtEDQNaeLFBFz8uiBAy13AnFshVbQgjNffFrUnAojA9M2qr3Cn4jXPw)
 - 2026-12-24T23:22:53　G4UyEpZX4Wbnh8xXpbWAQaGjp3Svj8mJ1VXEjpoHpump　creator [86skmaeU…QW96W](https://solscan.io/account/86skmaeUh7GtyhF3Gr9E3b8QKwzHqn83cuwEupGQW96W)　[署名](https://solscan.io/tx/5GHzAphSWPLEJxH346THwD5fCjt3KqEWbX4gyN7iz1KpUqSSokSaFFcXYx2dqcnUkRifM4ubaVamR8at7tRAQTZq)
 - 2026-12-24T23:22:35　HXMrF1gdXfPSxkjBsGnQJYjFMHSXA8wxLZDx5ByFpump　creator [AeWhSuQY…6ygoy](https://solscan.io/account/AeWhSuQYHuJvdNLH44PsB1L5dhvvpP9ipEkQg456ygoy)　[署名](https://solscan.io/tx/3goLwEGgPthb6RVTwT92mZyhc4d9VP7UMht67G8fgRPXg9otHXEgHRmBzsPkvGJFW4MxotoSwDKQA2nuqUjo3zpr)
