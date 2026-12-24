@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 20:09:28 より後、**2026-12-24 20:09:28 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 20:10:21 より後、**2026-12-24 20:10:21 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,6 +21,7 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|20:10:13|32tRbPR3…XYrSb|あり|SOL -0.000025638 / USDC -10 / 別トークン残高変動|[取引](https://solscan.io/tx/3hWQTJ18rRn6krMZgAJqEvuDiBHL8LtuGaJ3Jfrt7ui6Ez34o2nVawLjjQvoeGadSAZN6Y21oBegJhGuBjSSxMgZ)|
 |20:08:47|H1bBTTpn…z3rgX|なし|SOL 0.000001|[取引](https://solscan.io/tx/41g6QUZzvHK4CnCYbjcPHB6g87y3gSjYeRV3Cjo7zYM6SBSPsZH7SgyrUiBhcUNWjf19wRJbrU5XJ4LSC6dAWhqj)|
 |20:08:41|H1bBTTpn…z3rgX|なし|USDC 0.0001|[取引](https://solscan.io/tx/5P8PFsiWVrwoawYBiV9sW3py2fBeywdhHxYMBUU4rEJx5LwqdHQ1nTm9xgfLnRfM1RTTVF7EGzaHrd56AUFk3Fv9)|
 |20:02:28|H1bBTTpn…z3rgX|なし|USDC 941.712938|[取引](https://solscan.io/tx/45nURKRLgRCi5boCwcao4ULnAQqqdBsUb2JYfF9UsHe3nXAWL9fNrn7i6Fu2qS2QoAGC4Yf2S4rmtVya1EBuYoE2)|
@@ -57,4 +58,4 @@
 - 重点31アドレスと元のZReaLミント等をWebSocketで購読。主要2件は約30秒おき、他の重点先も定期的に署名照会。過去分は19:09の調査を使用。追加175件は主にZReaLの動きに限定。
 - 19:09以降の署名付き送金から最大3層まで。単純なSOL送金は0.001 SOL以上、USDC・USDT・ZReaLは各1単位以上。高頻度の集約口座、交換経路等は追跡を制限。共通の取引先や類似アドレスは本人の証明にならない。
 - 取得できた成功取引を集計。署名単位で重複を除き、アドレスごとに記録。通知遅延、接続断、非標準口座、複合命令による漏れがあり得る。別銘柄の名称や画像だけで認定しない。
-- 重点先等の最終署名照会は31件。処理待ち0件、照会等のエラー1件、高頻度で追跡を見送った送金先0件、追跡上限による見送り0件。
+- 重点先等の最終署名照会は31件。処理待ち0件、照会等のエラー2件、高頻度で追跡を見送った送金先0件、追跡上限による見送り0件。
