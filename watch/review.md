@@ -22,3 +22,21 @@
 - 主要保有先7PwmbVPr…には、12月12日 [署名](https://solscan.io/tx/3nwAkQzCjUji29iTM2ku72qxxMCtMJbbgQPWtcNCJiNhSKm3JgnjREk5ytTyjdiwfQxD28F3FA4ZLgZ1wVFnXbED) と21日 [署名](https://solscan.io/tx/5mTbrVpUXkLQAbYZzpnARv8Xzuwm16goS6tzf5TNn9AXKoEeavqLhfhdarTBriMriQZdi1LqqtcqQsV8ye5XBvH) に計465,244.124343 nSAIが着金。受領先はどちらにも署名していない。21日の取引ではZignal・旧ZPULSEの入金経路と共通する署名者2件が出現するが、共通の交換経路でも説明できる。送金サービスの利用者が同じとは判定しない。
 - 12月16日に53q5wUjL…からD9yHVy87…へ出た644.442644 USDCが2秒後に同額で7uTT8Xi5…へ移った。複数の入金が混ざるためそこで個別の帰属を保留。[署名と経路](../2026-12-24/hub.csv)
 - [継続監視の明細](activity.csv) のdepthは、0が元の2件、1–4は下流の観測、−1は周辺の監視先。−1は資金経路が確定したことを意味しない。周辺では旧調査のアドレスと関連トークン口座から、22時以後に検出した取引を収録。
+
+## 12月24日 22時以降の発行署名と入金元
+
+公開取引から確認した経路。公式性・運営者の身元は未確認。発行イベントのuserと支払人のうち署名した鍵から、発行前14日内の各段階で最初に検出した0.01 SOL以上の送金者署名付き入金を最大4層確認。期間内の取得件数が10件以上の口座では遡及を停止。資金の同一性は保証しない。
+
+- 22:15:26 [BvhnHGza…1pump](https://solscan.io/tx/31CuTj4aqXCyvg9762TzWvzZXFeDTpfYbbuUx5Q729JVEfPGG21n2s76Fe1s4o5jTWDKAY3MPw81GcfpyfmYBRYd)　user HAYowm66…4tW5Y　指定creator署名なし
+  - 2026-12-24T22:12:02 [Ef3on2hQ…YEuGN → HAYowm66…4tW5Y 0.55371 SOL](https://solscan.io/tx/5VzxB5d8ssci4ZS4r9i7YMBh1kQHrUfJjR7kz5JstuC9cyZEUHQKjE92e3aCW1goyQ6unECKeLT4oZbargVujXdH)
+- 22:14:13 [ACPKUwih…upump](https://solscan.io/tx/39VsKq7VeipMz8wzABXAsYGXfU2jqYVdm2vuwRmcFRtCa9ZzG3f1qBLtLA3fFWTCQHVko4tNZfJMY8Ufx1qJaixW)　user E2EL8wUk…KE7p1　指定creator署名あり
+  - 2026-12-24T22:14:00 [GZ5P2XYy…uKDUG → E2EL8wUk…KE7p1 2.163499975 SOL](https://solscan.io/tx/3ReLH6a3viSFCDR1FeTMH5TfNgHTCdCWmSfaXnBHS8jsJk98yK2iHCjRroS8n3FXxbuZ9URMVid4Su8zsWuNvs8F)
+- 22:01:29 [EbfHbXjp…9pump](https://solscan.io/tx/435TUnQ2dEHy6asDamF8yCUX2uMq31xnrM44ZPGKxJQ3LFHz3kntExmzw4t7hQBtaAbPSaMByUxJp3UGEHva5PH3)　user 6tKhG9gp…fThLx　指定creator署名あり
+  - 2026-12-24T21:17:52 [4KdsvcEJ…mSJY3 → 6tKhG9gp…fThLx 1.901155578 SOL](https://solscan.io/tx/2R9byq8EfYTsU7vwHjPRb1NP8yntbEeLsfofHSNgeJYnJt4M7abReNF8LNTLeNQwyiCzJce34N1yA2FmGVZWnRnS)
+- 22:02:58 [CEPSRNeU…Kpump](https://solscan.io/tx/3WzFu6c49cccMzDo7yXqJAPuTKMygQBahA6yJZWzNFk5wnDTmZaj7cQFHvH3qxqLNPUVWBQxgYqrb1ERMxU4Hmej)　user 4yFCNBVN…wvwym　指定creator署名あり
+  - 2026-12-24T22:00:31 [A77HErqt…Z4RiR → 4yFCNBVN…wvwym 2.981604 SOL](https://solscan.io/tx/2zQqLKzMNnQJ7fLn5cdDPzA4KekMyP8C2v4fWZ4UASmWnsKR5kbxh8MjvxSEDZh6KitKwgmjFLapo57UyAQkfHaJ)
+- 22:03:20 [8JuhBKZe…Lpump](https://solscan.io/tx/EjwUUsVSiR96TyAN1rej5QN6yoTYy8H3QDcJWHqRPfFnVViFFqdPLRo1CzmefxUCBjGhaGnB6JhJvapjcTorvcS)　user 61aZGLEf…AR9AM　指定creator署名あり
+  - 2026-12-24T21:45:00 [CBHACgVj…e2b4x → 61aZGLEf…AR9AM 26.993859967 SOL](https://solscan.io/tx/4GRp5r6Vk8yNEyLcat2rJroQBrXsNcV4pburjiMr4hW6t4LUhQiCCgrU5Rdarzozeev9uhhMUCvf2wendx9uGbuV)
+  - 2026-12-24T20:16:27 [DhVJZE7z…59qCF → CBHACgVj…e2b4x 4.664603661 SOL](https://solscan.io/tx/3RT3JxLbws7pudgWuhT1dvetU7TeqKFmwGU82koAx6ZJPkCUkcPVUFCDo4an8UvsCZtkNRKR5pPUzKbJ6ZDsZBxD)
+  - 2026-12-24T20:15:58 [HUsNgtud…6njLS → DhVJZE7z…59qCF 4.664683661 SOL](https://solscan.io/tx/2iEUsfQzeRiKfwptkDDGZjHmX8b9cRNpYFdCvcnY9pcqL425YXdGVwW941qaawxfEtFhLjSCL4TsKxNx8S8aMFpW)
+  - 2026-12-24T20:14:38 [HBQ2TC2g…bVoWB → HUsNgtud…6njLS 0.05 SOL](https://solscan.io/tx/48YSMbhnJsEjDaYQqyhpPJYGbnDqf6AxmoaHGaf9PjNxF1u2eGjPvdsV17fsvBf2S6nAek9t2kaiai6bNpwen8HF)
