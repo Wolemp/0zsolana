@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 06:27:01 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 06:27:46 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:47:20　DqmjyD5egVUjSmmXi5XTC9yN55ZbG2DikTt5ain5pump　creator [Dy1sKC55…c16LD](https://solscan.io/account/Dy1sKC55qW1juiioUmhgP3PZhrxRExgpcHtd4nKc16LD)　[署名](https://solscan.io/tx/3EWpj54JLT7A6KmzJCB3afKyxJTJZCvtGG8FutzTAzTh4v7WPqeujFtf3r9Qe9BbNKgwaZFUPUQjASrnQ2YNGtr1)
+- 2026-12-25T00:47:20　25BeeSfjDEAMRBcSjZxe1crYG3CjWxMfAGhhGoFXpump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/aY3Eq3PZrV7kn5Pdgyh3kso3tvwrksyTiXkd3h65DqU6Tuunc7JQPTbthcUJnnF51p4sndAzQiqjYSmY3WhSjf2)
+- 2026-12-25T00:47:20　B9pCkyYpcseebHAieJLqJjFoMwQx8N3BJ4eG4gKHpump　creator [i7n3Sp2V…tVu3Y](https://solscan.io/account/i7n3Sp2Vk1v96syGsvAFNPN9qFteQwRAzaF2TKtVu3Y)　[署名](https://solscan.io/tx/5fo9zepDhi8yYGVRrDwrDWC5eNkzYdzWSF6kZYSYCiUYxiLLsG21UEbJsR1eHtuz4eo27c2jCLpjBwdNz4tKdRNC)
 - 2026-12-25T00:47:12　FNH8pGvNZTPiemRSBPpGDWFCzQPXu62roNaMCQsTpump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/2oPuoAUkWgYNah23LHfX6uKKDqhWQkCndFLUFfaubRYuPUEqxY6mBkNBWgXAi2EgxhTK5DLfMaXyb1EJT2mRE23e)
 - 2026-12-25T00:47:12　99gKXMKZ3XKphsAyAfotqtSwTvs4afAPHe3QCA1epump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/4Md4A4rtnWwyTgSg7jgXfk5NGwjTb8Q2dSsrDiTntExJ9ur5vJXziUNf2r4cHHV2bH9jeGHhL3N9wmXzyyvd5z5a)
 - 2026-12-25T00:47:12　HKHu3faq7Wj5CEYvwCJeGGVQE2zREhwMqwzmr6sSpump　creator [Dy1sKC55…c16LD](https://solscan.io/account/Dy1sKC55qW1juiioUmhgP3PZhrxRExgpcHtd4nKc16LD)　[署名](https://solscan.io/tx/4xWwBTAsVeRfER359CofXh8TM4Vmu3ACafTvob9rpVrmTJBMwGzsCKovAg2hRMvx5s7Che9YL3akUmNXLohGfSH3)
