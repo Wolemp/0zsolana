@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:57:22 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:58:05 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:30:43　4r5cdCTEDFLqjH3R3ffTxydMGVchMjwX6XUc3prBpump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/UXD2hhPc5EsFKG62GqsXWEz9bedNv8DmywAX955WauFdjjovHkavDehTFbTCs8YtwHnahovu32H71miscj2DMw5)
+- 2026-12-25T00:30:38　9ox7AnUiAKR1qk9cF3B2HxfwEBFEUARD9h2m8cd9pump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/39KyjzRsZ7yENQGzeZY9Z3TvcMsKmUUvso6sT8r2CkxrSVkDskgvz93ckZdcsYoqzRaEiynhzhe3Wqy4CT2xgjc9)
+- 2026-12-25T00:30:38　EjHBHLmvY6HoSJ2VKVUmiTHucxzgu85PhGvyzUNXpump　creator [2r5h1y2b…GLvzE](https://solscan.io/account/2r5h1y2bp8y7jmQw4cam9fYitfqmMLcmKLQvxJ1GLvzE)　[署名](https://solscan.io/tx/hAQUe3QWx11ARvXuu7D8czrNPrGkQCQwXiscHKSjhE151ZRkwstGxRxpuWpF12Gn5TJjLwkEeeft7mYnVofoWAL)
 - 2026-12-25T00:30:34　J59NXuoRy2bFxPaXWAeenqdBfR8H9dNqG1sNjeRFpump　creator [AKCif7Mx…9tadg](https://solscan.io/account/AKCif7MxjMF51QHtSkMSEUKgfUEQRsU7WnssVzR9tadg)　[署名](https://solscan.io/tx/4nKhFMPXvg6SEZTDwK1v7bavGc5sxnn8gfCuMshJK37btJi1YexzxzCgtFTVW3bKGXVWhhqwWguMRnVQbqJLin7Z)
 - 2026-12-25T00:30:34　7eyf8ZYAykV6BfoZqc3uMf6SnZskN77aViFjsg4Rpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5jMw48FiwxDpwc2hFVxtT5jS2nkd7LTwJeLYcHAb1xptoiujQiJMEm3zmRR2Sj2j5GtZqfck1SNxB5qQcVrbUGZr)
 - 2026-12-25T00:30:32　FBJBgqf4XyZfKsC8xA7HLb8p89P7xidAXnbpeGkpump　creator [7g2Mgxsj…M8r11](https://solscan.io/account/7g2MgxsjbR5Tpw9GgQtTXZMQgstXPS3fyJ3rfyKM8r11)　[署名](https://solscan.io/tx/27sjaizjGV4Z7ADab6DKC3F1PY5a4WqUCCkzf7nfc7C9MnZoDnGMetbar4KzLPi2hHYaGdDAZW1wFEmfN1WJmf61)
