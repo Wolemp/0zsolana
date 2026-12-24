@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 21:54:30 より後、**2026-12-24 21:54:30 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 21:55:13 より後、**2026-12-24 21:55:13 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,6 +21,10 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|21:55:02|HDjrSeWB…MPV8t|なし|SOL 0.00183535|[取引](https://solscan.io/tx/3dz2gD8AohrQqKAadSpYeh3bf1vhvvtFu2G4x8ubvAdbGGtai16R1StZGGrf3QmC3AmyRDp3XLmNjrc1upFTGxSh)|
+|21:55:02|HDjrSeWB…MPV8t|あり|SOL -0.00001 / USDT 500|[取引](https://solscan.io/tx/2ud5KtAb4qWGYvYhWy9QHpeJDiynB67JuTT5CGPfpybFRCC2rHoqpcSERESD6m2J3wbvXc4ktS8TgzSWAqFXHFLe)|
+|21:55:02|HDjrSeWB…MPV8t|あり|SOL -0.003109525 / USDT -500|[取引](https://solscan.io/tx/2LpmzY8GczLwT7q5x6eyxF64PUt8NJXArEznV91wRd8xS2pUG94GTnACKZ7KjgdECsX9voVc5Gq5o33v4gxgZsNh)|
+|21:55:02|HDjrSeWB…MPV8t|あり|SOL 0.001284175|[取引](https://solscan.io/tx/5DfuDa2E85Sq1zmws1i5erXsPkFtnPDWMT9cmaDAbG5pY5awpeA5HEjFGEgNvDc6bLSGYjP62nNX9QmH18VBToWC)|
 |21:54:30|7PwmbVPr…7m1mY|なし|SOL 0.000001|[取引](https://solscan.io/tx/F6drv7f3SuU7tf3Z7kpmhFLdVdMQs1gJV3PBNrW55cj8fgPc2nz7HqFppuUCHvYZ4rte57bbofFUxq1sBLt2NZN)|
 |21:54:24|7PwmbVPr…7m1mY|なし|USDT 0.0001|[取引](https://solscan.io/tx/4eoJxTJSB3QXzFhGkFtgo8z1wm3soEE3ze3z6dxipA6pjSnyod4F5QbvF9aJC9JKJ6E76xssQH777nu2SN9pra5a)|
 |21:52:35|9MNSTiWg…Wpkiw|あり|SOL 1.765146947 / ZReaL -50000|[取引](https://solscan.io/tx/5ymzKTwRwHGtyPwEE4smbNeVEjxKX49dVsyaGjHya2Ybgi4YaZ9csW4R6WqyXfFZQCx7GcfX8BMGerNGCKr9MxYB)|
@@ -72,6 +76,7 @@
 - 第1層　Ep1gqk8E…H6EWL → [ARvbpJNKjVNA6zRT8skNBovymY7c8oDUsq3rZrxosxd6](https://solscan.io/account/ARvbpJNKjVNA6zRT8skNBovymY7c8oDUsq3rZrxosxd6)　[取引](https://solscan.io/tx/4ygCaFp2jaDNcm9Z1yLNGkcTiUUz3rbqH5GMStHHiQHie8ZYBiwmTGhHDpp6mYMxWQwA87RQvWw3Su2XgVCbXdpT)
 - 第1層　Ep1gqk8E…H6EWL → [5p3n2vS51MmazN96bJsZbzAMZEokVhEfK36xJ8r4iAcM](https://solscan.io/account/5p3n2vS51MmazN96bJsZbzAMZEokVhEfK36xJ8r4iAcM)　[取引](https://solscan.io/tx/5133RfHimD5YYMRj85fY6iNY7qq2MxhbHeVifLWXptBmp3Eq2vrgGKxXKd3oDcXcZ8F579D4XA2ChKk9SH6drZcS)
 - 第2層　ARvbpJNK…osxd6 → [HJrGwzHtweok3p6gsiSrVcmk84sYdgsiUd7goqWxjhqV](https://solscan.io/account/HJrGwzHtweok3p6gsiSrVcmk84sYdgsiUd7goqWxjhqV)　[取引](https://solscan.io/tx/4iKJvo878X6sufn6fHGU63SZaqUtXDVLiip6Vhqax7aj4YoSE5ZvdbTfj9813CmNpVEgQzQwTMKcA3DswF2JXjrm)
+- 第2層　HDjrSeWB…MPV8t → [3UQUKjhMKaY2S6bjcQD6yHB7utcZt5bfarRCmctpRtUd](https://solscan.io/account/3UQUKjhMKaY2S6bjcQD6yHB7utcZt5bfarRCmctpRtUd)　[取引](https://solscan.io/tx/5DfuDa2E85Sq1zmws1i5erXsPkFtnPDWMT9cmaDAbG5pY5awpeA5HEjFGEgNvDc6bLSGYjP62nNX9QmH18VBToWC)
 
 ## 7日間のZReaL純増減（絶対値上位10件）
 
@@ -93,4 +98,4 @@
 - 重点31アドレスと元のZReaLミント等をWebSocketで購読。主要2件は約30秒おき、他の重点先も定期的に署名照会。過去分は19:09の調査を使用。追加175件は主にZReaLの動きに限定。
 - 19:09以降の署名付き送金から最大3層まで。単純なSOL送金は0.001 SOL以上、USDC・USDT・ZReaLは各1単位以上。高頻度の集約口座、交換経路等は追跡を制限。共通の取引先や類似アドレスは本人の証明にならない。
 - 取得できた成功取引を集計。署名単位で重複を除き、アドレスごとに記録。通知遅延、接続断、非標準口座、複合命令による漏れがあり得る。別銘柄の名称や画像だけで認定しない。
-- 重点先等の最終署名照会は36件。処理待ち0件、照会等のエラー0件、高頻度で追跡を見送った送金先1件、追跡上限による見送り0件。
+- 重点先等の最終署名照会は37件。処理待ち0件、照会等のエラー0件、高頻度で追跡を見送った送金先1件、追跡上限による見送り0件。
