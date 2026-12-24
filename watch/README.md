@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 00:11:42 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 00:12:25 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-24T23:24:49　6YmvHccSCxhoqgqFFAY34ZcABW6fnndeehnKH8jmpump　creator [CatSKZZA…uzBkc](https://solscan.io/account/CatSKZZALpGpRcL7jFBXNR8QcmCoQbLwVGE8ZviuzBkc)　[署名](https://solscan.io/tx/2iyopzSTGD1UDSybDVSYBYnkgPq2XmQdP73x3hQLX5wrJVLa1JNeSjzGoAA96CSLk8xAbcTD1rHSkV62z6uHyW9c)
+- 2026-12-24T23:24:48　Ap4oRb2SB3D2xeX9SNRhHLFmMrDJaAS4mZb4dnwEpump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/Shs1P1sWmQoCr9NLCbk65FKMHoVVUsQaJ1egpyAKFyzcgc2cetPkBU45dAZU3GdXxyEnqZ9T82okLr7MyenrsQn)
+- 2026-12-24T23:24:47　D9jRMpGegmpkjdRsv4n6kP6aEvXcqe8kUXNNbpF3pump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/2f8qB4kB7dzBrnFnVpy8pf9BJr89qtjLuDpvQ8wSD63wt4GmXEQxBBgPQ7tS4CqT56RsbzgYJEpwBBQ6wF3ME24h)
 - 2026-12-24T23:24:41　DvcUU2bFeAtZDoir7sJ2uHFuEtPYuHovhkyE36tBpump　creator [HWiDZVoC…CybDq](https://solscan.io/account/HWiDZVoCDdA6Hx6K1qCqzC3Et6GzaJa4Bj2rQz5CybDq)　[署名](https://solscan.io/tx/5WbE5PY7ajSoR7k8jRkqpio3dgAUBx4WzZv9z2wD7JiNsqm6WGxiE84yPKvMRb1VsU1JJefMZfwd4AqyF5zQwGBg)
 - 2026-12-24T23:24:37　Y5Wd8qaojb4JDm9JcXMfisCb8M4KWDi7dmMo4ZHpump　creator [FM6cmRKE…PrDxU](https://solscan.io/account/FM6cmRKEaRwwX4f1k38A5noDTf71nFkHLvsWCJDPrDxU)　[署名](https://solscan.io/tx/3Psc5CKMxqiPEas9JPWusLREn5WMbkgG8yZQF1i9oWgBt6SWbZvFthpx44zaUYyHHB1bDwyYdCJyirorkmcjFSi4)
 - 2026-12-24T23:24:37　7YFYe8XyT6wv93pQbuhYh7hwbZSNcCupcqUW9Zjdpump　creator [8nsS6BiJ…pZsnu](https://solscan.io/account/8nsS6BiJTbbtWgaharoBFgt1r4YJDUqhpBaJjM2pZsnu)　[署名](https://solscan.io/tx/3kp1T2eZLoKMZipQHLAns5Hai2mmXXTRmyKpY8ijzrYbbCdQ8uk3PmW9G9JEi8usRZQc872jEFctumzPRW7jBQH4)
