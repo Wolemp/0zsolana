@@ -1,8 +1,8 @@
 # ZReaLを相手通貨とする発行記録と資金元
 
-**2026-12-24 21:58:29 JST までの取得分（21:48以降の複数回の和集合）** ｜ [検算用CSV](pairs.csv) ｜ [重点先の速報](live.md) ｜ [元の発行者](creator.md)
+**2026-12-24 22:00:13 JST までの取得分（21:48以降の複数回の和集合）** ｜ [検算用CSV](pairs.csv) ｜ [重点先の速報](live.md) ｜ [元の発行者](creator.md)
 
-[DEX Screener](https://api.dexscreener.com/token-pairs/v1/solana/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump) と [GeckoTerminal](https://api.geckoterminal.com/api/v2/networks/solana/tokens/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump/pools) で相手通貨が元のZReaLのものを抽出。27プール、重複を除いて26ミント。うち12月24日発行は23件。全件で [PumpのCreateEvent](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json) の quote_mint と初期化命令を照合。元の2アドレスと一致する署名者・creatorは0件。取引ペアの存在だけで公式とは判定できない。
+[DEX Screener](https://api.dexscreener.com/token-pairs/v1/solana/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump) と [GeckoTerminal](https://api.geckoterminal.com/api/v2/networks/solana/tokens/GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump/pools) で相手通貨が元のZReaLのものを抽出。28プール、重複を除いて27ミント。うち12月24日発行は24件。全件で [PumpのCreateEvent](https://github.com/pump-fun/pump-public-docs/blob/main/idl/pump.json) の quote_mint と初期化命令を照合。元の2アドレスと一致する署名者・creatorは0件。取引ペアの存在だけで公式とは判定できない。
 
 ## 最も明確な資金のつながり　ZODIAC → ZENITH
 
@@ -36,6 +36,7 @@
 
 |発行 JST|銘柄とCA先頭|手数料負担|指定creator|入金元・金額|確信度|
 |---|---|---|---|---|---|
+|12-24 21:59:30|[Universe 5qxZtyG](https://solscan.io/tx/yoTiCaHXF9prGW1F1zke8BrZ6V66kdhSQ9TWEBi7yTmp387DwGdVmvQsqNBKDDS55fg5Ui7XJdMbjUT8euhPhvy)|[3ahA2yKY…J6r7](https://solscan.io/account/3ahA2yKYSvUpUoka3ffpUYhMur7ZGNguZGm5Y7RQJ6r7)|同左|[DuDRHfWK…xsRg](https://solscan.io/account/DuDRHfWKkPSBBRYx7g1HKtnAduFGpk3HBxPHY8yaxsRg) [0.032223387 SOL](https://solscan.io/tx/3g31vg6K4JdirPXjkEkF5bSdms4gyuGWWUsu6te2YFVQXpokQfhqnkA3Mdub1YcCT6mmokGZxZy6QsyUHy1dkVct)|高・送金命令|
 |12-24 21:54:54|[ZUC 5BkJjJx](https://solscan.io/tx/3MQQpcVe3ZoLdpShtHjhVyehXVn52ydBL679oYpFN7iopuNgE1yY2BmyshbnvTusA36unKNQqa68duNZRYp5NfJn)|[DTFnwSSX…2E52](https://solscan.io/account/DTFnwSSXqowCHzm6DZFitjcQLeLxEbPri5YqYyZf2E52)|同左|[6tckHFBp…LoDQ](https://solscan.io/account/6tckHFBpiJ8YgYN8FUskvtvTpXQZ55g5LHeo1kvELoDQ) [9.570718846 SOL](https://solscan.io/tx/jQTJ8sEA9Mgu5duatCwh1ooGn9HxXGfecSLhgK3JNHGD2nQTV7arc9RrKP7aLQ7MNnjhMxcp9KmzLGj2M17pT6B)|高・送金命令|
 |12-24 21:54:46|[ZUC AwokaYo](https://solscan.io/tx/3jEEdFdEwcMn7Cv4DLjy624HAttGbd3oS1xFCBsiuA659AotFFgxaGAxpBUzkyQ4f1bNPT2EThnzqV246Ahj9Qd7)|[FDkjASp4…DGve](https://solscan.io/account/FDkjASp44bJTvS6kCfcqM2zh4Zgnhhg9KNtNe43tDGve)|同左|[4AV2Qzp3…vfGh](https://solscan.io/account/4AV2Qzp3N4c9RfzyEbNZs2wqWfW4EwKnnxFAZCndvfGh) [0.9905 SOL-net](https://solscan.io/tx/5WHNJxn1sEJ1BWPa6STfoMPV8QCZd2A3HFHoN51uCvBLJzQa3mD2ApVfreT5SgjnhnG3cYRFptXtAPGyt5KKv79y)|中・同一取引の残高差|
 |12-24 21:54:39|[Xignal 5SNRgBW](https://solscan.io/tx/3jjJGJ8eq7A4huLQuCBo8kAAUSJzjSZ7grfsXGRBSoMRDeYqSQyk1xrMvTt1F9yeJNTbQDoMTdJeXthXm7HqBetu)|[DTFnwSSX…2E52](https://solscan.io/account/DTFnwSSXqowCHzm6DZFitjcQLeLxEbPri5YqYyZf2E52)|同左|[6tckHFBp…LoDQ](https://solscan.io/account/6tckHFBpiJ8YgYN8FUskvtvTpXQZ55g5LHeo1kvELoDQ) [9.570718846 SOL](https://solscan.io/tx/jQTJ8sEA9Mgu5duatCwh1ooGn9HxXGfecSLhgK3JNHGD2nQTV7arc9RrKP7aLQ7MNnjhMxcp9KmzLGj2M17pT6B)|高・送金命令|
