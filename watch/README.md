@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:51:24 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:52:11 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:16:57　HXU8xHEb2iU9jkVbkCtmqfuwoRENyfJJE9m1UHzvpump　creator [5a1poYMc…Nnc5p](https://solscan.io/account/5a1poYMciUQhtpKkHivicKAkBCMAE9DxH86dGKvNnc5p)　[署名](https://solscan.io/tx/62r22nbmtUcv6mmutHJ4miFzT43QF36P9sRQWLe8dnFhpF197H8o5N9qAHtMjPXEwQP49wd63mFpfiZGDDkiKVSk)
+- 2026-12-25T01:16:53　AKShA5FXWBQzn3NUgCGV7ProhVr5cf85CjzriD6Rpump　creator [DiLe7hhd…X6Ns7](https://solscan.io/account/DiLe7hhdUwioyzWAGrkE349zVPr8pnofT2xNbbnX6Ns7)　[署名](https://solscan.io/tx/b4n85jSLjXjAJYxPkzxpqNsZremLhphPtLoCUPtbDNznBvLbaSzVzHJZTBmWvbYie99eaauY98L4L7aNw4V372E)
+- 2026-12-25T01:16:46　5CUs52uKkiY727oGbGDUr42Y1PRye4HDdesc2KC1pump　creator [E1cQdYZU…Egn53](https://solscan.io/account/E1cQdYZUdZ5NefETnXdNRfZUvyXeiKuEVDQFdQxEgn53)　[署名](https://solscan.io/tx/2njoEoABAqFREQ7Av5hc7ToQGYEsvAKqmiyMQySikrTDh1xQujgnvTVYcerVLrHumPacxs3KfPN8yxKf878K6fny)
 - 2026-12-25T01:16:42　F7h77TCVW4Yd9yreVZDqHaMgYBEVMsewjAkpUDY3pump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/3swfksHA7oJuvNJzwxTGH6uyXrTHdMiwJ3GdQk9HkbnkhC9U4J8PbNnXMMDLVygKWJfXDHGpPjBFjtYp2A1di6No)
 - 2026-12-25T01:16:32　E929QaEKybhGAx7D2cXAoPfF1ZZQVCnr8kLkmT6Kpump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/2Rquq8PoU644DvzwSK5ziG7pqZ5fCyeFJRWqHgvQxTtrmjcQEAqzRWGgH93koz3R96wGypz5zU7uL7295iVM4QZH)
 - 2026-12-25T01:16:22　AxQRxJbJQhQpim4dn3kfro5PAG2NyeYFeML7gvi1pump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/4UTMhC3mPbvtfaCKyDzZnE1G6JPyfpQiuUxTXUkUi62BuDgoKPpQPEfHoiP9LY8z3RAa14ZLt8hJKy4rcW8L7pdB)
