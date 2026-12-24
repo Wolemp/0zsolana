@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-24 23:24:42 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-24 23:25:20 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,7 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-24T23:18:24　GhsAUpXP36rqrnP2jGQ8LhvHobML7vvivxPpaGgMpump　creator [CatSKZZA…uzBkc](https://solscan.io/account/CatSKZZALpGpRcL7jFBXNR8QcmCoQbLwVGE8ZviuzBkc)　[署名](https://solscan.io/tx/4j6n9yDiFyGUv25yh4PPB2X2oGZEk6Gt95j7UJaHXNN8s6VjfQeDGuCaCBgj4G3L1NCkWQaXFcnV4JQ22qhj6pLr)
 - 2026-12-24T23:18:12　5EoaKmRr6gNt58vLDQhp6i3WdZLyb26qhRgwssPgpump　creator [2r5h1y2b…GLvzE](https://solscan.io/account/2r5h1y2bp8y7jmQw4cam9fYitfqmMLcmKLQvxJ1GLvzE)　[署名](https://solscan.io/tx/BJtbFsWbWhoLr2uLEgiBcfSiA2kFvKHbHJnj4W8HDVJysHyaUfm4snS8BsT2w4JWJBzbjo3Bo3H5TtY7Z9w3Jge)
 - 2026-12-24T23:18:07　7QD6QJtQsvkFvawhTKaMunSSZG2Dn1bHHarFVYVfpump　creator [7ZnrTaiA…iRadp](https://solscan.io/account/7ZnrTaiAawb6z4ej7PX9o6gzZEg3WNkMXzRezHriRadp)　[署名](https://solscan.io/tx/2GbnT5js17U3D4apGDkLgWBNyZ2PDvoFnCP6Z5HheV4oRF5Z28ZdQrLs6y9GKGe4tAMWkLvvhhcsGQAgqUyd1C39)
 - 2026-12-24T23:18:01　HPqyfeSAy4rikZh6GuKAtaxr1LcXgfV63Xbe584rpump　creator [Ck3koqht…8mWER](https://solscan.io/account/Ck3koqhtP8z7g44CMqwRKa2Ta8A9cEWYjTwd4WS8mWER)　[署名](https://solscan.io/tx/2ebSKKrShmFnAMEeSkSfNnT8SkFdio3YsQLMWxbZPnLQnPQ2DWK6Ybk2KCwvwQFXgERSUpF1z5XCnd755jX7zpNc)
@@ -24,6 +25,7 @@
 
 |作成時刻 JST|CA|指定creator|旧一覧のcreatorと一致|発行記録|
 |---|---|---|---|---|
+|2026-12-24T23:23:02|[5sG9DwMn…Bpump](https://solscan.io/account/5sG9DwMnJHKhfiqKZcqsg6BGgrg1TcWhMzbCiBzBpump)|[B3gnLKLC…6XWRi](https://solscan.io/account/B3gnLKLCZfAvGuccwBFdNCYHeHn1169pXmGR8UV6XWRi)|未確認|[署名](https://solscan.io/tx/4XsKMCDja1uEaWZPgN48zpgq7fTm4nfJiqzeUEA6ZsNRKRd8g83141KT1443UANJaLaVVLhdBdJnmGeadhqAmRnE)|
 |2026-12-24T23:16:34|[GXdhRxSA…9pump](https://solscan.io/account/GXdhRxSANS7MyXoPwh8oszofHm6wJw26YoJ1MJV9pump)|[3Ja3Vc5Y…eARce](https://solscan.io/account/3Ja3Vc5YfNKsYSF3jqxW6qdjHKFWbWuDVSwzsQweARce)|未確認|[署名](https://solscan.io/tx/2FW2HUoSdsPMoLH21F19uZ58XB8DYcB1rubtsKXrpUwQkzog6S3VzK7E4f4DK4Lx78xbx28UKJcYA5hNouWdA5HM)|
 |2026-12-24T23:16:20|[HrhNk8Ux…YPYX2](https://solscan.io/account/HrhNk8UxwHdTGsqfhqgKRH2RXnicpjWxc42BJ3FYPYX2)|[5K8DdJnd…JU4w8](https://solscan.io/account/5K8DdJndCje8FpbxgR4fQhnWHhGx5dJggT8Lrp4JU4w8)|未確認|[署名](https://solscan.io/tx/4UPxX8SPvFGBjNY1gLxgDFkc5m5LRNWYAS6CBW95PBrvGjEAxKpAvks1VrsJpv6j1FsDXgbcEonx3YovRX5DWnR3)|
 |2026-12-24T23:16:18|[5HB1kLmo…upump](https://solscan.io/account/5HB1kLmo8xxCSFpqbQCCAhUfQgayRuYCFtH3Mrrupump)|[3ahA2yKY…QJ6r7](https://solscan.io/account/3ahA2yKYSvUpUoka3ffpUYhMur7ZGNguZGm5Y7RQJ6r7)|あり|[署名](https://solscan.io/tx/KEJDJXNGqTYgioGN7pWGCqZhsJjn64GKvHHKYs6LF4CnxBMqhdo2w9o1GjwP5LwkTPCL6RFz6vXhB98VZ3QPWHu)|
@@ -43,7 +45,6 @@
 |2026-12-24T23:05:07|[3hmbeUEW…3pump](https://solscan.io/account/3hmbeUEW4qXzrPS1PaiVAM5LZL41cijY4oRRW3C3pump)|[4CSkq9wa…GRUcp](https://solscan.io/account/4CSkq9wa5FPUtYMAb3mmueVn9nKrc8FwK2ooHCHGRUcp)|未確認|[署名](https://solscan.io/tx/45MXqR7KC7Q4EKdfifVAs42ndEehRuQ4HH7xKxMVEkm6UafRM3vCotjrPvdth7KL4yRF6DzvbrMKVBfdvrahyi8G)|
 |2026-12-24T23:02:44|[3hmRzyHL…Xpump](https://solscan.io/account/3hmRzyHLres2UYovbsJW8pPzSaeHHrwx4FyTHjbXpump)|[9mtXEC7d…EvihV](https://solscan.io/account/9mtXEC7d3aoUHEjSzAhmcFt9nAHgGYdQHi6dsNDEvihV)|未確認|[署名](https://solscan.io/tx/25agPyvm25sSPLSrvP36y3cKqKdkk8p2cBoMB3D9WMfM2biKPkbM3Gk6E2etZY9zCSwnuvvXSF1wF6nwXtyenk4p)|
 |2026-12-24T23:01:44|[CceF7kds…7pump](https://solscan.io/account/CceF7kdsxuWy4s2tieeyhLhpGMErcCMdZ8FKvvA7pump)|[3Ja3Vc5Y…eARce](https://solscan.io/account/3Ja3Vc5YfNKsYSF3jqxW6qdjHKFWbWuDVSwzsQweARce)|未確認|[署名](https://solscan.io/tx/5dXb9KzyXZ1rnNVDR86SoK2jYQEjMz72Kmr4JoWisogeKXrd6QKiCRKmphoKJN1RybS6TMxn9vbGwZP5QBxEZGtu)|
-|2026-12-24T22:59:59|[9q9dR7uP…hpump](https://solscan.io/account/9q9dR7uPn4cubh2khPQrJT5D62NZnUhC83tqSXbhpump)|[FDkjASp4…tDGve](https://solscan.io/account/FDkjASp44bJTvS6kCfcqM2zh4Zgnhhg9KNtNe43tDGve)|あり|[署名](https://solscan.io/tx/3k3SQgd8w5iPb8Q3nwZirkrK2BNb7sENUNDHEDwtNwHyfMX3het6TLiuYa81r37pwkPJ45VYSiSwkQuzWLgWQjPQ)|
 
 ## 署名を伴う主な送金・交換
 
