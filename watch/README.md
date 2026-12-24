@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 03:37:59 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 03:38:42 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,7 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:13:08　4uXZaByHwvQRTKVmoH1TvsCzXmv9J1vKWZNTpAX8pump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/5RGkXbsPHyUqM58vCjJgwiWKEMbCzWHy5c53chbxszHCCMPuqMMohNo5VqR3TH8ds3BwQEfEt6rNegQ53TzHoyHt)
 - 2026-12-25T00:13:04　FDirE8touWdgQboKryRMKhuyMbi6n1VbRCYehjNHpump　creator [86skmaeU…QW96W](https://solscan.io/account/86skmaeUh7GtyhF3Gr9E3b8QKwzHqn83cuwEupGQW96W)　[署名](https://solscan.io/tx/3qW4wZKeX3sXbTm3zgfhASMgofGJHjcUj5oVQbLNHRCERNXBPE67Dx1cAcJPC4GrphoqKBL66piA3HS9iPgbEgqe)
 - 2026-12-25T00:13:00　3mFxD98hc3ykE19HZZCXrwmMTRKrq8mHTv7vsG3Ppump　creator [Fc9UQeHd…23a1X](https://solscan.io/account/Fc9UQeHdMhKeRYKG6jxYe3FZmY9gKXh39BnLv9k23a1X)　[署名](https://solscan.io/tx/5aqn6oQ1fj5JpAzmnrmiShvuUNK3w3dY1xN7PMDnW4sUhUBuwUfjYRbUMHo9rft1Ufz49azpMNyHbSVJzayzRM61)
 - 2026-12-25T00:12:54　DPtg97VnsvtfeK1yaw9PFYBRfT8YRiT3v5FqfzDbpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/n9z3cCNY3fbStWNUu9E2fiYpuP7CWnyBDw7dLBkM9XY8upA4KyQia3rYEGtVjRH6qj5Q2Vxo5z93N2JdE2iGh3s)
@@ -715,6 +716,8 @@
 - 2026-12-25T01:41:32　7PwmbVPr…7m1mY → HWEoBxYs…L5yoY 0.001 SOL…SOL  → 69xpHRvB…UbLar 0.08244 SOL…SOL  → 4AMGF2hf…avx1d 27.39756 SOL…SOL　[署名](https://solscan.io/tx/3fG47LmNgqsWRFzunEftHMkzzKoKRmqLWK6AjPhK2qY7jHr1FNnLAkqqFHPYKuPHTCdRUTzr4TpM7wyhUZEZVMKe)
 - 2026-12-25T01:41:02　53q5wUjL…C8WM4 → 7PwmbVPr…7m1mY 27.5 SOL…SOL　[署名](https://solscan.io/tx/2cRa9uHtQ6PUCutgNTxhGTiEXJDGSpm3eMNY3bHSH3aQQ7sWzzuSCP5Ki3Uk9kHQZMmXPf6VoLRr5MHkgYMWwT75)
 - 2026-12-25T01:39:00　53q5wUjL…C8WM4　SOL純増減 3.311152703　[署名](https://solscan.io/tx/wmaT1VVb6vxgovGFVYfX5ceGfcuA91Fz6DuKUFsSRn169b4rv9JWwLcTSZLvC18u7eCJAQ5sFaH7BvmQqmc4bxZ)
+- 2026-12-25T00:13:10　KfHbT5Jr…rzMFQ　SOL純増減 -0.0000053　[署名](https://solscan.io/tx/5TroPuMP2qUrfNMd6NGoc8fWHZV56LTvCReuGB7SNe1GrJVrs7egf3hq3EFeeAdnr9BHRwcP8345VgoMPTmeZXoP)
+- 2026-12-25T00:13:08　KfHbT5Jr…rzMFQ → HFWW48Ws…XMDww 9.693121571 SOL…SOL　[署名](https://solscan.io/tx/5sNfCEq9rzvgwtz5XuochEMkac9xr6yx8zR43yCrmktPJoxmEEVTy7SGEjC5e2TKSxPDqo23x8fijKmsK5uceLSx)
 - 2026-12-25T00:13:03　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 1072.616861 USDC　[署名](https://solscan.io/tx/2Bpwfi3VUEEHoKrAzNYpg2t6Vofrn4kwqHRLmk2Xhq5zXyhsZhbVcFKNvEmZTnVWvp9GZW6F2WeS56gVnRg3iDNi)
 - 2026-12-25T00:01:59　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 589.905231 USDC　[署名](https://solscan.io/tx/38qmBLjxitbKxLRLZ76VVqE1GNaybVqFSwBs1ReyyJMXA9Fti41ifViv1J4mQVud5FyjKLGn9emZn95EpodNYG6Z)
 - 2026-12-25T00:01:27　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 459.389764 USDC　[署名](https://solscan.io/tx/35xrFFfjjF6Vaguc1V6S5jbeqAyiv1SFHw5bDFyFKZiqmaEzAUgKJ5ocSaEV1gdYVLKpvoXjCrsYphXPz3RZa1NQ)
@@ -744,8 +747,6 @@
 - 2026-12-24T23:23:23　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 616.957977 USDC　[署名](https://solscan.io/tx/3ChrSgJyzQczw4o5ofQcehBkLBfNHjgDLaiyytyB3UMfthH3U5ZrnLH9HW1EEHurPPBRNzVgMgi13rSLDXyG7aqg)
 - 2026-12-24T23:19:24　7PwmbVPr…7m1mY → 69xpHRvB…UbLar 0.028226345 SOL…SOL  → EevaH38f…iof9P 5.617042798 SOL…SOL  → 3UQUKjhM…pRtUd 0.001 SOL…SOL　[署名](https://solscan.io/tx/5QYxHZFNCf418x8FtLNtkJqcb4sMpK1tAbdVZu6sL4WQudXZCGSreyWpdEvxPRFnQbGyjQt1yaVKj83FhjfXhAQg)
 - 2026-12-24T23:17:56　53q5wUjL…C8WM4 → KfHbT5Jr…rzMFQ 0.044638975 SOL…SOL  → 3KCKozbA…UY8bT 0.00001 SOL…SOL  → CCm3z9Vz…QjJv6 9.875133263 SOL…SOL　[署名](https://solscan.io/tx/Cjh5u8BKgz9GLLofS5dA1mu198WyLjN1xjiVjuYYZaEB4L6XN5T1KLdTXWF4VHcaGPe2t7CD4F8ZgQmd1RzxZ7C)
-- 2026-12-24T23:17:50　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 527.164911 USDC　[署名](https://solscan.io/tx/3Mr9uQserFauSvMNfhx84qbiSQxq1tMzp7JosHRbtrnyvQuCHX7Ga21rR6Qye4iXFqAvedLMFmPzq3byBAUMBkvE)
-- 2026-12-24T23:01:57　53q5wUjL…C8WM4　SOL純増減 2.564417527　[署名](https://solscan.io/tx/3TdpBV9tSt7M2f8nhcNYi7TmoL81Et8aQBf4KXWqUjupfCVymsbA3tTN67KS8V69DNktehq7CbZJgZGEv6FgizCk)
 
 ## 調査条件
 
