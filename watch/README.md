@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-24 23:17:41 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-24 23:18:19 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -8,7 +8,7 @@
 
 |対象|署名した件数|SOL純増減|USDC|USDT|ZReaL|nSAI|
 |---|---:|---:|---:|---:|---:|---:|
-|[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|11|7.838743009|-0.08763|0|19589.818142|0|
+|[53q5wUjL…C8WM4](https://solscan.io/account/53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4)|12|-2.081818771|-0.08763|0|19589.818142|0|
 |[7PwmbVPr…7m1mY](https://solscan.io/account/7PwmbVPrjXKnZVBLGJDnQqScDCvm4teJc9MtUNj7m1mY)|1|5.646310143|0|0.0002|551.69153|465244.124343|
 
 ## 発行者とCAの検証
@@ -46,6 +46,7 @@
 
 手数料や口座整理を含む純増減は残高差CSVを参照。取引内の移動は受取側と送信側から重複して見えることがある。
 
+- 2026-12-24T23:17:56　53q5wUjL…C8WM4 → KfHbT5Jr…rzMFQ 0.044638975 SOL…SOL  → 3KCKozbA…UY8bT 0.00001 SOL…SOL  → CCm3z9Vz…QjJv6 9.875133263 SOL…SOL　[署名](https://solscan.io/tx/Cjh5u8BKgz9GLLofS5dA1mu198WyLjN1xjiVjuYYZaEB4L6XN5T1KLdTXWF4VHcaGPe2t7CD4F8ZgQmd1RzxZ7C)
 - 2026-12-24T23:01:57　53q5wUjL…C8WM4　SOL純増減 2.564417527　[署名](https://solscan.io/tx/3TdpBV9tSt7M2f8nhcNYi7TmoL81Et8aQBf4KXWqUjupfCVymsbA3tTN67KS8V69DNktehq7CbZJgZGEv6FgizCk)
 - 2026-12-24T22:52:59　53q5wUjL…C8WM4 → KfHbT5Jr…rzMFQ 0.0034965 SOL…SOL  → 4vieeGHP…VN3Ey 0.00001 SOL…SOL  → CCm3z9Vz…QjJv6 0.7735035 SOL…SOL　[署名](https://solscan.io/tx/2ZrWssMNon4PQGzyYB5Z3K68Zd4rBFKNSVE4oCTFKvNmzdfLYPZoharczBTqK1G9NSFT1rtKUnrK4bMkpXFv2tap)
 - 2026-12-24T22:44:24　53q5wUjL…C8WM4　SOL純増減 2.222145291　[署名](https://solscan.io/tx/4SRsLkxF913Y2bAGYFTmpYKGgJVGEhVQiCEziaeDqrZZLFua4mCpBwxtY3NV6TVkRu8HqspByu43FoPZnKYTo5Z)
@@ -65,3 +66,4 @@
 - 署名済みの送金から最大4層。単純送金と交換内の移動を分け、オフカーブの宛先は記録だけ残し、取引が集中する宛先は最初の標本で止める。第三者からの少額着金は受取人の活動とみなさない。
 - 重点先の残高をHeliusの成功取引・関連口座を含む履歴で再照合。接続断、履歴取得の上限、非標準口座、複合命令による漏れがあり得る。集計期間外の追跡経路は枝の記録に残る。
 - 新規候補はDEX Screenerで元のZReaLを相手通貨とするプール、または公開投稿から取得。公式投稿のミラーは反映遅延があり、告知候補のURLは公式認定を意味しない。
+- 追跡件数の上限に達したため一部の履歴は未収録。
