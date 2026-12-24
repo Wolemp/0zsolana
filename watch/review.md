@@ -40,3 +40,16 @@
   - 2026-12-24T20:16:27 [DhVJZE7z…59qCF → CBHACgVj…e2b4x 4.664603661 SOL](https://solscan.io/tx/3RT3JxLbws7pudgWuhT1dvetU7TeqKFmwGU82koAx6ZJPkCUkcPVUFCDo4an8UvsCZtkNRKR5pPUzKbJ6ZDsZBxD)
   - 2026-12-24T20:15:58 [HUsNgtud…6njLS → DhVJZE7z…59qCF 4.664683661 SOL](https://solscan.io/tx/2iEUsfQzeRiKfwptkDDGZjHmX8b9cRNpYFdCvcnY9pcqL425YXdGVwW941qaawxfEtFhLjSCL4TsKxNx8S8aMFpW)
   - 2026-12-24T20:14:38 [HBQ2TC2g…bVoWB → HUsNgtud…6njLS 0.05 SOL](https://solscan.io/tx/48YSMbhnJsEjDaYQqyhpPJYGbnDqf6AxmoaHGaf9PjNxF1u2eGjPvdsV17fsvBf2S6nAek9t2kaiai6bNpwen8HF)
+
+
+## 12月24日 23:05 JST　旧creatorの追加活動と反復発行
+
+公式2アカウントの公開投稿について、正確なCAを本文で示す新規告知は確認できない。したがって最終認定は保留。
+
+- 22:44:24、旧ZReaL creator `53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4` が署名した取引で **+2.222145291 SOL**。[署名](https://solscan.io/tx/4SRsLkxF913Y2bAGYFTmpYKGgJVGEhVQiCEziaeDqrZZLFua4mCpBwxtY3NV6TVkRu8HqspByu43FoPZnKYTo5Z)
+- 22:52:59、同じ旧creatorが署名した取引で **−0.777024 SOL / +19,589.818142 ZReaL**。元ZReaLのプール `imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH` から同アドレスへのZReaL移動を確認。SOLは3先へ0.0034965、0.00001、0.7735035。複合取引のため単純送金と断定しない。[署名](https://solscan.io/tx/2ZrWssMNon4PQGzyYB5Z3K68Zd4rBFKNSVE4oCTFKvNmzdfLYPZoharczBTqK1G9NSFT1rtKUnrK4bMkpXFv2tap)
+- 23:01:57、旧creatorが署名した取引で **+2.564417527 SOL**。[署名](https://solscan.io/tx/3TdpBV9tSt7M2f8nhcNYi7TmoL81Et8aQBf4KXWqUjupfCVymsbA3tTN67KS8V69DNktehq7CbZJgZGEv6FgizCk)
+- 上記2件のSOL増加は旧creator自身の署名を伴うが、収録CSVだけでは命令種別を独立分類していない。ペアトークン発行資金との接続も未確認。
+- 22:59:11、ZENITH・ZPULSEと同じ `61aZGLEfZJZYPKQhzmfze7cHd3p9F6JXWVBzqGcAR9AM` が別ミント `BQAtN7c4Zy7SAzyQghnHyo6BU3SkWdFczVXAJA77pump` を発行。[署名](https://solscan.io/tx/2W1rw4x7BoL5hUiehisn1HwbDkGvybZ4H4mNnZmhfWxhnn1EoybWPoEHPBQYREckMartrHpbJv4Gyvoei3ocmM7G)。この取引では指定creator・user・署名鍵が一致する。反復発行のため、画像や名称だけで同鍵を公式devと認定できない。
+
+確信度: 上記オンチェーン増減・発行関与 **高** / 旧creatorと新規候補devの接続 **未確認** / 公式CA **未確定**。
