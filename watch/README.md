@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:06:45 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:07:31 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:07:11　4ByqujcVjNVDn4LhhQEbBxbR5Yxo1812e5he2NBZpump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/2GaPYCsZRSTXKd76N3LsXK9hUWqVhwtMttG1oZWrYXFcRMpVRnVserteG8C6ZYNrF52Mb79HqMporvZwosAbxYuG)
+- 2026-12-25T01:07:06　F8ShYZE4nPMvoe6izLqL6qTEUqwBUwMWtztnKS9Kpump　creator [FgXbkfBd…XWcp2](https://solscan.io/account/FgXbkfBdrsnWpndatYQ6STaMBa6L1sJGxcoNPWbXWcp2)　[署名](https://solscan.io/tx/39dzXhRmzzZtEvkFyZQ5VMN5uCfeh4ANorCRfj1DR948b7NYa9vyi7Z7oH7SP5RdbfiaXMmGxsG3K2f7ZwZeyZ9e)
+- 2026-12-25T01:07:04　9Nt3VL1fC1KgcX1EN6CoBbni3HwGedKQZVuFBiiSpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/59jf7ReDUT9RSN7yysUXVWUJHbqbz4c9y1S8gBH6DpqhoxfBVeLHZVBYu16qZEvGwr9yKXjkfr1vFFeGkFsZdrB7)
 - 2026-12-25T01:07:02　7XXNBBYtAeg8GAWZ2M3Am1aEatKhtRt2bMjS7JJbpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/5nqjVNZN7xLDKycj1g4xMJd3XxLV8mgYW2gEGXubTGfgWM4HzBcBqvtQmyG4qUb2toYepW7E1DNqR4dHV1jwwrh7)
 - 2026-12-25T01:07:02　FjjntCa2Rt6RMQtUstroWry6hpgULpM83JbEMuQfpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/27Z9RRuLGFFDfEBUEKDpC8ewJXmvd6t464GKz2g8Mh8FRaUNkavG8chuEAGhX7MqrRJ9Ut1vFJaMziLa5VroGNdH)
 - 2026-12-25T01:06:59　2dsJ6dqxopsd6Gz2vAhMaXMCsmvzaTrABrq5Qnpvpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/2weHL99X8xxNucw2yVEcQRJRAi1JzL4hP5uaFDtKykpBryDmm32cwu8aRWDyWbeKjRShT1meMgs3fb4hzqvYkk8P)
