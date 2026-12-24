@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 05:23:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 05:24:15 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:35:30　2SuiqrXSUTtFk19MG7GoRjJgw8Uc7VNxdXjmQZrypump　creator [6WWRNdW3…G4aYK](https://solscan.io/account/6WWRNdW3bc7Ko4RyazBgcNX6W9tUerLSEUE2UntG4aYK)　[署名](https://solscan.io/tx/k3WzWbBLdpzYGghHF2vQgo9H69iNtNJ74K5WYbaV9eohYSPeYdii7YWCvPAerN37VoFahJTsDZjxwfq55TPaNnW)
+- 2026-12-25T00:35:27　EiivNp4a4mwMSMFrrNNPNRes4ZBveUcwugnh259cpump　creator [BunrFtEH…QUFbt](https://solscan.io/account/BunrFtEHHTHQyqkWGWQTatUws15HuJBQ4LFEaxyQUFbt)　[署名](https://solscan.io/tx/4e2xwwAV7zz1wTLduH7y8KeykbrDfX7hRfjUt3bDjNZwnJgwar81BBga9hmADoxEizyNRB5vTrwna7nsZxDmfPzR)
+- 2026-12-25T00:35:23　G6xYy9KETB4Km4tV58FF7HzYejjhSgPQwngBg7n8pump　creator [AKCif7Mx…9tadg](https://solscan.io/account/AKCif7MxjMF51QHtSkMSEUKgfUEQRsU7WnssVzR9tadg)　[署名](https://solscan.io/tx/9yp1uYR9gcSY3PPNByjw6EX91wWW3n8M7mMepE6scEpiFEiZ2GLNhnWAGaVVsBcLKdPfTKELnZmDR4Pco8pexYo)
 - 2026-12-25T00:35:18　Bp5gqUQ892k2Y5UGwXYbMLn9UuxTtkvDNKfsNSHSpump　creator [287K9Py1…fSdmc](https://solscan.io/account/287K9Py1uTpwsPmjsQKbCbLWeqPAiKtPvXaJK1LfSdmc)　[署名](https://solscan.io/tx/uNCssxpMxL7JvbJqj5xUjveWDpMvB3qy5acbjwTXtymRotTbDa1W76Gxtia1KFQ2HMXVsx53XsibnfRGGGd1f4Z)
 - 2026-12-25T00:35:17　7kLDa341mwcmo1xiXLsqyMqW8y3x2vD89TTpdsqSpump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/4ZJGxA1jCWPBZGLfwQrgeVmdCw6aWNrDY6ZqDdPhz7Xc862RzPSiC6L9D91LTsXfcZe7EikpNCvrbanEGsT9aGgq)
 - 2026-12-25T00:35:17　9Ui2m7hgNs5nPokHZSAva1pXcRiA1JUbVoB2pceJpump　creator [8oYi6noc…3goZU](https://solscan.io/account/8oYi6noc8aqbCn1qZncPgdEvgvwPAzgMDaG1WFV3goZU)　[署名](https://solscan.io/tx/5RevorkqTLPJWAtrPDdwhVBAqJiG5p6yjR3CxM9jxc4ZrWotKhm792tXaiHehDNZ6kizkG5gkUUAkCacDUcFZBr5)
