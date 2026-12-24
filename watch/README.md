@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 03:29:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 03:30:14 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:11:08　HLD2HLyx8xGZD1zJRJ3Am5wT2tAJxm7J3C4y9mpzpump　creator [4js4Cr9m…3KwXH](https://solscan.io/account/4js4Cr9m3PSGXudAS69cVgSbisbE6497qNTPyKC3KwXH)　[署名](https://solscan.io/tx/2guNc4hdUoNBhiRCwfC4267AZCgAg57y9sA1An6mT7HoBz6MoPa4638BN3b1VNe4PAqSqbuRuoqxmFXsuHwQktbz)
+- 2026-12-25T00:11:05　4Fv1dTbwiRQDTkZcfimgJJAssrGphS3p24mAAgL2pump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/2UrFDKeehggBHEEJpy7NJfVsJzrpJBpCLvwaNRT3q9BnCurSveUHVFggyNvoCqf3DoUJrCwvYWninv4EuLes1kJV)
+- 2026-12-25T00:10:58　9UU6S99CmjpDvZd8rpY4x5fFrYmRt27231Rh1SXppump　creator [Di3cU9LQ…7phNh](https://solscan.io/account/Di3cU9LQXm9S1ivukTTyMULbMqsKKDbhQCPH4ag7phNh)　[署名](https://solscan.io/tx/3gvX6StNPdjKiTmzZhHFvLoPv5NwYFwZopawvbbXF3ptJQkDDA8hGMXMGGcyYes9jtMCqSaXqAzU2N5a5uYVnY7i)
 - 2026-12-25T00:10:53　86Eawiaj6H1pfWcyH53KeEVtLkDKJeDEu95CUFw9pump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/4Kk8vKGe4URbL4cqZMMp9qWiJ7FH8MmMB8LNfCR7UrS3RdjoZ9WGCRLNBM2kaXvbvArmHcq26RVZiFsbrgL2AXQ1)
 - 2026-12-25T00:10:50　Hrt4VYn1S49PwndACXu5iAT7xRD5nXEELztntFZnpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/5d2LhkQSdEKaCsMiVty3n1UyWXFNSYdcZBKw4VsjrNPD8jKKioLPkQ8Q97o8RrG9KfxyG99AVJXwBzs2Y5HW1Fb8)
 - 2026-12-25T00:10:36　FRY8pxjT1BBcvXoKxBg7n1HvrGTbhcSBcQ2h5VMfpump　creator [2VGmLjrS…3XrDQ](https://solscan.io/account/2VGmLjrSmAV5iMhdKwQqoJCVDGqy8mw1WpAew4h3XrDQ)　[署名](https://solscan.io/tx/5WEkqthhzAnHyezhVakwsS7LVrJ3aPVvoJH5CYTWMX7KNaWepC3w6CFHJa43DeMzuQt5UvnjyxRddF1GFx3FuTQp)
