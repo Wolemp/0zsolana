@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 04:39:19 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 04:40:02 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:27:17　Eew8HjBykMa7tffDtvup88J5AgRrF2sSpZXMBbQWpump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/2G6mKRff2MVVbDA17ApWC9M4RJ6pJrrsMBkqQ5roeK8G4DcuqC7CcAaz4Wwo5WNGWvgN7F3EwqXM979vSEPARV2G)
+- 2026-12-25T00:27:11　4gqNA2hPF7fHaH5d1hkQ2PYdwEPRqWMdwbc8uhtipump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/2WozJ8Z9C7US8cWmXXd3ioc19bDPYy76AU1VaM4U2RN912wBEUC75bxBHCtHpAyWJPn2GuTRqcyx7Zj4AN8ZFwvd)
+- 2026-12-25T00:27:10　FjCBxZQwhp4bedd1a1LUoUkmdeFi3K6A3vuqAazpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5nweM7cVnjeheVHiV7KypS37otjgcw2ZuCfSHn8eRxVZH6yrKCJsbpWPPrHu8RZGyptjkPykX2nvEw3VwsNtPXei)
 - 2026-12-25T00:27:07　HucHT6nD8rDdQg6JCkceZ4F772mkoaG2dm3M9HGCpump　creator [6WWRNdW3…G4aYK](https://solscan.io/account/6WWRNdW3bc7Ko4RyazBgcNX6W9tUerLSEUE2UntG4aYK)　[署名](https://solscan.io/tx/2YEm9fRbHvhbhTNm1JxFPAvHh5pBQLna7B9xNCSqVbjbVwEVbcytceBUAFzEzYEnK8k4Fz2j2LLLiwH6QVG7iM3T)
 - 2026-12-25T00:27:05　FrTvEbnThBNqrZ2DzqsfhZ2nkAymbZZAUB1FWBjgpump　creator [4odJb8wC…Tv6aP](https://solscan.io/account/4odJb8wCzRVgcfWKWHo9HjnYYpUNTrFKAGbiE3RTv6aP)　[署名](https://solscan.io/tx/5kGzYQ1tnio4XD8DZKJjBRpUF9dF7hEMVBr8JnqPxebmNiTH53xagBtBuaVBKPMCHoo6qESAGSdFTf7Swn5MZekF)
 - 2026-12-25T00:27:02　7MFUEmNr4xQHBykUUny9wFFyhKupqPo2FZ3C9KBupump　creator [FBaNKE49…zWXub](https://solscan.io/account/FBaNKE49kgeXaXNb7NssT5uPHvmfA3VHfqM8sfwzWXub)　[署名](https://solscan.io/tx/4micZh95XYGwMHi3zdwuTztQBVsFAPfcmg44T841CecTixcjvuSVZ6s7YHrwWSCyQgk7vFWzttWbkxWwAWh9ewLY)
