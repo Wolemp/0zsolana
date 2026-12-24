@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 06:36:47 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 06:37:32 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T00:49:14　4WkMakdQaqDTpcrq97wCrNAZwtbAyHtRAbGw8ArTpump　creator [76Fpb6jH…JZ7mn](https://solscan.io/account/76Fpb6jHhqjRU6voQm5mbPxtyV3kghmxugmUywTJZ7mn)　[署名](https://solscan.io/tx/2bEGJtkJqVj7agjZGV4vxoGK8pZ5JemjtKmWN89DqRXH75ia81QQp5rFMaFKNgGZ824pDJcbDC24jXjhVdgWshe1)
+- 2026-12-25T00:49:13　8LsMWPbe1aMRE2taBxnQ6vH9S17a1XFa4Z9pRWoTpump　creator [DGmGraaT…yE3vr](https://solscan.io/account/DGmGraaTwXjpBP3gnejBjZphQCLuPGSqqvGjro8yE3vr)　[署名](https://solscan.io/tx/4csHRxLuQwFgaDSqxfH57ny9zRzaxAECHsmnLazu6BHv8HaXb9Lba3BFvqWS6rWcwbpZvup75ucAo5YpLtHwhpxV)
+- 2026-12-25T00:49:12　43NeVCpD5ebuW6Yo48bvdcGvCTEEFiWK9RmB6zVbpump　creator [6WWRNdW3…G4aYK](https://solscan.io/account/6WWRNdW3bc7Ko4RyazBgcNX6W9tUerLSEUE2UntG4aYK)　[署名](https://solscan.io/tx/5qgp2ATWghYJowB9qWtj3MFPga4MMtn5tNiKDWiJRQdHXxkL4bTYtSCJ84Z7cZkrXVMzLHzXjNwEqvuhUD1nwkAn)
 - 2026-12-25T00:49:07　ANfYSL53MgJpmCDsNx6fzETSE6dZr1Abtpjm6Zt5pump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/5BKgpo8wjsQt7M9zoi9keQPVPtDw1zbG1jDFeiGTdftMNmhFUgB7s1EJCacmmNkS85phJFP62EHE1EXdLYenTsN6)
 - 2026-12-25T00:48:58　42BRQAdb64116gABpwtKmS28UfMoegjL2g2udRrapump　creator [9Y36BTk9…j3KF4](https://solscan.io/account/9Y36BTk9U5gPvoeQTWx2Sf1GqYmgWrQA4iQQkTPj3KF4)　[署名](https://solscan.io/tx/2hbwqivknkiinMhykiTLZkB8xHEZSX6om713HwJ1wDR8ygdGFchnD3dWMPhsm1MdQKASYDjwscL3qP21rwKeTjZy)
 - 2026-12-25T00:48:56　2hnQakPmUYGbZ7xwqtnvYYKna27VnKq5XSDQgE1hpump　creator [DGmGraaT…yE3vr](https://solscan.io/account/DGmGraaTwXjpBP3gnejBjZphQCLuPGSqqvGjro8yE3vr)　[署名](https://solscan.io/tx/5rJUwytDwG4ji3oKw2v8QS5MMuFNjXYBtTCRuXVmDPehiNGtubxUpUYJ7vGf17btLhh3XZUTgRG2Qj6ovccNa4Y1)
