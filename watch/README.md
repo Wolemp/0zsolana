@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:18:21 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:19:09 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:09:49　DCp87E2uxaFdLWC83QX4V561VvYfF84j6bdn7n8dpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/2S7k7vtmN4ASCv94y3tXc7UzWKtiPEig7MuaDkJzVAzocVosmdoQp7g9v7xW8yHEfvLjhExtHkxPCds6CNNYgb6v)
+- 2026-12-25T01:09:49　GtoZuU9T1Ea2MUyYBqqcgXGXS6BmoE5FzeZHnPoBpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/2wv9LHharjXhMzSWiDgRDmqoo7kkjS5kJGARbZjNcipmP8upow88BRsj8Cc8o2Fc5v3opmCsvx2F9uEg7s1qvu5E)
+- 2026-12-25T01:09:43　9d1Uusz7ULbiMrKwzTFKtxuvhgwXoyrDgBtA6X5epump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/4oTzgpYYWF36riPbDAsxH3k9wEwvFn74yLz5itvhyxcB2ToQA1DbBi3vScgrV3T4fmKkLxryKXKBFBVLwSFCC4dG)
 - 2026-12-25T01:09:38　YizA4HZ1ZWB4GfC5DVNUhTgyhuQHAhf9XCSJdCrpump　creator [ARbNUY1J…4Tbnr](https://solscan.io/account/ARbNUY1JH7mwVPVNAPYsVUA6BRVep8f6zRKSZaP4Tbnr)　[署名](https://solscan.io/tx/ii3ChYU7EBPMSwDvG21zhWEwem7mjHLCxA6svZ1FwBZMGKXKLwcseWRmCcnN2QKbRG3MLMm5S5PXE7ktKH8859W)
 - 2026-12-25T01:09:37　CUkGbExqZ9cu3HTVx1tpWoMitr11Hyq5ozXbvg5ppump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/3zyrPHdSoU6ha6sWm5CJchmL94hhSZkAww2ampFvu92PECjRERSKiDpGXWjthKqBgrcVbLDMFnkuFyN5nkA77BoB)
 - 2026-12-25T01:09:36　58RApX7xf2KKm4qQySAVzD6T5XqMXkiKCyCiMPZ3pump　creator [2r5h1y2b…GLvzE](https://solscan.io/account/2r5h1y2bp8y7jmQw4cam9fYitfqmMLcmKLQvxJ1GLvzE)　[署名](https://solscan.io/tx/3hn6UgVUQVKvG8DjpEGobm3ozF52QPDFRURYoqTDVSxMjZE5QY22BB4J5RNWiBuRsPFti53QwXEu3iQo6zpikEHn)
