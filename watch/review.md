@@ -69,3 +69,28 @@
 - 監視は追跡件数上限に達し、一部履歴が未収録。このため下流4層の完全性は保証できない。
 
 確信度: 発行署名・発行時の鍵一致 **高** / 公式投稿URLとの自動紐づけ **中〜高** / 投稿本文による正確なCA明示 **未独立確認** / `HrTp5UBJ…` が公式devである判断 **未確認** / 最終確定 **不可**。
+
+
+## 12月25日 01:05 JST　2件目の公式URLとオンチェーン独立照合
+
+**確定は保留**。前回候補と同一CAに `@ShinjukuSokai` の新規投稿URLも追加された。第三者オンチェーン記録でも名称・CA・creator・発行署名は一致する。ただし、公式2投稿の本文を独立取得できず、正確なCAが公式本文に明記されたことまでは確認できない。
+
+- 候補名: ZIGNALX
+- CA: `Ek8QmaxXJpYZjYjjpjtbxViijHm4d9zdpHoCyMjypump`
+- 発行署名: [3SsPYJj9…f17UjTa](https://solscan.io/tx/3SsPYJj9Tu6ovwVtSfZwengLcJZhcuVX8Wum626Ng45VwR4Amy2PkJc9SvLCRW8U1cCUNSm9ceSn1pbP1f17UjTa)
+- 指定creator・fee payer・発行署名者: `HrTp5UBJgyvchgpTLJfrPUfm58jNY9aBMFPQEeyVcn1b`（同一）
+- 元ZReaL creator `53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4` とは異なる。
+- 公式投稿候補1: https://x.com/ZReaL_OFFICIAL/status/2136105310838194679
+- 公式投稿候補2: https://x.com/ShinjukuSokai/status/2136128829823553887
+- 第三者記録は作成時刻2026-12-24 23:15:29 JST、creator、発行署名、84秒後のPumpSwap移行を独立一致させている。
+- トークンmetadata内のXリンクは `ZReaL0OFFICIAL`（数字0を含む別表記）であり、公式性の補強には用いない。
+
+重点先の追加活動:
+
+- 23:47:45、主要保有先が署名し500万枚の別トークンを移動。[署名](https://solscan.io/tx/4o7bn14D3Aqch9EK6mFYqChFDq2YsEZNLWfEqbTEM2KVcDyCsZLxxu1gLga68AW3tdiLRipXsn52Cjy2PWy1Hzw2)
+- 23:48:06、主要保有先から元creatorへ0.203905598 SOL。[署名](https://solscan.io/tx/5unFpDHXMMS6qV8mnf1sbinNY27KSR2NLVJRyYiWp7DaAQKTDwRCF98vfAx5YCDHYSmwSB62aDPEgYBPpKCgiNBV)
+- 23:48:16、元creatorが署名した取引でSOL純増 +24.740734661。[署名](https://solscan.io/tx/2boUvLCurbQAWUDHaaCfD38rEcnPYybrUcPaXLK4pVuW4ftQyheJsZBj6PGx2JCkxuraKu6rwPnWz51sXpDXHMtJ)
+
+監視異常: Windows実行環境への接続に失敗し、ローカル3フォルダと `verified.json` の確認・更新はこの回では実行不能。公開Gitの監視記録は2026-12-25 01:05:11 JSTまで更新されているため、公開情報の照合は継続できた。
+
+確信度: CA・creator・発行署名のオンチェーン一致 **高** / 公式2投稿との候補紐づけ **高** / 公式本文による正確なCA明示 **未独立確認** / creatorが公式devである最終認定 **中〜高だが未確定** / 最終確定 **保留**。
