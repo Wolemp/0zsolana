@@ -1,6 +1,6 @@
 # ZReaL　速報
 
-対象期間は 2026-12-17 20:02:30 より後、**2026-12-24 20:02:30 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
+対象期間は 2026-12-17 20:08:44 より後、**2026-12-24 20:08:44 JST** まで。日本時間22時で締める。更新は取引検知時と定期集計時。[署名と明細](live.csv) · [調査の起点](../README.md)
 
 ## 元の発行署名者と主要保有先
 
@@ -21,6 +21,7 @@
 
 |JST|アドレス|署名|増減・動作|確認|
 |---|---|---|---|---|
+|20:08:41|H1bBTTpn…z3rgX|なし|USDC 0.0001|[取引](https://solscan.io/tx/5P8PFsiWVrwoawYBiV9sW3py2fBeywdhHxYMBUU4rEJx5LwqdHQ1nTm9xgfLnRfM1RTTVF7EGzaHrd56AUFk3Fv9)|
 |20:02:28|H1bBTTpn…z3rgX|なし|USDC 941.712938|[取引](https://solscan.io/tx/45nURKRLgRCi5boCwcao4ULnAQqqdBsUb2JYfF9UsHe3nXAWL9fNrn7i6Fu2qS2QoAGC4Yf2S4rmtVya1EBuYoE2)|
 |20:02:28|FHCcbEwR…ysy5q|あり|USDC -941.712938|[取引](https://solscan.io/tx/45nURKRLgRCi5boCwcao4ULnAQqqdBsUb2JYfF9UsHe3nXAWL9fNrn7i6Fu2qS2QoAGC4Yf2S4rmtVya1EBuYoE2)|
 |20:01:44|FHCcbEwR…ysy5q|あり|USDC 208.273229 / ZReaL -107256.697219|[取引](https://solscan.io/tx/5HVijvGqkqhQAgiwJMaJGFrYSC1z9LmLyRtnpdrHjvugxsM4bb6uq7mLgjXG11R4wHFEbyoQQRrGesg31bBBtrST)|
@@ -42,8 +43,8 @@
 - [32tRbPR3…XYrSb](https://solscan.io/account/32tRbPR36Hmts7eEsuQLDKRBai9ymTz45EWhncvXYrSb)　-4210567.411131 ZReaL
 - [FKoyLah3…V4ANf](https://solscan.io/account/FKoyLah34CKHyFJ5Gy6zivNcGJGrNigF9JxMaYWV4ANf)　4064338.454584 ZReaL
 - [Fj16UaCA…hRRqz](https://solscan.io/account/Fj16UaCAZb5Es9VwST8iKmXAZtKCYNFVP6XmLJmhRRqz)　-4000000 ZReaL
-- [GdxuJke2…GcJzT](https://solscan.io/account/GdxuJke2XxtjZgPZ7QSK6TjmFdRNhJKBC98WzVWGcJzT)　-1881834.231969 ZReaL
-- [ChxczxSf…2iiVm](https://solscan.io/account/ChxczxSfEGMwytuY7nbhYAXhq9QreQBNcoffHjN2iiVm)　1831270.995067 ZReaL
+- [GdxuJke2…GcJzT](https://solscan.io/account/GdxuJke2XxtjZgPZ7QSK6TjmFdRNhJKBC98WzVWGcJzT)　-1888717.205446 ZReaL
+- [ChxczxSf…2iiVm](https://solscan.io/account/ChxczxSfEGMwytuY7nbhYAXhq9QreQBNcoffHjN2iiVm)　1824385.519812 ZReaL
 - [FHCcbEwR…ysy5q](https://solscan.io/account/FHCcbEwRKuT6Qe7ye7Wyvkc2p2gWU7nfHwWcpkysy5q)　-1438685.836169 ZReaL
 - [88MXozNJ…TNzUu](https://solscan.io/account/88MXozNJvEc56X9w5i3vjnrMWoCGsZmyXEHzfQQTNzUu)　-1241124.650381 ZReaL
 - [A89QcmUb…WBuYX](https://solscan.io/account/A89QcmUbmxPtbrVhQZ85NHqE7zNbReWCCQBBo2dWBuYX)　-1144790.063099 ZReaL
