@@ -109,3 +109,12 @@
 監視異常: 実行環境は復旧したが、指定されたWindows作業フォルダは現在のワークスペース内に存在せず、ローカル監視状態を直接確認できない。公開監視記録は02:05:06 JSTまで更新済み。追跡件数上限による一部履歴未収録も継続。
 
 確信度: 上記送金 **高** / 公式候補CA・発行署名のオンチェーン一致 **高** / 公式本文での正確なCA明示 **未独立確認** / 最終確定 **保留**。
+
+
+## 12月25日 06:05 JST　元creatorの追加SOL増加
+
+- 05:44:04、元ZReaL creator `53q5wUjLGFBvBd4EzNSQdR5q3MuMaCaob2RWgoyC8WM4` が署名した取引でSOL純増 **+2.337684214**。[署名](https://solscan.io/tx/4st7fMaVfjXdhzSfBUK2N7pzApbuwts5dh44Eh5Mvd97DjJqTcDRKFHi4E2uh8zVUoC73i4hksS68aGBqxemTzQe)
+- 収録データだけでは命令種別を独立分類していない。候補ZIGNALXの発行鍵 `HrTp5UBJ…Vcn1b` または公式ペア発行資金との接続は未確認。
+- 公式2投稿本文での正確なCA明示は今回も独立確認できず、候補CA・発行署名・指定creatorに変更なし。
+
+確信度: SOL純増と元creator署名 **高** / 公式候補との関連 **未確認** / 最終確定 **保留**。
