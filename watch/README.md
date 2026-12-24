@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 00:28:52 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 00:29:35 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-24T23:28:28　GFmp2uS6yGSznzVrhdw9Q9zpgGkHx3N3aFiaxzw7pump　creator [GN4tXU1A…sXnRm](https://solscan.io/account/GN4tXU1AdmxkZHTKNSTyPMvxa9FKBtNScvMXJVmsXnRm)　[署名](https://solscan.io/tx/2MtprRJd8UG16YWJdVWhr6hp8mdDZ5U8fkeNMUhZzXedW8Ans6LUwTW2DRE7VBsHjiVQM8bhKYVecHvRvpCqHRTZ)
+- 2026-12-24T23:28:26　7cQb7acXcMRfZMLCXqzQdn1eRfYy7k78hhngu7e9pump　creator [okUSDPgJ…kSh49](https://solscan.io/account/okUSDPgJdhRgpVmpT3jh95TjFXpeGshDQmDj4ckSh49)　[署名](https://solscan.io/tx/3QSf3YBZQNLpg6D5EzUzmsR7Koa22ppe2HmBuVyMLuAtL34JYUV8x3rzfHEtz5pxLh9HN8t7ib9YRZEnKqFsg3yK)
+- 2026-12-24T23:28:22　9ax8YRvukJy54SBHZH2j2FbMeqC7XXERW6ZM84eApump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/tJfxGf8yaQ7rPjcEyQUsHAc1yV2G8staT8UjwDzDDjYF5RREWVGpcFC2xbkpKQ8mt2n6Rr6JiKyazTnd9GDNAQb)
 - 2026-12-24T23:28:07　Cj4yURLQMS73LUPQYfZRbR6X2Yp2bePkgxPwUxRjpump　creator [AzU6wSSD…TNq1S](https://solscan.io/account/AzU6wSSDkeRBK2QT2yfiz8DJSNDcZsMHZoCAEgPTNq1S)　[署名](https://solscan.io/tx/3skbQJCCKFTzgSoGzUjVadRbrCZ9vimgrQQYnWudQzd1rJszD52EQMmvkkmpRHE3DpRQadm5J3owETmUk2VMSmVV)
 - 2026-12-24T23:28:05　2EzzsnRWqh3ocN8XvevW8McdL8KWWDvCwManyKH5pump　creator [CatSKZZA…uzBkc](https://solscan.io/account/CatSKZZALpGpRcL7jFBXNR8QcmCoQbLwVGE8ZviuzBkc)　[署名](https://solscan.io/tx/5kqbvApoVLFWXX6dgvkiN1TTFbyE9QgD54pEAnUxQKF4zD7cZPRD7qxjK98oCno4BpiLmGVSLzTcpRAUDbcdNjdC)
 - 2026-12-24T23:28:00　6eWm9UYhGQ1xwT3HcC8whqENLNDvSszBirBLWbh7pump　creator [CVu2RPgn…YFQi8](https://solscan.io/account/CVu2RPgnJK9iaCKjLvgNCzsVC2N5bDgZhyoxv1EYFQi8)　[署名](https://solscan.io/tx/4x4HkjNiQXGeBSyBgi2g2BDghpFuN6sbgGM9RNKXum1pzaMb7u4ycik9zLBqRDzXxKNkLXpcVLJszzuMVJSTrzNL)
