@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 09:11:06 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 09:11:53 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:20:58　Eg19KikoTgmEP4BbLTN2vPHSf7HdcDPZt3wPq6Wqpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/55RU4ij6Xa3qTwn3FJycJw4BioQdRBvKeYSvas8e5ih3VMa8LS2G4yi72nxT4D7br7qAKBBzgMNYUPNpz2DL4cQ6)
+- 2026-12-25T01:20:55　CoqX5geMQ8k4k6V6cD95wV4QSTfg4Y6PXb9HEM8rpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/2RtDD48cWLophySd5NhpfPJCbKFVwtf8UP6rYSPnS73sGdWN86wz5beSPFGTKZ6HjsnnJuhvDCddLBKuUEsxyTPp)
+- 2026-12-25T01:20:54　81TXnhoqJv9DoPz3gvdoX5TPwzJLxwboMjhHBAPMpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/wE2iX8zFV6uDvCjgo7D3jKuGqpU6Fn5F8aMqcGgoLzPVdj1kNYcYbdJk93q4bfghYGzLL9kdrv7ZeVg8h3EpTGH)
 - 2026-12-25T01:20:48　8QfjQarXJyNT5B9fEbP5eywH4bwMx61zJGtV6z37pump　creator [2UMC9B6V…tVpsy](https://solscan.io/account/2UMC9B6VF8jhskNUQqgkkkCKRA6PnUXM3EHxwnWtVpsy)　[署名](https://solscan.io/tx/4nRTx57i8UZ8bfM5zPYo7kEfdD1G5TLiuHbUesZ7indRtjhVht1GsfXtPXy8TdUAatbMqUAb81ipiDn6sBpStPoT)
 - 2026-12-25T01:20:40　9mewctTCN6QCi3QtniUfMzeQFjbYPas6epNVQa4Lpump　creator [8ALNQF9x…PrNrK](https://solscan.io/account/8ALNQF9xLt6B8exAkVuo3fCcW3gqXpjXmubeQ5JPrNrK)　[署名](https://solscan.io/tx/3YEGKwrUPjbd7bFVjvTnjdEJgEXmX3rekDxBPv1rPej4bid2hWXrX6JgXxJMLRbkE9G1bWvPb2rSWLocNW5L24Jd)
 - 2026-12-25T01:20:34　BmEra74FrwEWAYfEM8VccHaZt8RQ9TFn3UL1BfZTpump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/P4EzHqBK6wjyPcuMZtEXQKtdtiFzvrzy1b1kGZZWnejM4QRYaE3XGhrnheis6ZAX1jk3vrYtUrozEKYHkAMSapt)
