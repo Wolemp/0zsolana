@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:55:17 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:56:05 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:40:49　7run8gWSKEBr2bxXHAgk2Rv6qqWLM6dUToBLNdYipump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/53qWSuJXk9cnv4byEbghoTUHbVMbRmyGxvdYJ8m7cfkKXtQFyovrwMCmdT3evDGLJNsEc7HMS4yeErsB6HL72nN4)
+- 2026-12-25T01:40:45　H6bouPSuejXu656zyoLA1YZrewLNPPMdDyiEzjghpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/2EbmW7w1rNXDFD6twyhCfmaobDcyf5FLiNFtarYbrQyjf67gnnJRYXSh2QreXbKg8F5hqUHNYTiTREGrkZ879z7f)
+- 2026-12-25T01:40:45　6JAnRajus9VYPGHWMBdnfTuDkoeXZKiCLoRSV2drpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/v91swuZkBGE8Vk5bmyTGfziWiMJHgYFdCs565Zn7JGKTKtm84BgBW7p2Z9DHujjuashzteNbpcDbmNRqxG1hH2n)
 - 2026-12-25T01:40:39　HfyN4jiBatQJDSciamrnFiJEEFacP13oQChrrvjvpump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/4p7mVH48VP8Lf6ydNXJCE8EwpoVvtzPkbV3V5s8FAZgTF57mgQzj5jWi1YH1bpEYUPyzsV1L1mcnvHDLMDAs4YBn)
 - 2026-12-25T01:40:33　9R8ix2XNEXhU1JaK6UpNUMkF9urJn6sP7oYdJVVPpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/3AotHwVBHwX2Z2pwwkiyEgFJqxzQ1YkSJ29kNg1QitBsDHhwWoNm6ArfqtxXSTm2955berwuqfxLMFsiJWSZH8Pt)
 - 2026-12-25T01:40:31　DEdJ25rgZBuhgE68K7nGxe4XtxEMr2qAkGW6qp78pump　creator [8imf324Q…gD2Re](https://solscan.io/account/8imf324QGvDn4GfKZhCR4TpfrB78Xi6mEhQfBTdgD2Re)　[署名](https://solscan.io/tx/21bA3qu6P8JYampqK6gYsPActHRkFKoW395RtpL3ANYGQeynwebdQdAvKUXWAXEbc95jVzg72uM4TAgtaZtgZ3qJ)
