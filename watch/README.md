@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:50:54 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:51:43 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:51:14　HHQKPeCV2Sp1pZ3e2FvobifywQidm29X1rhpKDRwpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/4Ldty2wqYgq1JbSQj5xfuJD7PhoRZESpaqTSNWUPnZyUKj2N5B5bCQNK9SAdyzVCFA126cJe2QtU89somppY3AQh)
+- 2026-12-25T01:51:11　FRrzFuszxeh9zcrpBtZUyUWQZxp9k7yyVP4rGqPPpump　creator [8qinwYnH…LZNtU](https://solscan.io/account/8qinwYnHk8xiJtb8KGNTBDV95RRdCGqmpc3CtPNLZNtU)　[署名](https://solscan.io/tx/337eqxEikJWaUQiakmphWYoB9h9HxUwsPQhCJsdwPkDdtoZCqvUGKRKZz9W7PLPG8pUEXZurwgLYJE1ki9f1EckV)
+- 2026-12-25T01:51:09　y1RaQjwC8HUEkTbk8TddLHnMBSfifgpb2cBUVVBpump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/5kXJ3D3u8QELfXwBynkbqJQczcV58iQrbuzXJjiAanemHgGNWyaWiSYTBT9hgoQ1v3ocrvbqRCYtHKNmoxH4vYLh)
 - 2026-12-25T01:51:05　H2vcHdmLZN6dx97D7xwJaKtgFrJgwDpLufuNK1Wxpump　creator [HrYZXmRT…eq2ma](https://solscan.io/account/HrYZXmRT5avBwLWj3EvyKnPrZUnFzbrvNuurvMSeq2ma)　[署名](https://solscan.io/tx/3DyxczRvcLcwdrSWN5SMMW7APZ65CsHfydD8TmHpoe6i3ULbPFXZ13iiX6aTuMKutoCaqXkqosuU2ySnpijQGNL4)
 - 2026-12-25T01:51:00　CfKREbbn4gooFbvNwQvRNj55iUAbY9voCyEkr9Rdpump　creator [HbMvk1ux…GbR2Q](https://solscan.io/account/HbMvk1uxGCCMBjK7uMsZPX1bMx3TgjYksXCQSD8GbR2Q)　[署名](https://solscan.io/tx/4bUm7C1sk5UJuv96iwRuyXE4zdan4z1DN6QZWau1s11hG7YE2aVyZzJ14oMEB5uZbY7DmrFiHZhtvPqaPTPiTVUQ)
 - 2026-12-25T01:50:53　Hc5X1eGctPnbLP5eKM2tM5TWGV2iGX42iWAfAajUpump　creator [Cnouk2kc…Fym2n](https://solscan.io/account/Cnouk2kcQ9dokRVRn7ZcJeyoYcFWuoy8sNjmER3Fym2n)　[署名](https://solscan.io/tx/4hZKH1Y5cJZDScstpoCcN7gSNDp7ijwvpZvXa9HQzvAJ4XtQcF42YqaQWhmxCnF44Eur5dwGLP7nZjQDSXH8dAHL)
