@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 09:43:49 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 09:44:36 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:27:15　J7coyESu7UGS38VQi14825KHVXnTidGaCwruatNKpump　creator [3ph9MUgW…QioVA](https://solscan.io/account/3ph9MUgWBFV123nQCtJL62XCPYdpUMtaxcfCpD8QioVA)　[署名](https://solscan.io/tx/4vY2Yme73zrAq49ERTagmpXR8dfRbE4E2AFc2zRzzGgELzWWdxR5psFK2hU8nU3v6KfhTkNXrdo71xtJQtKznyEP)
+- 2026-12-25T01:27:15　2iewSG5BqGzjtg7AfhJJMcabkhpFLqH6v6azUsBspump　creator [HAyAZb5r…q663C](https://solscan.io/account/HAyAZb5rkN23AcQFEYANLF4by3jJfagTNu8wzcKq663C)　[署名](https://solscan.io/tx/5NbJxQ7Fu8ErpKftmFdK1dU4N2ccdHJAiGiUUXsHqER68ChJX6o6RPJaiQpaFdPmmKzF9kJDboihqKqMMzE6NDe1)
+- 2026-12-25T01:27:14　4YcZ8B9VHJxXYsA2tQkTf4RSEPeHb4P2FBJPD5EKpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/4EkrQBtmyT54FkxYqJPLJMnBeudw5htQhyuHbvnvN3FHrnLcKs4VCRXPQqT7hKgro5YaTUANpRmeR9uCAEHV9YDy)
 - 2026-12-25T01:27:04　BV7jWtYkfUHhqGVK59hiiJ4C3pB1AUF1qyE2yKTDpump　creator [6Mxngrqw…EUBwQ](https://solscan.io/account/6MxngrqwWX3ad6rvEokKsyADt2nypLpfyN65ATeEUBwQ)　[署名](https://solscan.io/tx/43RdMCas5X35rHTiNhmNCgvvZ3Y1roY3tCXYn1JQiQuKxFZzFSBGqAhgax58DJBy4QaGtSAED2koU18XPtW8BrnJ)
 - 2026-12-25T01:27:03　46YQfTxiKtJwLSkETsSmpy4tYt4sTZAiS8BrhKHZpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/3FDfSM6mfmPdRn4dnBHSxDC7juwBn94UYc9GjLs2i8XN7TipFEEGP7TTZDsd5dafv5apegitpuKSCFxXrpaFKbMo)
 - 2026-12-25T01:26:57　EAKzxq1E6jHcmuufLRyLkHX2noHAzAhYYA1Rrc5Upump　creator [GN4tXU1A…sXnRm](https://solscan.io/account/GN4tXU1AdmxkZHTKNSTyPMvxa9FKBtNScvMXJVmsXnRm)　[署名](https://solscan.io/tx/4VhJySssgUuENVSikHHVQFVW2XHHKfx7Wv5tyP42t7FZLLV9FX3MsonxVdY4ctjsHm52XyKLfYH498KidwCpr57b)
