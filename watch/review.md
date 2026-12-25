@@ -1,5 +1,13 @@
 # ZReaL official-pair review
 
+## 12月25日　ZIGNALX 発行確認・監視終了
+
+[公式発表](https://x.com/ZReaL_OFFICIAL/status/2136105310838194679) と [Z李の投稿](https://x.com/ShinjukuSokai/status/2136128829823553887) の本文を公開ミラー2系統で照合。両方に同じCAが記載され、公式発表で最初の公式ペアと明示された。X直接取得は未確認。
+
+- ZIGNALX CA `Ek8QmaxXJpYZjYjjpjtbxViijHm4d9zdpHoCyMjypump`
+- [12月24日 23時15分29秒 JST の発行取引](https://solscan.io/tx/3SsPYJj9Tu6ovwVtSfZwengLcJZhcuVX8Wum626Ng45VwR4Amy2PkJc9SvLCRW8U1cCUNSm9ceSn1pbP1f17UjTa) で指定creator、user、手数料支払者、署名鍵が一致。発行鍵は `HrTp5UBJgyvchgpTLJfrPUfm58jNY9aBMFPQEeyVcn1b`。相手通貨はZReaL。
+- CAと発行鍵の確信度は高い。鍵を操作した個人や資金の最終的な出所は未確定。以下は監視終了前の記録で、未処理取引を含むため全件の集計ではない。
+
 ## 2026-12-24 22:07 JST
 
 判定は**未確定**。公式が正確なCAを本文で公開しておらず、オンチェーン側の発行者・devを公式主体と独立確認できない。
