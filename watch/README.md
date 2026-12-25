@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:13:01 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:13:49 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -1939,6 +1939,7 @@
 - 2026-12-25T01:41:32　7PwmbVPr…7m1mY → HWEoBxYs…L5yoY 0.001 SOL…SOL  → 69xpHRvB…UbLar 0.08244 SOL…SOL  → 4AMGF2hf…avx1d 27.39756 SOL…SOL　[署名](https://solscan.io/tx/3fG47LmNgqsWRFzunEftHMkzzKoKRmqLWK6AjPhK2qY7jHr1FNnLAkqqFHPYKuPHTCdRUTzr4TpM7wyhUZEZVMKe)
 - 2026-12-25T01:41:02　53q5wUjL…C8WM4 → 7PwmbVPr…7m1mY 27.5 SOL…SOL　[署名](https://solscan.io/tx/2cRa9uHtQ6PUCutgNTxhGTiEXJDGSpm3eMNY3bHSH3aQQ7sWzzuSCP5Ki3Uk9kHQZMmXPf6VoLRr5MHkgYMWwT75)
 - 2026-12-25T01:39:00　53q5wUjL…C8WM4　SOL純増減 3.311152703　[署名](https://solscan.io/tx/wmaT1VVb6vxgovGFVYfX5ceGfcuA91Fz6DuKUFsSRn169b4rv9JWwLcTSZLvC18u7eCJAQ5sFaH7BvmQqmc4bxZ)
+- 2026-12-25T01:32:32　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 357.613126 USDC　[署名](https://solscan.io/tx/27AHbVkdFFmW5Jym3RB9CphVCNykoDZiTiJMMrS85EMK4TKCWZA3A9BmNWCByApw3SLthhDYzQQ3XE3Nximy8tJh)
 - 2026-12-25T01:27:00　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 436.256688 USDC　[署名](https://solscan.io/tx/27kfdP6CdWw8zKfHWsk2mxnvcMfWH44DrmSbf7ZuqjqahvJRPXZKc9v89HMxVqHT3tKAn5XNnheMj9t3cTyF5AB7)
 - 2026-12-25T01:26:28　KfHbT5Jr…rzMFQ　SOL純増減 -0.0000053　[署名](https://solscan.io/tx/aZiECjwxm8YQu7TsesgfzykJWD7mJv21FgsuSEwGrKX1JMJNmzURgvs7i3yMZxg52N8B2zp6XNSFy5bVtWN6fjr)
 - 2026-12-25T01:26:26　KfHbT5Jr…rzMFQ → HFWW48Ws…XMDww 6.65093978 SOL…SOL　[署名](https://solscan.io/tx/2fzftd5SCV2htP4zQYpKK2R2L5jdEGY6iMXLgYUaPqSs1VjhbTpzMqoHjHMgkTPq2qMsrt2knWrFtRWw6t4u1AQm)
@@ -1968,7 +1969,6 @@
 - 2026-12-25T00:36:40　KfHbT5Jr…rzMFQ　SOL純増減 -0.0000053　[署名](https://solscan.io/tx/4LrXoRcrZRTPgiQATKkn91cgMPnCoHfgTiMmGDruhsP6oQ3SX58S8eaFgY72WpSFi9taVPcPjCMM1vBQUrMAbhAw)
 - 2026-12-25T00:36:38　KfHbT5Jr…rzMFQ → HFWW48Ws…XMDww 7.701879859 SOL…SOL　[署名](https://solscan.io/tx/3FqvK9UsmbpMajojJiDiWevLmpUzhRQicoWLxZMiZNVfFvuig59RuwcXZdpEYaovTGbrqFvt7qCpTjpbCU2fE9Rp)
 - 2026-12-25T00:36:34　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 360.695488 USDC　[署名](https://solscan.io/tx/546jAZSkJquo1vnfAm8cYSqf7sLemsr8552h97TM8xYsSPmkenb6UDTPDaNUjpcnPAZuPcQgVghD1J1NMeXcbkeK)
-- 2026-12-25T00:31:00　KfHbT5Jr…rzMFQ → BNrYNyQZ…RGyh4 382.565217 USDC　[署名](https://solscan.io/tx/4hovQmyfXAMjuvEZ7dicLfY3dFSiRFRtajAbMakP5aRzdq2qb3AZTToGHFEfaJ8sQp2NKnE4ZArNeNY8XMtPGhyS)
 
 ## 調査条件
 
