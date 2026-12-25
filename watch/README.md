@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 14:46:30 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 14:47:26 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:20:43　BSYf34ZuW5n4bfcDeo7dJUcQUMJBSg65VorDmjXFpump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/VfLhkZ75bro3DpfAMGuCFxRd1vQD7iZ42MsY1ASY7URXCjqM4b65ZFb1Ts9vnFHkWu2oPNNSHBjtiW6rZAvTBmc)
+- 2026-12-25T02:20:41　4NH2xcQh1vAZKBJf3CpafSP8Qw3uHZK2xcVBjcLypump　creator [5AvVs8me…R9LNY](https://solscan.io/account/5AvVs8mepR9zPxdJKG2BREMJKpnZhA8zgSSEpmBR9LNY)　[署名](https://solscan.io/tx/4Ms8bmuAajBmYNg9i6eiSrssTfekgzAMw1Yg2MS2RFNfDmT661oR7LLHrWcDN2iAfra6JW263Q1jBerSuCPnPwfM)
+- 2026-12-25T02:20:40　4sdTA8EfZeRvRu8V4PgrYoVKbnA7EfmP9eZ3GZrHpump　creator [348nRfpk…Zb7dw](https://solscan.io/account/348nRfpk6V5JsiNvWMRtR9krTeeAN6stfmgUKzMZb7dw)　[署名](https://solscan.io/tx/4YrQmUWhm6efJVwqygYjgoVkipUbFKvH6PbPYafBrL2iu36KPvZuBwWc1rtJrN9suLdwBXBFR5aooQeD7SFhtj3s)
 - 2026-12-25T02:20:33　EC7AxpbQhagV9TWMBGLsnu78NkEZzC3Jmcbgz8xmpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/3GTw2CsVTeaGjiVifn2YN95frjMw1ucS7V5reGP3M9gtm8iAVFakWr8E1oNQSERHP8gMx5U6o6hhy1FbFh21bcPj)
 - 2026-12-25T02:20:29　Dkgofs9cun3Lt7bohwNPdpBtkUaqxXu4w2FdHConpump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/52HZp8t1mLuKKKrkNpd3XKKo8nVDBA7VUXBhX7JMvi8qRBJAoDHEqY62BLAjeWCjETRYMprTziHTRcLYhJ5emZML)
 - 2026-12-25T02:20:28　F4LmfEsfcwbys8xyG3xfcs4dKvCiefBD6qAq7GNKpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/3LbGASPfXctJHiDj7E6Mdtza3JUeo1c56YA4UsmHTW965WsZNaxpP8Vb91dCJzBnfrD5DBdTZ5euyFJaTq6ZsszY)
