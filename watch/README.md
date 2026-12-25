@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:28:22 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:29:10 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:35:20　HPdkN4V9MyQNeWWHueQC12eZG3qLVRShnN6qzRKhpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/4MMPFUUDKNqcxgB2z61QUaKtNwTo9NP7W9fjkQh6aQx8WfNW5aekmkt2PtNttANdW1ykJ9GXzPD47ZMxAbLzmhEh)
+- 2026-12-25T01:35:19　43bXVjVj3fH79MABYQdMbLKwbjfdW5BYdSWuv5Zqpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5myE3ttyNyNNdSmvrsUtoPNeirVL4SUSMjeAKwRorAfx9AmhgGcrntEaUhLXHuDuTnX5CfiPhS8XSNtPigPJhZKc)
+- 2026-12-25T01:35:17　2UdCj3YjrLBqBHEXQ3TZVNv6cPzfwZoh4uxQVSKkpump　creator [BuSVfzEr…Yfshg](https://solscan.io/account/BuSVfzErsPNWrZ9uZ7CnnVKmHxPQTcnQFex27SuYfshg)　[署名](https://solscan.io/tx/4TS9kuj3vvFSpXsPbN1ahQ6YPq77inZgq6n4Q7F573xXaXT3V2VSthVzKRd4XfK32u8Vra3XnXJrtBqtBbyeyKzA)
 - 2026-12-25T01:35:08　ECnbAQdShTbJZb3B3LmYQ7h5osS8f2eCUNkvqQ8cpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/YpvwiUVQCysE3n1xvcdJbugYBVibdUVQ88kBFWWVTZYSehf42JLYBW4bhYnAQmWjepE28U2vWPUs2qD97jThBEC)
 - 2026-12-25T01:35:05　E7BZP8gVgWCwFhsyWxSVumNvZzNKq5ruqeXLNYe4pump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/4wG9xCQFSXjRzCT53o7nDdqNm12jRnarHfmmw4qC1SGiTkeXRAMiUKkx1NDF4C2B6NCMHU34Ab7Gtd1PKPfGrq2o)
 - 2026-12-25T01:35:05　DFJyuoSxhHJD7Fs7m7XSVjReYYVCZKj9qAwMWgbGpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/3v4w9xbc6b4vU3qnJz7SP9Uu1CY2uxJMw6hfjpKxgpEiZC4YbdtH4xs2HdkdAXn7Yb3ZnB6nyTajzbZ48sGbkkDG)
