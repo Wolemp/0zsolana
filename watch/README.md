@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 15:35:19 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 15:36:11 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:29:16　D4yvmgR3eQgrjE4SNzKvymDRzybkQkAUzFrJdKSipump　creator [9PBrW4Uf…5XQdB](https://solscan.io/account/9PBrW4UfuwYKVsGgoBt2qsHx9N2YVVA9aNTzVUP5XQdB)　[署名](https://solscan.io/tx/3h46n8GGmSgEaLgc73UKjGmnmTHce7xScwzDQ6jAH6xuasvR51tVjQY4UUet5QJcjXqbGE5wdwxvTj2BZrcCGge1)
+- 2026-12-25T02:29:12　82B8RKd8eiaHmjZWQ9NGsm2WM4Gdubuhi6zTQtd2pump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/5V3Q3ZzBkkuhZz4NSX43iL74yAKQrSc689kGY36BPff4HvVRKsNiBKociPsm9yznzvg1DStov7ejk4yALUQoEY5w)
+- 2026-12-25T02:29:12　3eT3eVteKtP2sfCVbT8uMXSnTJKzE2QjP1TeKQompump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4FYh76qSqu4Y7dyEpGVMLND77YtuMPmQWprHsAFPgTdkaBk99GThLaSPPY3SfCRnyNgbD5HtnuTi1XbYehwVZ11B)
 - 2026-12-25T02:29:09　J2spMXBy6AMveoB5xmV6P82MCGgPYpUtRgNmAHcupump　creator [GHYHSKpd…Zj4iU](https://solscan.io/account/GHYHSKpdddJS6spwMvt1972Xz4bWtH3LMqDdyVEZj4iU)　[署名](https://solscan.io/tx/2YgKe1zK3E7SSAuHXkxzPnzXoymad4w7cVaJvqW4FTQE3Q2jwGTbb1jydp8sPCCdPdSxJdEEkz1Z9Vah55F8RMQS)
 - 2026-12-25T02:29:05　5YKfFjxq2PKK4tkKazFQXqKzY16vFkAhn2chqGC4pump　creator [HHGPspdB…Uby3M](https://solscan.io/account/HHGPspdBPHZBd4wsSz7fphpNj59h3VV4zVEdrY2Uby3M)　[署名](https://solscan.io/tx/bKfcBwwV93urqFe6CzpWgB8Ga7aTAVWZbFSzLjhGxyYYAw8NjqpXB79fWMFYaUUREECsfY1jGD9mpxpFZZadmmt)
 - 2026-12-25T02:29:02　GhXyP2w1Mo177ByQJNNURhAUrEBkNn7yWw8PGDqUpump　creator [6QXPmK1S…eehjR](https://solscan.io/account/6QXPmK1SLvMJxZB9RLkRbAR5hdgWSBKASkwjLVzeehjR)　[署名](https://solscan.io/tx/3y5LWK9ejzUNacaFArLRAG3ELtS3RisCpVRxQLZsc2yY5mi3VLxnY6TFkdrLE2ASRkA8V9fZ9fzC9jXkvZQDAgM4)
