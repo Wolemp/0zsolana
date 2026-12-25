@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 17:23:12 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 17:24:07 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:45:53　3YpzJSkc3BNp9sSXSyLYrXDmniSMR6JiRapdCPcopump　creator [9PBrW4Uf…5XQdB](https://solscan.io/account/9PBrW4UfuwYKVsGgoBt2qsHx9N2YVVA9aNTzVUP5XQdB)　[署名](https://solscan.io/tx/47m4yJLmGvfikpv4PsQBJM5E84wbcpbMVUeu3Cs4umhnXqwF5STWH6tR8mKjv4WnFBrnhrxJ9XSZoHZk7P1umjxC)
+- 2026-12-25T02:45:53　GPJKpUWtgkjyF16AnWgdZbcEMvNGKCY73RdMbNeipump　creator [5J2wqgFa…7rWxj](https://solscan.io/account/5J2wqgFaAzA6XZnFxrZs27BYibNRwJncQq6mgs97rWxj)　[署名](https://solscan.io/tx/5nM9Nymv2D7fWVBoYVN2ziScC85zLNsumdEfzy2r21PJREdqK6gBVJ1crjzrPiDgJDBf6zZLM4NWZGZ8oYsePvDb)
+- 2026-12-25T02:45:52　Hrh58u8fDeCYNGGLU9ysCnreVDX1F9g3qmhC43uhpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/2RkyG2tJAAY7y6ErbypLpyWJm5pH5XeYnQSUM3gxDpxiZX8b4acNDMK8QH2eK5FQQcK7AdJh17pefxpvfyArpEKP)
 - 2026-12-25T02:45:46　HbY1rEHiLx1aWjGrp37o3Z3BEhHyMw2S5vCsV5Bjpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4ERtwXnt2LovKpLEfMC3fb1ZPWTBfWWF2eZE4pRwd9tiny8TzgRqMubXfiLqbfVwTrvgjWQk8vfjQHLKgBympiKV)
 - 2026-12-25T02:45:42　444yQHj659VFNFRfrVruyAjLLpMJWStP8bPEJMfvpump　creator [5cid7JRv…A17EB](https://solscan.io/account/5cid7JRvzjwU2emcE1hDqLmyJZkFgXh2gtm3xZ3A17EB)　[署名](https://solscan.io/tx/2GSp8UnjPbKubNiZdWyuwyxisBg1c7TuEpRw7VbzfDrRbLaPfuHtePUa84kajKYnS5vFUYLss9y9EZGcJ22cGkEd)
 - 2026-12-25T02:45:41　FhJbvKPCEMGVopCPxNJhTrcTFYkb8gKtw37RWX4vpump　creator [EjcwXG6y…TDVgZ](https://solscan.io/account/EjcwXG6ywzorxLcX7565C614LdhxiHF6uJhkYyRTDVgZ)　[署名](https://solscan.io/tx/2UbNCXjW9V7JTdW6VeofCanvj3LWnwT6apnTNzPs8ECcyiukSgS9xAfBNiPMdqt82rLh6dtWSHAo9TSF8HRN1m1B)
