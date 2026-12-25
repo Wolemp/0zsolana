@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:11:05 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:11:55 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:44:08　8tkuJBqLZsa5uXXEfueyXwQbcZszD1bR4wdpeqEZpump　creator [GM5mQTsv…8QYoW](https://solscan.io/account/GM5mQTsv9hrumcpAWqXx91mwtvicsfiWcFXKhvr8QYoW)　[署名](https://solscan.io/tx/4wFbGDNkmwsmdNJ1GjoWBSspHyV9FZuAFjqtBEadcb7hfiVaCT1XaMp7nTF5NMNLYmLt8r1h5v6AzECH8zEqZC3p)
+- 2026-12-25T01:44:00　FCFt7YBDXxKkjnpGkjfq226U4rB32iBZZgZXWrERpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/3cJmqNZbdpm8zTb6bCSBH5MKwvbVHNjnT1uxkKgHW43F6gBKyw7f9P1CPksRsWPSEG6sHvUbXrBhw8K3mWfzDHry)
+- 2026-12-25T01:43:58　7sApeYdXbBVSguJLBtJ9JMs79iPrYuG2UgK3Vh3Xpump　creator [Gj1zNhmP…qe7LQ](https://solscan.io/account/Gj1zNhmPDaHmLm5vc42fbAmFjvQFqwDjVgmwLxvqe7LQ)　[署名](https://solscan.io/tx/DE3Sy2VKt3oJvnVH3S15tXb5SEG6h2CYNTHKz9xyhsgqn6CKacRNPhGKukovT7LHYXZwb3em4DPqgMmV3UZPRuA)
 - 2026-12-25T01:43:55　5SQhphGvfdMresAfocrX3EHWhevwjdVohGc5qKxjpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5C72StJt6q2mLkKzawGDkAwnMCMfKPpRsEQ7JxrGwT4wB1uEN1utQmh6in9wCHA657hnpjYdb52JH3GEZqsxD8VZ)
 - 2026-12-25T01:43:54　63hWVY94hNtCiePs6xS565JYGSAnbEMftZ4puXa2pump　creator [FMSsAkBS…tzyGA](https://solscan.io/account/FMSsAkBSbLLHhkQPzu3Bcd5tqyXnJQLFr7pDpBFtzyGA)　[署名](https://solscan.io/tx/5MTMjMcBXZ9MZ8vbXbucigycCgSrPzhtVh8BywfGsPstQxFt5y31muBme7kJvC2ExxwCXRDFwtihS3BFmj5fW2zL)
 - 2026-12-25T01:43:52　HUxJ8UMorGQ6AdnPhr8b3qNvVx9SKAXXuBpsRoQKpump　creator [6zEfhPu3…K3qf1](https://solscan.io/account/6zEfhPu3LBwSG2CCDfYomLXGXg4Y1MrGxMNoRrAK3qf1)　[署名](https://solscan.io/tx/3bqKYT3rArPvx4iCVrbGprFVd8KKQAWNh1U2ZxbAAX3ToKuxoq9V28EJ75Vt8RTP9rFMDU7kFhJZ5dXexGxsDqp7)
