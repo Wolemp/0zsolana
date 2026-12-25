@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:10:14 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:11:05 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:43:55　5SQhphGvfdMresAfocrX3EHWhevwjdVohGc5qKxjpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5C72StJt6q2mLkKzawGDkAwnMCMfKPpRsEQ7JxrGwT4wB1uEN1utQmh6in9wCHA657hnpjYdb52JH3GEZqsxD8VZ)
+- 2026-12-25T01:43:54　63hWVY94hNtCiePs6xS565JYGSAnbEMftZ4puXa2pump　creator [FMSsAkBS…tzyGA](https://solscan.io/account/FMSsAkBSbLLHhkQPzu3Bcd5tqyXnJQLFr7pDpBFtzyGA)　[署名](https://solscan.io/tx/5MTMjMcBXZ9MZ8vbXbucigycCgSrPzhtVh8BywfGsPstQxFt5y31muBme7kJvC2ExxwCXRDFwtihS3BFmj5fW2zL)
+- 2026-12-25T01:43:52　HUxJ8UMorGQ6AdnPhr8b3qNvVx9SKAXXuBpsRoQKpump　creator [6zEfhPu3…K3qf1](https://solscan.io/account/6zEfhPu3LBwSG2CCDfYomLXGXg4Y1MrGxMNoRrAK3qf1)　[署名](https://solscan.io/tx/3bqKYT3rArPvx4iCVrbGprFVd8KKQAWNh1U2ZxbAAX3ToKuxoq9V28EJ75Vt8RTP9rFMDU7kFhJZ5dXexGxsDqp7)
 - 2026-12-25T01:43:45　8Sm5KaSHPaZs8ThvTfo9z6dqB3JG1Bpjwbm51Ki9pump　creator [5bDXNaWd…um4HD](https://solscan.io/account/5bDXNaWdXmhfK8pBJCcVTybG2kwD1qzNPXsB3w6um4HD)　[署名](https://solscan.io/tx/3VrAhK1ZLTy3JgcfU5dkgfNCU3YnuByCJKaVqQTtpipXjtFLtgoCeb5jUAsZgXb5hRzR9Mu1sJP9yf5Ur4bkSUUC)
 - 2026-12-25T01:43:27　7HHAGvLJzRfsJdDXzgYijTUap3VZXNgVJUc8pubfpump　creator [GM5mQTsv…8QYoW](https://solscan.io/account/GM5mQTsv9hrumcpAWqXx91mwtvicsfiWcFXKhvr8QYoW)　[署名](https://solscan.io/tx/5SDqHG41YoLjrC8734qd5MeM4XLPJQ1SPaNzJbaYNJ3bbuirxvCQ5dzdUMiz2XGz1BrAEDep6DUHdqwRfikWVYBQ)
 - 2026-12-25T01:43:27　JBnwHSwLAwybvoqkmxoVP75z2oXRfebEF5rSP3ALpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/5fYy86zJSbDZPNbxBcnPEhPSPcHNCruAVRetWvkfJcv1Avjw17byBh9oRyo91rta5HmhwzUwM9GnxkLeuPARWons)
