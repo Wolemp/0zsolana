@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 14:36:09 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 14:37:00 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:18:50　GAyPcv6DCoMSHKc5Z1bz8c2PeAbx3sjBtgdAWDzwpump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/4qXZzGGrkvf2L88qnwQsuJYPMVsPPAiJm8ScubNLWzbz73LCCdBtuG3yaAvJrJ5coPnaoXsQFBnWNymdJxRWS4ag)
+- 2026-12-25T02:18:50　HLPvfm5ijANUSqhR9JkyTq59qpoibnvSncvuq57wpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/57UVuKTib6yHHCrVXBos4Tc16m6FWJUK2naoTRoXLzwUTAtRmW3g4C8H2J14orrt8ZDSHYqmhnKrFJGzbJqcL6Dr)
+- 2026-12-25T02:18:50　7yYUv3myMWsipkE1Cz8rtTU89FfxGXfqtcLEXu7Npump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/z29d4bvPKyjZf7MuuE9Z3qTLCcpysJnsPNbj67dgHc3APAbVYT1x7tfcJAN8W3azR8hJ7u1Vg1MHV59gAxHNdGg)
 - 2026-12-25T02:18:45　4HpgtaezVkVx8VRd9XswaiL3JyeLzVbUBEdrJLaJpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/3xxwqQ1zKUQn2i5nFCDv7vyskuxxqQ4RcdcCLegDdLMkxd4dZFNHjRtVei7UZEJEktR22uAAFnZfxohs7kAwZ7GG)
 - 2026-12-25T02:18:41　9qRJCU8SMfoifreASEDcYoUqbaZevX7WVe7DGPanpump　creator [5AvVs8me…R9LNY](https://solscan.io/account/5AvVs8mepR9zPxdJKG2BREMJKpnZhA8zgSSEpmBR9LNY)　[署名](https://solscan.io/tx/5wrVFKGGwqAKvJmM1abdv7cf1XwjKD9ZYCcRvGHhowzXFacmPybZ7iXgVCQb1omNUJJBiNdf98hBboRaLzLPgAar)
 - 2026-12-25T02:18:34　Ei5f5zTks8FdPSex7QB7Hkjncye64mpX96ZNDbQFpump　creator [3wAnN4MC…cAr92](https://solscan.io/account/3wAnN4MCnCBATkUGMyfzjW3xKStw7moCordcjKgcAr92)　[署名](https://solscan.io/tx/5Jc68uyfhXvxSf9fCiDDbJfZXSN7JfooewCkC5FsT2ueiAZnXx9wgi7z7PYWhSbV7TzXZGYxX96WdXC7jcParu37)
