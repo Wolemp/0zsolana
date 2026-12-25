@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 14:12:37 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 14:13:28 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:14:56　D9rgXCEGjyD6FChwwyr36TvhWW1KbQ1XLA4WYMpUpump　creator [26PBLDfG…EuxiM](https://solscan.io/account/26PBLDfGPSp42fKDuNAjirBG2Y4znm7jJzqpuxrEuxiM)　[署名](https://solscan.io/tx/375Chp1sbtdyjk8Y4Wt9xhvGo9XBR9yuAwivaJLMNTm4xju4AwqqUuU1K4Pe5aEzLkGHHcg5kqysNwb2m2EogXGG)
+- 2026-12-25T02:14:55　5yuqWvJ2gGxmoJNgnYbiVqLLreDHtNgPiVbUu1jqpump　creator [57hnk95r…1Dc5n](https://solscan.io/account/57hnk95rgxm3LhAtx16xf2WRYiGrRhamcg1cNSF1Dc5n)　[署名](https://solscan.io/tx/47aBt2xHjXCDTyFyT37M54niiwGpasH6ttdfYvvc8oLmYidxv295UWLptNEN4LeJx3fwckLqR44tsLdSf7XrE8Wd)
+- 2026-12-25T02:14:53　AZLavPwV3r8rPsMixjEEVahi3pLmczNSeivwt9mspump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/wVDFe1t9fLhmLe5H4YCjoaKWkKEzfrdyogkrXzp6cVpy6qebZFr2KLPAdJ1cX5BThpvtviAvZoaQWLoTXG3U3CE)
 - 2026-12-25T02:14:46　7Ar8LQzrFbm8ZLksSFdvaiYjAHVoyVTx8cpfx1MDpump　creator [BuVZccbs…qnpPW](https://solscan.io/account/BuVZccbss617YfAciabzmKEV2cAVZ411VRdHxgwqnpPW)　[署名](https://solscan.io/tx/4GxYAPauc3TYycqqMrd1Px8vvaBiuq8DLwog88YocrPzjWTTSpDaRCQpFUmGJPMho64Zu8RgSKZVUP677zRG3ZmG)
 - 2026-12-25T02:14:45　6jjUABxPZsAHsko4q6zqvH2nJXzFGrbVsriZFfQ2pump　creator [jZCZ444E…z9YVo](https://solscan.io/account/jZCZ444EhJ8Zgq2AmXZ9PDEMjDLfsfpT1zKVTUz9YVo)　[署名](https://solscan.io/tx/4T6PRf96oYigPyje3fF4s56WWd6tuLVEGgjom8ZZy7E8wnZHBZqZPDSzZY9JmtC6WyDshh2ZMtAaEbY4BmXzDvQq)
 - 2026-12-25T02:14:44　4aigePAtTceLHhn1w7ion3y5tJatfUYxmS9WtsfEpump　creator [8MMoqXuY…Vuggt](https://solscan.io/account/8MMoqXuYEKqHgwdUSQnnwMTyqbkeqob6MRpQqiKVuggt)　[署名](https://solscan.io/tx/25zF3YyMhhNj3uSF82KMzQXGtSqq9ZhDVCWhgP9nvHyX4BM5X3oDys3KHhk7wjbWmte5X98dW39pY7AbyHW93N1b)
