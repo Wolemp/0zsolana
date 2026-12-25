@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 08:59:11 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 08:59:58 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:18:24　7PNWGrdBapHC6N8gsq3QEKfzw399q7F6DikG2yGtpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/3c411RG4YtBURQmrWG9WK66VGgtjhLzv14xYVuZ4PpoQpuKLE8gWeJXxGEt5XkF1RxcUU1fTKkSbGAQKHfTUYYA)
+- 2026-12-25T01:18:22　FcSadRxSqVRpZc7mYr5ZGu2xuoi2U7QTkz1t9kivpump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/4dsT48CA374GmCgy441fyHc84wqngiUYwiXZCruktC1Qijv3vqAJXsv2qhopUm6qv29MzzE9kMPJ2HNwN6PKQaPh)
+- 2026-12-25T01:18:21　DVvCW7pxSsjMeg2FL97nkizSQLg8znEriJvL312Spump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/3R9mXs8DYZx2vwEkPrZekzviZW287bP4oidHtXUEhL5Goo7HdaewiM1puSFTS9XCQ73DYUzx1bTUxB6HzSbAashw)
 - 2026-12-25T01:18:17　Dvi2ehJuuYDJLoJ3MgMCNMHJdU2qpW3mDu5TvkfApump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/54jEZZxx8JMrTsLk9wpwDfDPyhqUXdthnbSFmfjynyaHVUBnLDe66DbUuAgJ8QpZb1twcoUnRcNQWX2ScRxsT6rk)
 - 2026-12-25T01:18:14　FGBmLkBoq1q6n4fYwEL1vvQeeVnrz3WNqpMFKXsApump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/4PrmSfZDhHs8yfUu9eYb4nKxL3y742hy4fkU1qYkwErgSSkaJyPeh96BfuNbrsRChMHxrFc5KxRyoPeftanw2Sma)
 - 2026-12-25T01:18:07　7hcjwB52zaHQ44VT35Fe2RPzPx6cBXpqL2jodhUapump　creator [BuSVfzEr…Yfshg](https://solscan.io/account/BuSVfzErsPNWrZ9uZ7CnnVKmHxPQTcnQFex27SuYfshg)　[署名](https://solscan.io/tx/56obJKZ7MTwv83hQhG4cNvRREXyo4fQuEsjX2yrkMZ7XX1jihDC49oaLmEwvT1JpsiDH4XiwZLncdYbG9hLFmGKt)
