@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 17:16:53 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 17:17:47 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,7 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:45:03　4kFQiJtCHaSVxgo3NGr55XsBxSC8AkEifq4MRo2Qpump　creator [GSqcJ7nH…oK37D](https://solscan.io/account/GSqcJ7nHZxckm9VvKfZ7V8rQg9vEuL7YEqaZLThoK37D)　[署名](https://solscan.io/tx/29ei9t8C4W7K3XRWWXzzV98YMQK6B6kStUaZP6k6YcztHKL5jBYArfRucYir7Sz5JSA485PizTsYGQcLssMS5KL8)
 - 2026-12-25T02:44:56　8zbF9UB1RTUSKJh9P5R7WHYjJo5wSBfxzmKuiBFZpump　creator [758RFcUM…E5nPj](https://solscan.io/account/758RFcUMYoHEtVgJQdsFguTNykikEz46koKa8i8E5nPj)　[署名](https://solscan.io/tx/5LaypUEFSK44UGXhPtBCtuKyqCNXXe8E2uFtsjthtYw8J4D7HMaVaupyKHy9SWA9armCjT5LXRAfN53J254BpTY2)
 - 2026-12-25T02:44:52　4DbKiqtqWLnxGu9LsmyAbsKurHrHP7K5fjUpuNsDpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/4UEcXpY9X251hq83hpg7fKj8G4JdXEzPxCfc2vM4Z7ac7ibrcCpUTXwXXX9Ktx2YVjkJiRwLsHejX26YxXHfDbcG)
 - 2026-12-25T02:44:43　B4N2MigSj74WQ4V9P38tNCktTfoPusEL9x6SMDPwpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/4aZtxZbjCrre4ePjvto9HfbAxLnxMJ47WAjfvHpYwkFJ2WH1rWznZKcsZxv9c7WUVXN5Ng8LzWQSnSVjzG74Ud3M)
