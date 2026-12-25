@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 16:42:45 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 16:43:38 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:40:16　29jY93wqM7EwXobpaJZAad6Qqzz3PkadQxv9jkXbpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/5d1rukaw8c5ZdrgCtmgPBiK5XR4wD61sZTxzw9ymvCzq1nirZbs29pJpRRr1wVtWzKiAD5Atm8z8P7Wvh3MGNZde)
+- 2026-12-25T02:40:16　DDos9bqQFmwuC51Eh8XkGgSkCaysdqQiZA75VUqqpump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/45Fe8xi4i7cZd5KDtuLZWXrsGaoU3AAcBSCieoARUePqpiwu8AYsVDR6JSvNvZHLHkjkpzb5sfFN9qprY3aMfH5A)
+- 2026-12-25T02:40:14　6oXtakQj177gBbrBXewXzZhCYv5HXPtsm6GAd5Htpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/4r8YqjdEVQVcjCFbWWS6R5pqLou2ZipPruQ3kFYDo6CV8Emvn9Xy2epL8b3eM72eDegCAY13F3A3ovZxKQXKaZfe)
 - 2026-12-25T02:40:12　Dj1HuN6fb2ADzvXmjbRsEJM1YhvhEPX2ds4rkFjHpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/3JaiZbCdWAfUgtVUHPvLwjtK6WTCZG87iize1qE1smESDoCPQs7a7Bb9ogxVr8n4KdKu4jBh4ZMnyhywNdg6XYkH)
 - 2026-12-25T02:40:11　5vzT8Nw3GBeyfKpjzQDsAMBQYrz5jGaQ1wYmXu5apump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/38TE3MwAeHyPvuxwaXMtK1tbtgpuqDbpj7qmCJfbpeNXR2xaVeHNn9VBy7STEzXVQHgKzxVxRVVabcAQshdrVBMh)
 - 2026-12-25T02:40:10　Erjz8tGDrKCzHZNgMNLep5rwgQNpGieApfMYXgDEpump　creator [4goCPY3Y…VnFk5](https://solscan.io/account/4goCPY3YAzBKiFsTpLRDVuvGGvb6ojsNQ9eATUCVnFk5)　[署名](https://solscan.io/tx/4RcEAiod88NoHWPqf1KNLczL53RFQ8aB8LERdKuXeiJ8Nc5TKM9p13TC23DtUvVh4gcHJPZvhBXYnrMCJq9YDGxX)
