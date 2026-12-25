@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 12:36:20 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 12:37:10 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:58:31　bcZLkCP7ky5FEnqWG4ZHEJhmCCxtDvUbW3gkbKepump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/5fD3XiJ29JTgfoNvZPY7fKwA2DGXReS3Zz83cL5twsCe6D7boRoeZ8F8cjY6wfKv3YTREpHCwMhM4hBFQNdbeaQ9)
+- 2026-12-25T01:58:31　3QtoNRWDqmyJXxrXPzZrZpwv9HPRyNAj1VtMR2jGpump　creator [6QXPmK1S…eehjR](https://solscan.io/account/6QXPmK1SLvMJxZB9RLkRbAR5hdgWSBKASkwjLVzeehjR)　[署名](https://solscan.io/tx/3aUheDHJQ1yX6zq1vY3xg43bUiAh7DAp7Lqxm3ADfYYmAQfY6o8HfYw6d4UvpVRqG3kDf2JL3Ypu4U2PwkUir1hU)
+- 2026-12-25T01:58:28　7rNeg39M42Yn7NdR6YJBMQKZczDhKh9bT9aPW2yTpump　creator [2VGmLjrS…3XrDQ](https://solscan.io/account/2VGmLjrSmAV5iMhdKwQqoJCVDGqy8mw1WpAew4h3XrDQ)　[署名](https://solscan.io/tx/3PWgXVc35q7oZgfv1YhstePvyKW4svjXzabHHq8XyuCqWTYzE8LAxb5o5XT1Q5viefK2vKddbyFAY2ijStbqRuoA)
 - 2026-12-25T01:58:26　4ozQxaoVyQbqDNQEM7f3BCm1yL573bHzwBpL3qLSpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/3sFYCsehCTqN9Mj7P2aRY8dAb8cuMEQUUCRAJCU4sueBGeX5HEDVGzgNWWaxH7DLfZafAEZKWLTNuwYhSQWxqq9e)
 - 2026-12-25T01:58:25　GDBgTuKeBtF4vUFRfaCxgoLP21pDVcdWzXyM9wY2pump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/5pLPyFxQSLqFt1T7RSroZnHwamCV8HCo7G25uLrF665MsbsYkraWHFNXquSmPp26xJx34twRxeDc4bqiESBzz5cL)
 - 2026-12-25T01:58:19　GwU6ySkmMw5ZnP7CCmacE6DerG6PexaCADXSNg7fpump　creator [Cnouk2kc…Fym2n](https://solscan.io/account/Cnouk2kcQ9dokRVRn7ZcJeyoYcFWuoy8sNjmER3Fym2n)　[署名](https://solscan.io/tx/5pMh2fNdY1fHYLTMPYBLDk5ZKLgp3UHooZJiMbMcFgHJH2WnsHA882ZUZNYnvpxENYBxh2PyHAv94FDWY66CWbhX)
