@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 15:22:12 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 15:23:04 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:26:57　CxmzVc3nLTaze3CtyKonZ5uD27uGkbsaMMAUVkrWpump　creator [8aSdQC3W…f4qQt](https://solscan.io/account/8aSdQC3WdU9TxyBWLzeGXG3bQkDvhYv8QYyWQavf4qQt)　[署名](https://solscan.io/tx/3c7TTL7pq3FipCfUzJKurcgqBUSpoxH6xcEVexbBmLwTdH1Qx8am3GdFQeGGQxQPQrDPnpHBvSBd3YwQBuTk5yMJ)
+- 2026-12-25T02:26:57　7bi8pCmC4MwGFp9ctkVibsKD4gyeqaEdTzUkrdWvpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/3EMdVBKrRycLaQVo7X2Nfc4Npc8HU2thpdqvmpsuA4o7CCi4eyXT3HxzEhnnWMUbAAou3nExuBDSECAwdNRcaT4W)
+- 2026-12-25T02:26:52　DQw8piAEkhkjB2riz8rRXrKpAH43EQM7giMhRacapump　creator [GHYHSKpd…Zj4iU](https://solscan.io/account/GHYHSKpdddJS6spwMvt1972Xz4bWtH3LMqDdyVEZj4iU)　[署名](https://solscan.io/tx/4F9h8EP2DUNPvyHD4KXAF2btYyoY9YExLSuj1W4izkZbc2KcEe8JAFqKzZHUikULnDhGzmjRs3iVfB1HTzjWCYMS)
 - 2026-12-25T02:26:42　8TeNDMUqyVNvurHuPe4ETN4ioYE1w76v1PmVc8LZpump　creator [GUKss2JC…Cdo4Q](https://solscan.io/account/GUKss2JCn1AneSKWPFBaNBqWjMUrxhPhBBJzHKQCdo4Q)　[署名](https://solscan.io/tx/CZouZy3p6o3dFoqvKgFZMoLYwuv9UeAG7bdWVw7mF59svTHV7jaGLD7ddrVYcAdbpzP4Ej3Dfnv7xTY6QHqA6as)
 - 2026-12-25T02:26:42　794ZzcJ7JwhCdyNDWPPZjaUsAPExw2CCRRzeKNDApump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/2jhZ2FWPbFXBAfwwDUs4q8Y1rKYfhQ8T8SCXDSoBrzfJrU2npid4ThrBuaDTT5E5YktTmJcFp83xzsbbMh8VCvth)
 - 2026-12-25T02:26:39　Ds28GQzB1Z1MwiRvwCMoUtqXNt9QyoLi2vwqd4SQpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/5SJGRda3B8ZKm15ryzQ6sByrgXNkRdsZ7pmEPGEEmmoqpUQYxpXyky1d6j24QVMJKbBtobuSZgY8PgcdGxdE3Us1)
