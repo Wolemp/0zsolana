@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:25:09 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:25:58 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:46:33　JAK7w6suHXiJPa8Tvq66TaxEdC2T9LrXvGZf5xUnpump　creator [Di3cU9LQ…7phNh](https://solscan.io/account/Di3cU9LQXm9S1ivukTTyMULbMqsKKDbhQCPH4ag7phNh)　[署名](https://solscan.io/tx/58Skg6CSwcDrpEBEDN1riKQcQ33NZ97vhMWN9eaD6n8E2wC15Eeg9fosxdY4JkTfYBRQ37jparNsAfupcZLvNAbN)
+- 2026-12-25T01:46:27　29Aig4BzXMBSi2YsJnmHWvkM1KdmBiSxfJbXLd5Bpump　creator [AckteTrE…aNK5x](https://solscan.io/account/AckteTrEnLKPvsTqE6CbZ3XLthfVAEnBMc5o4CGaNK5x)　[署名](https://solscan.io/tx/ekYJ9KPtNmXpUHLMTM43TjjeU1Cb5fCTP9rfhtAp8YjM4hEDjnxjWpJ3NY7DE4osHtfE2u5vDqmfnTS4EcL8CVx)
+- 2026-12-25T01:46:26　4mQCJ8NNu6W51kJ965nDSnJpGtz2PLMuGByoUFshpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5SP9RKVnUKLczhMadBtG6qkaK5cdeB276qYGkXFaRybjmf6KUhLqRLiXNCWnyko35CdLhbmzFyvLaE18PHrmaF3Q)
 - 2026-12-25T01:46:25　D1VLiJ3CxUGmm3dUB9nNBin9ht9j91ceYdkfxuHppump　creator [Gj1zNhmP…qe7LQ](https://solscan.io/account/Gj1zNhmPDaHmLm5vc42fbAmFjvQFqwDjVgmwLxvqe7LQ)　[署名](https://solscan.io/tx/WzPaUyaYG3ot2PWoFaqA6b6x3v9NgBgCidS9L8jB739cKGxffktN99z3NbnZkf8YAKXrRAERYYvFic9hcamVfKP)
 - 2026-12-25T01:46:25　Ab4RCLBctcx8gMLxttATceeKy2DjT2HWrmDJLYh5pump　creator [4CvD6XP3…FhAzJ](https://solscan.io/account/4CvD6XP3QiiNVXx3M2wofJNUx9ibB1EWD7R61fqFhAzJ)　[署名](https://solscan.io/tx/2cmpzLTiEt83be21ZWJTkoEdK7ANt6mDU9bCuBSUkfiBYcXn4dwpWkxUojTUXmZjNGcevDXTtKUE6Lj1VUYtFedk)
 - 2026-12-25T01:46:23　xjaGyuax8e1SFSsyyjtTKVd6v7Ad2RjKavSUZf2pump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/3wuuKJgug2eiYSZptwrn73kjNh1UWGJs16Dk9emHH7ZfvprC7bJuv7B6bb7rSiLcCVPEjaZLQMLKbvXhqjLRgYMn)
