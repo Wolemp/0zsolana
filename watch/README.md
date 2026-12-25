@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 16:41:51 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 16:42:45 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:40:12　Dj1HuN6fb2ADzvXmjbRsEJM1YhvhEPX2ds4rkFjHpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/3JaiZbCdWAfUgtVUHPvLwjtK6WTCZG87iize1qE1smESDoCPQs7a7Bb9ogxVr8n4KdKu4jBh4ZMnyhywNdg6XYkH)
+- 2026-12-25T02:40:11　5vzT8Nw3GBeyfKpjzQDsAMBQYrz5jGaQ1wYmXu5apump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/38TE3MwAeHyPvuxwaXMtK1tbtgpuqDbpj7qmCJfbpeNXR2xaVeHNn9VBy7STEzXVQHgKzxVxRVVabcAQshdrVBMh)
+- 2026-12-25T02:40:10　Erjz8tGDrKCzHZNgMNLep5rwgQNpGieApfMYXgDEpump　creator [4goCPY3Y…VnFk5](https://solscan.io/account/4goCPY3YAzBKiFsTpLRDVuvGGvb6ojsNQ9eATUCVnFk5)　[署名](https://solscan.io/tx/4RcEAiod88NoHWPqf1KNLczL53RFQ8aB8LERdKuXeiJ8Nc5TKM9p13TC23DtUvVh4gcHJPZvhBXYnrMCJq9YDGxX)
 - 2026-12-25T02:40:04　HrWF23ncJTGUpRUZwNfNg1XBQNpVcd7zUdSEr5yhpump　creator [BuVZccbs…qnpPW](https://solscan.io/account/BuVZccbss617YfAciabzmKEV2cAVZ411VRdHxgwqnpPW)　[署名](https://solscan.io/tx/2ki35Haush9xiJfBZtmAo5DNeGK9RM6hBV5K96vgjXanAuQG7QnTWDRzo89PGbNqs87S8TSeRcn5geA5G7aUtYiX)
 - 2026-12-25T02:40:03　51Qf9HtFTuwHGEgmk5mgLj7QsuKdGfuFBUq6pumVpump　creator [4G5A8dHL…yKEKx](https://solscan.io/account/4G5A8dHLWGUUvP98CzJrs9pLdSuj7SGKDae1HoFyKEKx)　[署名](https://solscan.io/tx/2DgWr3GD7S6ATeAiWBgxQfNHFR2eTTLxLE8vdYUsH3uGr4Nmjv5CW9P7DH6H4ZY1VrYgiBGHTwTKv44rx3kiJSwj)
 - 2026-12-25T02:39:59　BbHn3W8h2QX4GkFJFAfGhfr5h2roQWcZpZ2ssU5Qpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/5xPSjTSFRL4R4gm562NdjLeJ6j1nFkNXTaJ1fDZuPY6MhZSqGUNZh5ZYsQWsgk1GATCe6MwzjyDp9txJRhnq3235)
