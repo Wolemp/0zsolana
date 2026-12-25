@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 13:34:31 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 13:35:22 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,12 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:08:32　8AoP1eF5cyyWr2rTqHRkb3X1zf5ohKKuBttwQ9Bkpump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/3AKippmtpVApAoZPiQs3PyjopPAcEG1WexmP6CV4BFJh9c4RanAXGTavEZgVyhg4yGRRPz9nmmjbNZ3Prt6U5ZX6)
+- 2026-12-25T02:08:31　3pmp9NSzztbTjz7pbyLAHpYVx57aUssRwHzLSth3pump　creator [9W7KC1Db…nz5yu](https://solscan.io/account/9W7KC1Db5YShLEQp8Beef9s2oEY8n9kwtdsuoWFnz5yu)　[署名](https://solscan.io/tx/3ohbgfu3xt7tmtcfn1QVFS8ZtuRikZnp4jmXfTtfhGzuxUcAkgq69LzUP1sUgLDiAoT22UWTrMuBRdm9ieLjjiVX)
+- 2026-12-25T02:08:30　AhzfTSML2UN2AVrBnAsTfHCJ8Bk7fFN3CJB1ZDYopump　creator [GNFdv8tn…syNxu](https://solscan.io/account/GNFdv8tnBQF6CKiHuYwHV2ya4uhCum8u8cseahasyNxu)　[署名](https://solscan.io/tx/3y4J9HbTi8YfegVhRfSizqgs37vev4pjNQEWoPYoqznzsnKpb8b6cYZ5ni44SackbHPYJJutQ6KJs5PzmYDuhJkX)
+- 2026-12-25T02:08:30　Getpoony5fPjy3oWEGxKSngp3cEHLqKk39N1fV6rpump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/hSyP2NzRA2KHLNA8m3UfNj5RkjUpQEMcZu2UetZnhro5d4CxeGc6tKUkEcRCmKJprPUtqHsLpzm356LuR54wAxf)
+- 2026-12-25T02:08:30　Gy6dKnxVjPNZfpAPeHtfyRiT4Giz4pNNoX9dksNepump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/4MfJVKSPsGBK5BpfnuN3rHPQEkp4FRMJHSYhiKCv9HVYxmRkSVyUXAtdLhnST4ec6QmYLBRLNrLkbPVuh4gKebvt)
+- 2026-12-25T02:08:28　5P5XEfv9gYNMNTztVfytWtb8ycruJ5V7uVSUve7jpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/MJeT769Vjw4eUtDNA9EhwL5aKqjBL1a9dbj2MnBZhpDxVVbCyc6MncVDbye9uSB2pxYipZojvwkruVvkyFsLQRB)
 - 2026-12-25T02:08:22　Bw95QxtUn7CnJoqvGm6iTNTUxJyikLk2Pr8kAYExpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/3MZes26tE6xppcS9kLVMEJNFeJVRByA3y3gxxGYiqbtzWRsADusqx1uuX5kMcwnakQu19j5ZdF4tmo8EVFuibZ8E)
 - 2026-12-25T02:08:17　61nhJ5Lkf3dRVZ5BimYzgQbrBf6wxxG35jCNsVi4pump　creator [9W7KC1Db…nz5yu](https://solscan.io/account/9W7KC1Db5YShLEQp8Beef9s2oEY8n9kwtdsuoWFnz5yu)　[署名](https://solscan.io/tx/4BDvQv6gWyX7S3Y9ygni8Eq89b2K4MVxKdob98b86ysAxsBNW591tDC9xh89GvDBZ8Z4x2fmS3414jyWpWcW4aeQ)
 - 2026-12-25T02:08:17　AMSvkWeQHUpn6nFiP7RUWDTSQm3zB3qMw6uM5X2ipump　creator [A9CWLKHn…boo2W](https://solscan.io/account/A9CWLKHnZMfSMfTj5WsdeFH7pyrK8muP74yUN8Jboo2W)　[署名](https://solscan.io/tx/4QVKaPRM8BfzC5vRvcqSyErGmtTKD1ZakybmxHQtNDPJGdFWZt14yoFzfc1Vfhho1zcebmxLni7zLN7GLs1ye1yJ)
