@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 13:57:34 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 13:58:24 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:12:23　GaXsqmcp5jx1CVbuN21JgF8WMbKSzQdA8cP632typump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/3QppyPsAX5Sph3MV4ZQNwdgtFM1YWdyeq6AEE4rLeMd3gu3jhLVGPVLTGLpxa3SNAf15yDpq3deom4oTYFs4Ksk5)
+- 2026-12-25T02:12:21　9docGCyx9LvWqHFbePdmmKGC9xDKEarfkdjSbQ3Zpump　creator [HbMvk1ux…GbR2Q](https://solscan.io/account/HbMvk1uxGCCMBjK7uMsZPX1bMx3TgjYksXCQSD8GbR2Q)　[署名](https://solscan.io/tx/NmmRShsmboiKPExAaTvZRMuqKap62kYyHeLFgmFFwpA74YpfeThYbepbgJyYjNtXMgKVx9vGa6pp9y6ZTfVb7kY)
+- 2026-12-25T02:12:19　FLsods3PuFsFxLywAH2rYm4ER2hNvKqLaB1bzHGYpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/mDg7beXmHtsSGjiZVMmKeVvFhfvwmcAaisR9x2vyak34A9ZgQPKkBVGg3FMyH6wJzaUbyfKxfeGdNYkZVHZsh89)
 - 2026-12-25T02:12:14　CHMzds8n8tPtA5CwoRcXt517CLitES2oUfr76Uj3pump　creator [5AvVs8me…R9LNY](https://solscan.io/account/5AvVs8mepR9zPxdJKG2BREMJKpnZhA8zgSSEpmBR9LNY)　[署名](https://solscan.io/tx/4iZybRhbnsrixUAy7BWPc8MuPd5zcPunqWgbQJCPirgVSpvokdC2wsdXmezgiFqm9tNieWgXK4j3YTtC5cSKPpx7)
 - 2026-12-25T02:12:09　Cd9HEoQkn24mQRTX2hfpajf3aanJTnV9CXcB7xhWpump　creator [A9eRAZtX…94ECE](https://solscan.io/account/A9eRAZtX7SNCXPcaJome19Rw3hyxX2V2gJtXQjv94ECE)　[署名](https://solscan.io/tx/2YWfvQQpPBwA9SZLmv6Cmyna6GrAmAYYgVmshv1fUBcUjwMboE8k2kiDpf3twSDrYCMBz35PeVWfJeiD7Ns287RR)
 - 2026-12-25T02:12:09　HeAZBb4tCyixHRNMdY7cQFeNfUrsocUpdQpqeendpump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/5HixYQGEpFj9qttqkuJdqSuqVAEoHac35s3gjdC94EUUnjnh7KBp27fwsUkdRNjtQNjXjBanxCu7s6Vbh4Tj192E)
