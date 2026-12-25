@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 16:52:30 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 16:53:23 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:41:40　8Wi46JhXiqrWNcw1YpWLZjHTaaaCGKHvQMh553XKpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/76Km3XQy6AeR3fChEg9TBhzsggyQg14myx1rn9hTAFuBwxQvQMf1BcBgvJnmQ1UhiA2oPjmFJ4Uo8CqFQrfCaJG)
+- 2026-12-25T02:41:37　5D7GHmMykzCLiWZB98SsS7RitCruh1v9gq4iiQdJpump　creator [13XfHNQT…JrZ8N](https://solscan.io/account/13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N)　[署名](https://solscan.io/tx/51Lc6ErJcmZLYHpeAwq5qEy3kEXxmDHWGr2MU1KtJssGjoQ8cFNF3ASHZ3b2Sx8jrP77nQpSb6pvD3JrVGqizhYg)
+- 2026-12-25T02:41:36　5JdDFnNYvwwckorpxEZ8U1NsB2DqDTU1ayYYR7C2pump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/65CcmA3Cr2NQKzNVGzjeK9XDrf2a78sMub4WBmVfCUX9fXDtwFFXHggPN5UpsF5Xz8tfamTYY9dzR2ZDeGHcqaBw)
 - 2026-12-25T02:41:28　85wtjNkxaaPn1unarv1QFcGsnZqmG87BTxrhD25Zpump　creator [35XgtFWw…NzYxh](https://solscan.io/account/35XgtFWwwmENJ7z8pf23yDYJU7vTb6iWV6WKYEFNzYxh)　[署名](https://solscan.io/tx/3dXuyiKud1xbeiGiMvsHAcyJatsUbgT5cuFf749Z1F8cHnf85WZzYVb9cq6brTB3y63wsg6wi9YRK633enKKfQ8h)
 - 2026-12-25T02:41:24　AkpTUbWHV4ZoakrRfz3Ck2kZAKaYW6TwerrX3Q6zpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/5buNNMjKSh3ES7DbNHxNoCXN819WE9Yij9KDmrxxfeQjmTm8JAr5q1QkT66qdLwrMMsVEQATuezHVCUsoDSUpc38)
 - 2026-12-25T02:41:18　5qUgft8q9AX6xhee3wNibzbj8oit9S7J9SaWzkSppump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/3r4sToWXqnkxoWwR1iycuhcpP1k8xp1mh4GnrNVuLpTNJM1xFF69SHLj9sxmP8hZFFi3d8kUXhg3dGBveY7R5Dvt)
