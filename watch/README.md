@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 12:57:56 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 12:58:46 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:02:05　DF3LSzprWrDQGC4wHbibyfStCjRRj2hXoja7Aurhpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/5gpC9fbUbze9J8Lg5Y9TsGqbrE5ytbE1necxMFRAW7DLKcMXTwo3QEriXka4qyY5iC4oSgLNaDWUTLxEakxBd8Ye)
+- 2026-12-25T02:02:05　GG5Y7BykMavB73W75yHrdQJSpuKgJBMpHfeKKkoPpump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/4DgzyQzsNJXAyAL2KtWQEWC8SX4JhXWE8uv9AvNT5Q1RSXpDTejoNENnBGqqqptuC6a3gwkF6kCv8AfPJwa1Le6Q)
+- 2026-12-25T02:02:00　HDKkyMqaT12PRtW8EWDKKCyigsm6QpdbYQkJbEb3pump　creator [82yT6Qmo…iNcbX](https://solscan.io/account/82yT6QmoiWee31xT6qfuiAXuJcBgN3Q7dMPp6oCiNcbX)　[署名](https://solscan.io/tx/4mcnGuaXC1xK2TPT2nHExoNymPjWpoMqxoTWNyyvPW2vGhP4fFXcmCPFeFDJG1dDjWwskyNewSdmn839hZjn7d5Q)
 - 2026-12-25T02:01:58　3x84m9KUqmtd5CBLhoYoVYYM6WX746dqo31d6B8zpump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/2TS7Lv1oKM7b8LPqvC8VHdQM4oJknKHSRaXM8svwkrExGoj5JGkSwX4BJ4zeuAYR7k4u3rUAhd44ekLfyZWQqdqC)
 - 2026-12-25T02:01:55　46nZ9E8xWzNBuYDZutvfao5qZbjNNV9tMg8fAZwZpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/2jd4YBGuTSjaDDyA4biCU4eP2yxA3ZJ465iuQpw3DEcx22FP6XDDCCCf2Tdn9JLQm9oAHnkPbtZUPcYyUWTvB9P6)
 - 2026-12-25T02:01:55　3mUkEaUepDpAnBRwbSHTebCmxJYZfWJc9tjB1CMWpump　creator [HbMvk1ux…GbR2Q](https://solscan.io/account/HbMvk1uxGCCMBjK7uMsZPX1bMx3TgjYksXCQSD8GbR2Q)　[署名](https://solscan.io/tx/QZ1znXN3bVxcLS3pc683ThpKia6DXzXn7cSPCu3WLs6aLydwRT9t72nvCySqhFBF9uRFtKkmC7ubLKFHtE5qfY8)
