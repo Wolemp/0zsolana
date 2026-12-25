@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:34:00 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:34:50 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:36:30　GsWJwXTaz8GpG53zxtGyLKRhoTP7snwsKY7Yrdstpump　creator [7x7kwsvp…e56kH](https://solscan.io/account/7x7kwsvpEzDMhTqArMc2rqTUiLV2piEfL4p1uKe56kH)　[署名](https://solscan.io/tx/4zmjy4A7NdaeH2FdZikYAL99sWjGvjqrAfgip1FNp7EYYmJn4uCDdh1soXWK562evCJejyEZNyNYu18KKQce3qcK)
+- 2026-12-25T01:36:27　9JGMjsJ2X3tqxiMemVDwreADyQitwNeN5etcogVfpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/3Wd6Mm1gpQh3EFKJc9MNVaYc3TrZnKEBkEa5yxUjcuT67J51nZBgRPFDv5M3agsbYBiYGQhVQWhhVnE3YH6bQmx6)
+- 2026-12-25T01:36:25　7L1TYeT4AXcyC5PM5JpyMWvBvtaLssh75zAyVNZhpump　creator [9pHFAhDe…4Ausj](https://solscan.io/account/9pHFAhDeXkZm4G6nbZTX1kJ1DA6MVeLQt2jBr1H4Ausj)　[署名](https://solscan.io/tx/5Wv74jZcBTnxsrkqum27JXAfuGbJzzVByaKio5R5xNp9WrzEipVzdrYJieTZ3of9ji4pdWbmNn7RfUswswf8ADnK)
 - 2026-12-25T01:36:20　AQCSvmygaswQPPD279nFik7ie1uD2eda2nGe3zNhpump　creator [6kMTwy1e…A15MD](https://solscan.io/account/6kMTwy1eeRq6DT8QB8LQfZ3Z55rohJyoNiepu7SA15MD)　[署名](https://solscan.io/tx/3YgrZjeseWp5jJxEsiwZmtURMFbv3VyZYFjBzb29nnbRx8qHJNN3JpSvB7EDtJjGETcDWstYmv7KLH2PYZz86Ri1)
 - 2026-12-25T01:36:11　G4GWqoY9sM9StzjkAVRhPuou6Vi5Q8EDUpmE71gcpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/3TbFjZS3TzFLTKx22oUbhpYcHEgf1iFy41yKHBmPzVozkk4LwacX7vQ3PxTScfHzY3K7wkTjstrUiqPt7eEAUBZt)
 - 2026-12-25T01:36:11　9XnRtkRgzozpZgQ4Bd9LtM6DLH6AophVzfnAjkbPpump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/5bmjMoT6Z6KA5pywgKvPZuNUoep1iXdN5bxveGKCWxjcHFcTMZiwwEoXU1yz6YTq8BN8tVHdMwd6sfnFeAEmnQAL)
