@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 14:09:04 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 14:09:58 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:14:19　Bp4W6sXVHdoF8n5Qa64QuCU2B6jqMErHTuMuJTugpump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/2GrxV4XbqGfcH5gMFERGPqdGcCMxRggFo8yag6thL8wjv6sthk8HKQ3dDySfZon433YpxC8LgkZnFyqY4oBCT1ca)
+- 2026-12-25T02:14:14　7gWeczWoQZMYHAj19hq78hxuNdQSu2yXJQBCQ9Kkpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4mZBB8MmX3qMu8PGdcbS1zzFDPyVUe6KvqkXVnnLgHFZ7mjkEtxzQztJqZzEN7phUBpu3GVnCPd665FMyGvLWEes)
+- 2026-12-25T02:14:10　5sq3TvtXXDWi2NRcpGtK3GasFdXGUStRVRPNN9kkpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/bbvtmVkMfHzVZUsmVs52N91hQQcQFvudyrRioK5DMwbtqBuj4i68WBT9hocWWEzQ6DHqHNqazJ1HqM4MqiF1kR6)
 - 2026-12-25T02:14:01　6vWz8AYM7U2kSHBWoKJXLnSmeMghxmNmwBQLjyvFpump　creator [8489Ja8V…mkm1Z](https://solscan.io/account/8489Ja8VrqSEr2xA4GBDEuzLNCcxF949ThnbZPUmkm1Z)　[署名](https://solscan.io/tx/2F2VwA61L8Xn5dqVLkG942bmt3SALbTduhKQ6ZyELDrk75o37LAfVCZfuywAixHoCGMzhPW813QYXFAm5gCinSL3)
 - 2026-12-25T02:14:00　AY3ERo4TFjJDDERDn92KNe79zV9VgH1fHJzePrfepump　creator [5AvVs8me…R9LNY](https://solscan.io/account/5AvVs8mepR9zPxdJKG2BREMJKpnZhA8zgSSEpmBR9LNY)　[署名](https://solscan.io/tx/4s5XMLtMzgByevnFJmKZyhBZGQWxYbStqqgeX9E1eYhhEJtZ7n6HeaTRKcuX49aGEWb5xSSmGzkZuis9xhyAtLdq)
 - 2026-12-25T02:14:00　FhrT53QLh44T5gf6nc5fdcbPLHe6E9xPX6tvK2SQpump　creator [57hnk95r…1Dc5n](https://solscan.io/account/57hnk95rgxm3LhAtx16xf2WRYiGrRhamcg1cNSF1Dc5n)　[署名](https://solscan.io/tx/5chi7CUUkDjnLZkPmKMT1SbXpV6PhvHAgaRTa3Fx47RfgWCqMqc1LFMADPdQPScSyghVcvVuTqjx9CZMVbtnEQCK)
