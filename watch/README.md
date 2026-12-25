@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:02:29 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:03:20 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:30:30　EFvKgkoqngjExbjnwqSC5mWf6dXyWbYNHAUzRw9spump　creator [4iKcDHvG…FgU6C](https://solscan.io/account/4iKcDHvG7nTDtJDANhPRKv9JjVJDJxndni3jZ3QFgU6C)　[署名](https://solscan.io/tx/5JVv3So2qbb6BJ5bBiSjbZTHDBYDxvWxWURXLhgWstxak61AkK9HMCd5z91HyNizx6ft4fNfBhXAfmkL8AEQRpQh)
+- 2026-12-25T01:30:29　BLwnECMaep3qxtoq3EmZ7ZTMa8o5mh6yeobR1wRxpump　creator [24n9DjFu…hKFPk](https://solscan.io/account/24n9DjFuDaDZyTCPFm4VjLaGPjAic26hEGqAWpChKFPk)　[署名](https://solscan.io/tx/5WavZivNJ91kJCvARvQ5f3dZ4duo4NCLUNRu6GahZouSUydKEQBeRHot8A4T2cGs1ZTM936yXn31sETD4rM515kv)
+- 2026-12-25T01:30:27　7NaJk8BXBxPmu6cR37PzfV9Q6r3kSAek7V41prXCpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/5kLUS4Foe3j9RNRPBRogGG9cSAtMAXkBkgBdZHbTKVFtYFat7BQGd5m8VPta1MgjUXfLAPTrvTssUtqUmT4DUDEB)
 - 2026-12-25T01:30:24　2AZFJQS3WoEBkBYh4x5m1MeQWLtFxjdJ3EUWTgWJpump　creator [2UMC9B6V…tVpsy](https://solscan.io/account/2UMC9B6VF8jhskNUQqgkkkCKRA6PnUXM3EHxwnWtVpsy)　[署名](https://solscan.io/tx/AnDEXjUHyBdetUZG5Wppvigp5o9cpf2tx5gDPkxNSHAiJdNisvg9tkzEiD3rK9zuJRCEiGfTSrUaDvyBMKHmNXb)
 - 2026-12-25T01:30:22　7doNKekNDqo56HNPjJHJj67Gq9FGz5Dae71fkNbspump　creator [BuSVfzEr…Yfshg](https://solscan.io/account/BuSVfzErsPNWrZ9uZ7CnnVKmHxPQTcnQFex27SuYfshg)　[署名](https://solscan.io/tx/5cg89gc8dpj55aPFHZZ2qdFDX88TUE7hG5reoXxYXaGMbmdJPEMnoXcDqaZWTJH5ow8uoTKHhK5oLtJkfk1uqE3y)
 - 2026-12-25T01:30:08　DvEBN8SCYYpaW4HFzDYdUQmjDhM5PB4S5CUz89vypump　creator [9N4o6Uxu…yiFo9](https://solscan.io/account/9N4o6UxuFf4pYPp3Sp29C1hC4Lpwu87NpBSxfUkyiFo9)　[署名](https://solscan.io/tx/Xz8ce8ywJbGAnb3nt6k2yDn5wfz6bBJ9VewSDLv8Vi1RUmDdd77SbcN71RAwE7ZkQzxNGuJV6vu7zuXxp7n5HFk)
