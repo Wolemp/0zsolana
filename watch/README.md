@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:47:36 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:48:26 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:50:41　3LWQFpz9e4g13f64beswjTmcMGFQxokJnma3Rhsvpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/3dNR9U4zSVuXmHGeDocXisCrDL78czewJCjgzkvxryDUinGMq5QjaRLV64FByAU6FabY9JBBGMMd9YFEL6FearF4)
+- 2026-12-25T01:50:38　GUvRYxhVpD7DLnrhxFq4SGg4cT2ewmgVRPhWFsNdpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/2foHhKtXBtQQQy2fEowyipjPGJLt4dh5wAXwxXxH9fsroomZpVgGtuPU152tERgTiojwq5Lfy2sNVAnJnfFVTjaR)
+- 2026-12-25T01:50:38　9CHBgtN3V7VgtjZTiwxU9j6JdcTvJaYLWAs7UYyVpump　creator [R1YBHr9B…GTAXM](https://solscan.io/account/R1YBHr9BzM4nHdSHzrWEEQaHevyd2y8g14bdcDGTAXM)　[署名](https://solscan.io/tx/2KhJetrtQNjEdRsecKnKNCN5aQs3upkAenPVfFksXFaKAV46dofQi6Q92BpC76WYNKG3MrJRhPiUPpSuh9Nab5JQ)
 - 2026-12-25T01:50:36　4NiXGJz82PYgVDAcuNXKE4vtzDkjkFoge4PmCiejpump　creator [Di3cU9LQ…7phNh](https://solscan.io/account/Di3cU9LQXm9S1ivukTTyMULbMqsKKDbhQCPH4ag7phNh)　[署名](https://solscan.io/tx/njNyJ9diMmhW2gEMEoHWYwBAa242wRgur1CMUoAX2siQ1bRRe8SeV4mzf9JwXD83K6xNBxqF1dKtBRcvAwGJMEn)
 - 2026-12-25T01:50:33　CQJZuf7UYiPYvkcvvfYEat28rMjF3tWgHVzt83Fspump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/63wNeCZjuJ7A2XoDmwDB1LM1rWQqQPc1DyLDTgx8cQ3kqsMtX9T8dXsh8DxhVLNbENsoBvYTVC9bNk5BMRfi7KAy)
 - 2026-12-25T01:50:29　5LwdA2ZubDZR8fysTTw4MHpKGDZMHWS7s4RGzgb9pump　creator [Cnouk2kc…Fym2n](https://solscan.io/account/Cnouk2kcQ9dokRVRn7ZcJeyoYcFWuoy8sNjmER3Fym2n)　[署名](https://solscan.io/tx/2hF3Yrj8hUJ9SQ2hbSxCKq3JjBXGHiqPmVTp1pXJK28EzmHJSSBL9eT9THEEffqzim9NkLqr9AZyyU1yuh8h6oJC)
