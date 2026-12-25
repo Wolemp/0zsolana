@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:07:45 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:08:35 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:43:27　7HHAGvLJzRfsJdDXzgYijTUap3VZXNgVJUc8pubfpump　creator [GM5mQTsv…8QYoW](https://solscan.io/account/GM5mQTsv9hrumcpAWqXx91mwtvicsfiWcFXKhvr8QYoW)　[署名](https://solscan.io/tx/5SDqHG41YoLjrC8734qd5MeM4XLPJQ1SPaNzJbaYNJ3bbuirxvCQ5dzdUMiz2XGz1BrAEDep6DUHdqwRfikWVYBQ)
+- 2026-12-25T01:43:27　JBnwHSwLAwybvoqkmxoVP75z2oXRfebEF5rSP3ALpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/5fYy86zJSbDZPNbxBcnPEhPSPcHNCruAVRetWvkfJcv1Avjw17byBh9oRyo91rta5HmhwzUwM9GnxkLeuPARWons)
+- 2026-12-25T01:43:22　6K1Yxa1rzbDp1shkhBhnXktZ5FFDgjXgkkkyqj25pump　creator [AEVskCPT…f4Jfh](https://solscan.io/account/AEVskCPTGcfwWpCCdvSvpe4mUYBd6j6uArcRLawf4Jfh)　[署名](https://solscan.io/tx/2Nw3F2unrPiEX8kpxWKQBrFjBZBGa4WDCrorHeR84MM2Hmaw1xTxv5iZNsJEtX7b1kG8sCcfmemx7Yck4mbxQhCZ)
 - 2026-12-25T01:43:18　FeGGpU331zXeCXqoiw75VPwYRAVfeoFuyEp6d6Ccpump　creator [A7YGcn3F…v8V3j](https://solscan.io/account/A7YGcn3Faeup3bb8gjGLDYgDvqjNf9wfgtTJfjNv8V3j)　[署名](https://solscan.io/tx/355z36cCquR5TWW3VDheYtdHgqiXbwLFdT23WXRPCh4vzAyEzvRQLSxqSRhe1JUN3v4JUTzEXN1vsbg3rQY5maH3)
 - 2026-12-25T01:43:11　24gYwWQ4b6WpeKazHyBmNMWzYQDgwQMmzRWt7qC7pump　creator [6zEfhPu3…K3qf1](https://solscan.io/account/6zEfhPu3LBwSG2CCDfYomLXGXg4Y1MrGxMNoRrAK3qf1)　[署名](https://solscan.io/tx/aNZnLcfJWpwKPDWQnof8aZDhc82bQ1BHuavCrjAp9mibouV35cssXYDQMeXHG7E2SX7Ej77GdyLUJNbMY8a5Jfr)
 - 2026-12-25T01:43:01　DweL247DZgbJ13HVSbCEdjibi3L789UukU8JBK3bpump　creator [5JthF8aS…vDBx8](https://solscan.io/account/5JthF8aSgotonaUFwokBDQCrT13sA9eePfxRCfAvDBx8)　[署名](https://solscan.io/tx/2sVZGGU7WibaBmATqTidtJpWLLvLSBr9E77wNNnkekWBMfDxcQu3wEdwFd1WLtxeE7MJLeeRttXT3w91Msa2wayP)
