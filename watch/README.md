@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 13:15:44 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 13:16:35 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:05:07　3yAv7dVWNQXqo9C6YjKGD21atVRLCkzp2Lpp2z4Kpump　creator [9W7KC1Db…nz5yu](https://solscan.io/account/9W7KC1Db5YShLEQp8Beef9s2oEY8n9kwtdsuoWFnz5yu)　[署名](https://solscan.io/tx/2P2SDXMHgNf2wdmS7wv9e4zA6q8xa8cpstig1Tc6NHd9kXSspkTtcFkBM9PoXrci6Zi46auWtBHyWTEKUGoRpFhi)
+- 2026-12-25T02:05:02　5XztjpyoNAz5pHw5uCbwZNDyUnwCBWpNY5X5Fw1hpump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/MmV5R83ar827o7e2SmdAPAvC3an1yDC3eUDjhbFN2ah22of96W6QYJksDF9QbRbrTJ9bpQvGqpVb79REeqsLQTC)
+- 2026-12-25T02:05:02　6x4UMtegC3rTejPMp4aDfwgN9ygJuhk8KNG8fXAnpump　creator [BxX82SKD…RwohE](https://solscan.io/account/BxX82SKDqWimFi9zNjc9WAgQE9uA6M2jdGsSgczRwohE)　[署名](https://solscan.io/tx/3giJF87F3GirCKNGyzzos4vPTYkYjT6eLxwGpcSBiJXBPi22HpDZkn6jvRQsYs8sZEEk5d2J16fid3tYrCDq5RwK)
 - 2026-12-25T02:04:57　6uNknDU1eyrrQxurMeQX5a94hQdX4Ug3HvLRhmRMpump　creator [26PBLDfG…EuxiM](https://solscan.io/account/26PBLDfGPSp42fKDuNAjirBG2Y4znm7jJzqpuxrEuxiM)　[署名](https://solscan.io/tx/2xC17C1ZTnMT81VHvGyGwJZVFkyLxfuWh2aNYWoQ4mmUb57GUFNTABQxjaXLxu5Pt9qb6RXKpJh1BEkh6P1Bbjhg)
 - 2026-12-25T02:04:55　4PorHkhs7EhdkitGWw2396YFCLqr76PHZveihBxcpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/2Btsx7hnbmcMiynnySyMrUSxymWAXd3o34zuduiiqegTmgGVSC22eDSSu7hZDuP7YMqsvZV6NMs35vD6GofCoZq2)
 - 2026-12-25T02:04:51　4g1VFraMkVeJ9cG99vGyB1Hf69ydLVsFx47syafnpump　creator [jZCZ444E…z9YVo](https://solscan.io/account/jZCZ444EhJ8Zgq2AmXZ9PDEMjDLfsfpT1zKVTUz9YVo)　[署名](https://solscan.io/tx/5rYtuB34Ccr71Z7nXA2hWDKz7uw37LtRpZcRxi26qZ65sTNvWEymLPkZtUDWWmAg1bCJGad9DMfkyi983L1KsgHv)
