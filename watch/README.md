@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:35:38 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:36:26 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:36:48　DkfY86ug37o2y3PTgNRAAC8QdvX3n1rfrdAnBTWSpump　creator [5W2QgyHF…UvQW1](https://solscan.io/account/5W2QgyHFofR26DNGpeBjjERGQQCewDoBPTCkE3JUvQW1)　[署名](https://solscan.io/tx/5GvuMikNdNinQBLZpagWHrMxjVjgCBpXAEmKKwg33MFuCCQsT7QqWVnTfRvrqRFMQUeZZC1pS7i6HGfBUhZNW8p9)
+- 2026-12-25T01:36:44　5FmtDQHrUV72awjzsA6yCf9phBUdJwskYeS2kEj1pump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4ALTM9qMCjWYfwPayn6dabhTBAHEa5oaav4AhNVQBAw8HZBwMT7ncjsZP7XgmB5NHqTuWaE5vfNLytLF45LHjMUi)
+- 2026-12-25T01:36:44　213QvykfCS7sHpfMrzRsApZnFteNDiRpM6CLurh7pump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/3GsryqnMWtbQsdkj3pdA7utY2RcK7MvsG66z4gEWVaaaQwUFV2CEFBrFLBpen9FWFj6xxbyMHC5rLnNDWbNdRn3d)
 - 2026-12-25T01:36:41　3tcJzNgRvYgt3ysw9jQS1z7HwQJpr7Ur19QG2iUkpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/3ztuuYPTQCrsSqqq2MvWJkh1qM2ph71jYEK7ZGaU5QeViUqApMJ43qpRhEb1zzeyw7tqnQxtChWXWR8SbWygb2kk)
 - 2026-12-25T01:36:40　9BJUuqH4boQdn1c7eZGMr7cgS43XCA4JPeVcoRj5pump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/61U2wB5H9j19fvFJMrz9UMUNS8LLWvCxsrACroTyFk2263wm9X1QYM3pPk4wiwLxbYqS5DSm9VFXbxUMzMnTAsQd)
 - 2026-12-25T01:36:40　9aWT9M9j3V5nHvy9nVsmWSYWNpTeBoyQJvGA1aNxpump　creator [B4duz381…wY2K3](https://solscan.io/account/B4duz381NZcWEiVjkhQPtKSgL296uN98jYuxjzPwY2K3)　[署名](https://solscan.io/tx/5hJE87Nhgi1wyZ7FufwifTJq23YtWnsVTFqkCb4eEBLfC7QLBTN31UsFjfyiBnbfvfMdYRsZTNS7rtMrqRgnkTGD)
