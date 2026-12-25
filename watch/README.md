@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 12:42:10 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 12:43:00 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:59:34　Bb8fHmG8c1iByQ8HLNWMefn1hNWtR21AgJBXLGb6pump　creator [53PDjKfo…LsNgu](https://solscan.io/account/53PDjKfo7vvGDdz9gGY9D3vDimMiEFjidoNW9svLsNgu)　[署名](https://solscan.io/tx/5sHdg5WEMfUTcGjzCKsR3cdZKzLKM81MnHvxy1DvnDq195xCLRVp6UQDdQEyybdmPQMkDJhEL1FM38abUBzAuYQY)
+- 2026-12-25T01:59:30　Fr1EZuNWCiqPqrGb3xFyaYuKFFBGk7Ls1LoeSQ8qpump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/3Wi8tJwKZSQBcrgh8Tx5PRJkyrZqMyUqMHmpF3Y2jmMPTDEN7m9jyBxtFroQC8VG3Ry7BjgCxc7UoMs9LrhDZDg4)
+- 2026-12-25T01:59:30　C97rFGrN5CQUKm2xYdm9cne7b1aP4quj2ZFexNqXpump　creator [jZCZ444E…z9YVo](https://solscan.io/account/jZCZ444EhJ8Zgq2AmXZ9PDEMjDLfsfpT1zKVTUz9YVo)　[署名](https://solscan.io/tx/5pC5Kd3A3zfNB1KGDJHTPXzCcUGysk8BuXCzD4Mmo9xEYpq2UNauFHBGDUnX1z7dpnB8eWoQCn5NGtxSg9sAnea5)
 - 2026-12-25T01:59:23　BwgJvGaWnDPi9mw11r7kBA1UrXjp9UHL4VwadcgCpump　creator [3CWMuEqs…YRrwG](https://solscan.io/account/3CWMuEqs3BaanH8DYDMHXvTvpuzxrqrPnuQ5ReSYRrwG)　[署名](https://solscan.io/tx/3u7LZP1CmKxpUGJFVE3UMfgxhBZv6PdwezegrmqPDpS62WQo3wo1u8SbUP2Q9gtxcHU7fswsRiNGzoJWDdU6jeAF)
 - 2026-12-25T01:59:21　4fTbbLh7V5Ltnos4jPwsnbW2jh6UPTKWKwToCbhzpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/VZVsYnEtMNwFQdkHoJAAJH6zwVdGHERXDgp2fKhw33HQdWVqQez9U4sTskyYMrpbzG6PpC9d5v17bk174jSpxBX)
 - 2026-12-25T01:59:20　BGnSER61yAwD3cftTfwaWSkdsMVVyFzr7XXDjo5spump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/rD86xMWbV7bkawX2yKoZAjFUtyrmVcFUPX7ZwQgJmPY5kH5jh36DzgcPY28zD7d2MxCLY57AhkPJBKtNtkMG2mo)
