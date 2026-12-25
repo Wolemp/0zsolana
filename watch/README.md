@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 14:10:50 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 14:11:46 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:14:39　EQGzfwZfzDHLYqQsmzu9Gp9E2oGSNa3kzvAj8CZApump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4ZNqCUChoXbLJfssDaUChituhHmn4FSdgEMobdG5Upn8N6GoP9hJDVD3b8ujrWz4qP1ZEDNFREPfe3nobUsSLGQg)
+- 2026-12-25T02:14:34　8273JaoD1yALQ9MiwBx9SH7Rd88F2myEHNDsBdoJpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/2YXRacAEAnfG88AHKXweQocZrQRcR6NvtYLfG5zitbnJx3Nd9cxxykHu37HizwCugNs5snZ2StsySdnJScK3rNtw)
+- 2026-12-25T02:14:33　A25vG5iTSjxcXMQm2A4fs2vo5FLxwHQXrM3f1cDUpump　creator [A7YGcn3F…v8V3j](https://solscan.io/account/A7YGcn3Faeup3bb8gjGLDYgDvqjNf9wfgtTJfjNv8V3j)　[署名](https://solscan.io/tx/2sfGRSzQYKjzSWiSr1YnNBRWjuCXdSZX92yXQoVXNHTeZca4dNzZcsDiiEjC3SPoohtsnghh4DxzLs3JkNbXDc74)
 - 2026-12-25T02:14:27　EqZeJK77dehJdS558bZTj4hvd9TZqPDLKmUhibwzpump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/2Pp8rXh1rT9BjjYMHfT7MZAtdAbPXPkerxTY1RXYD8f6N9Tq1mxUsMLhNeH51KBMGyvNo5AKX9BWtiJ8MhzQifQ1)
 - 2026-12-25T02:14:26　31Wyj853JMtegp55Eqd2xLuGHKWbtkWqQaE7jGJwpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/tGdxVR5M7wtPQr86jEswFkvSTn4DgouYzTeTeJomPtTBX7sHsiKwqjBwRp5tzzvQVAC2yzwYEZJ3sZPPox1bX86)
 - 2026-12-25T02:14:23　23sw2ikFfrJ9vJFuBtaBgKL8yes1p1UTf89fhDRWpump　creator [6rnSezoJ…jU6Zn](https://solscan.io/account/6rnSezoJBsgaKNp3HMG3Rp8JJsYSHNrAzUy87cvjU6Zn)　[署名](https://solscan.io/tx/2QzsPLdguqNeWPbRQnHhMWdtwq6KHfuqmXy7wgHPKDExKSgn23LNztGoX1RKGMrD7u5CEfpSoAZrDWnqa4er1EWv)
