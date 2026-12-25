@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 14:37:00 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 14:37:51 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:18:58　FWo1yPuHPBE2bdJgp4xdyDjh1YnT9R9AgVTqW4VNpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/2JxUFPSvWdBE1rBeTuLvSiLhpMRUkFqJxUYVmNCP6iGxpA133LKF9h6fgGppqiGo5wDRAiYnFKshd6nktdsty8s7)
+- 2026-12-25T02:18:57　3cZQH7MEYpNdSHokFWnBK7kenX8L9eJJkuKn2zacpump　creator [5AvVs8me…R9LNY](https://solscan.io/account/5AvVs8mepR9zPxdJKG2BREMJKpnZhA8zgSSEpmBR9LNY)　[署名](https://solscan.io/tx/5otzgGWranWM8TJvXLVADiCKzGb26LuLptLmusvrBxciiv3RaFy3Y6PAgyLvhsCeokyG3oHccYKhDtkyeuEgpwzX)
+- 2026-12-25T02:18:54　91RbK8XYWNMWS1vHNoFDkY1TBQLJss9B3SY8ixnApump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/35z773Ps5QAkR2uJSjXuUGwxw78CFDLYn2qD7aEar3L8DL3DARDNykU6DV9kf4pi949kWLNb1sz8QuRjDtUZJuQz)
 - 2026-12-25T02:18:50　GAyPcv6DCoMSHKc5Z1bz8c2PeAbx3sjBtgdAWDzwpump　creator [6yoE2zva…BgVVw](https://solscan.io/account/6yoE2zvaeKjzbPkkpBvze3Ct71AqRyBKNVXvJwVBgVVw)　[署名](https://solscan.io/tx/4qXZzGGrkvf2L88qnwQsuJYPMVsPPAiJm8ScubNLWzbz73LCCdBtuG3yaAvJrJ5coPnaoXsQFBnWNymdJxRWS4ag)
 - 2026-12-25T02:18:50　HLPvfm5ijANUSqhR9JkyTq59qpoibnvSncvuq57wpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/57UVuKTib6yHHCrVXBos4Tc16m6FWJUK2naoTRoXLzwUTAtRmW3g4C8H2J14orrt8ZDSHYqmhnKrFJGzbJqcL6Dr)
 - 2026-12-25T02:18:50　7yYUv3myMWsipkE1Cz8rtTU89FfxGXfqtcLEXu7Npump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/z29d4bvPKyjZf7MuuE9Z3qTLCcpysJnsPNbj67dgHc3APAbVYT1x7tfcJAN8W3azR8hJ7u1Vg1MHV59gAxHNdGg)
