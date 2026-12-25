@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 12:35:30 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 12:36:20 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:58:26　4ozQxaoVyQbqDNQEM7f3BCm1yL573bHzwBpL3qLSpump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/3sFYCsehCTqN9Mj7P2aRY8dAb8cuMEQUUCRAJCU4sueBGeX5HEDVGzgNWWaxH7DLfZafAEZKWLTNuwYhSQWxqq9e)
+- 2026-12-25T01:58:25　GDBgTuKeBtF4vUFRfaCxgoLP21pDVcdWzXyM9wY2pump　creator [8RjgskGV…3zyhd](https://solscan.io/account/8RjgskGVjgpy6635snCrqzMonBfDwQ1UeKVidtm3zyhd)　[署名](https://solscan.io/tx/5pLPyFxQSLqFt1T7RSroZnHwamCV8HCo7G25uLrF665MsbsYkraWHFNXquSmPp26xJx34twRxeDc4bqiESBzz5cL)
+- 2026-12-25T01:58:19　GwU6ySkmMw5ZnP7CCmacE6DerG6PexaCADXSNg7fpump　creator [Cnouk2kc…Fym2n](https://solscan.io/account/Cnouk2kcQ9dokRVRn7ZcJeyoYcFWuoy8sNjmER3Fym2n)　[署名](https://solscan.io/tx/5pMh2fNdY1fHYLTMPYBLDk5ZKLgp3UHooZJiMbMcFgHJH2WnsHA882ZUZNYnvpxENYBxh2PyHAv94FDWY66CWbhX)
 - 2026-12-25T01:58:15　DdXrfqwPpU6yWDtBtNZkvhTpZRrdzXziuC5NLbpvpump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/33H4j7fPk1auf6WLxDZjnrq15yTwUMsg8PUec3mto9MCk7TgCNQvgdHs4hBDArPgPFbJXhhgqCekrDoubJ7YDwRw)
 - 2026-12-25T01:58:14　HofN1gJsQ32f5EuaX2fHXa69xZmVmnfpw5eeLyEJpump　creator [jZCZ444E…z9YVo](https://solscan.io/account/jZCZ444EhJ8Zgq2AmXZ9PDEMjDLfsfpT1zKVTUz9YVo)　[署名](https://solscan.io/tx/44qgqw3wXH6CjmYTsXJAdKHRsFdNnynjsPSndxnHaRJd9rTDGwF88ojnAibxHoiGq9ko4M2tdbjkjBotak4NpeJk)
 - 2026-12-25T01:58:12　CWevfGhUw6eo8hBKjrMmckkzucLyPpV3irUSwiHfpump　creator [6QXPmK1S…eehjR](https://solscan.io/account/6QXPmK1SLvMJxZB9RLkRbAR5hdgWSBKASkwjLVzeehjR)　[署名](https://solscan.io/tx/5JjtvYXW57Tio1vBHhSiJCJdZdDGrimFNg1CWbdT88joNKnWW5g8iTU7W3zLwq1A2FHK9ijZj5pUbEjc5z2uMYG3)
