@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 09:49:28 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 09:50:16 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:28:14　63Y4j1L4CqjeCbhfFV6cGokZ9Fi8WNyfHKA5SKsnpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/4by5MJYobuNidULu19wFEuaZnnKdDn5Trqm9FQgFj3ynD9QhxwPZp9aRwTP1Y8zwF2pjRNSA5L1Qb4EA61U4chnv)
+- 2026-12-25T01:28:13　9QFBanWgBFFmEaqeba2Sb2977Dx2SFERcMvWtYEHpump　creator [3KoDEdpi…dFUXp](https://solscan.io/account/3KoDEdpiMQ5eKLK2GrUR8n9YQPcowsyuWzCK2ZodFUXp)　[署名](https://solscan.io/tx/5AYWxE1Xia2QJNYWK2iGdmJWLFj36gzmMsQF7xyb9WAaWpEaiLh1bQzrjf5XZNTnuUCpQHMmjKeRJp4dX9rspbmt)
+- 2026-12-25T01:28:11　BZ5uFP4KAo9Mp16Esa6tYhFEhdLVEzsmUeD5CkiHpump　creator [6kMTwy1e…A15MD](https://solscan.io/account/6kMTwy1eeRq6DT8QB8LQfZ3Z55rohJyoNiepu7SA15MD)　[署名](https://solscan.io/tx/4XoYvoTCvM6XTtGKxKy78MUBz5dvRCVumREeEzLDUYehNJzw1dY44vwZVZ4xC6ESTLhkR546w9keTaRXhzNPZvbW)
 - 2026-12-25T01:28:08　Fs4f8WfwxTq1iPMxuFGbZE9dErRq8GR2ok6MpHT1pump　creator [AonfSqbP…K72js](https://solscan.io/account/AonfSqbPFrX6L6T6Wiu44H6owSmgXQjsioZj4dpK72js)　[署名](https://solscan.io/tx/bQD6Kg7snhCsMJNnrRzdqa5TUWiNsc3Mc6ffKC9ybxP3VhkrvBu9rLzmZVRUkQbTTeWHF6z8TbqDvG176N822bs)
 - 2026-12-25T01:27:58　8h266kyTdque5yKCZQRGMK37JrQnogqoyQ8rKvnnpump　creator [FsnFcAv3…MxdZi](https://solscan.io/account/FsnFcAv3pu5cBUUnySB2M4SHCDwqduUqNws9kasMxdZi)　[署名](https://solscan.io/tx/2U1nWfr6rAhTCm9gr7fbBPsNmZS5m1cuJp1de5zBxDNdmHAMpeCUwjb9rJKySVP3NAMUw2YD5TydcvtgjzEWibjj)
 - 2026-12-25T01:27:55　CQAzjfsFzM6SGPks1TCZLQTYQ79NrV824LZ7Ekv2pump　creator [7KtbPfNU…oVnSX](https://solscan.io/account/7KtbPfNU3XHAfW3fNvxeAjGbbAxs7w9sEbXJXs2oVnSX)　[署名](https://solscan.io/tx/5jRhSuyXCrQVqNj3AF7Yj3P7VtVt5Rzsp3z1bATdavJccs9NWTmAiUh36J2igTumwia6PqwN9ngyPUnPHBunWjSX)
