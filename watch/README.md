@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 10:21:09 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 10:21:58 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:34:00　4h26UFgiC9UZbrQpxGUxp26Wfze1KvVT99Q4g61Dpump　creator [2UMC9B6V…tVpsy](https://solscan.io/account/2UMC9B6VF8jhskNUQqgkkkCKRA6PnUXM3EHxwnWtVpsy)　[署名](https://solscan.io/tx/3ZPWFVKkySQ3MpZc4jApivLh364dBtCQZYgFBAw86jZ1SMAPeyQGQdRt44hvbQUHsLcuUsvHDzeV2JcYVzaNAtwF)
+- 2026-12-25T01:34:00　6JPEPs958VTBJrM34Dy9cHSuwMBtpqGgb27G3VPYpump　creator [41tFdo3f…Jn6yb](https://solscan.io/account/41tFdo3fWG3Gdi12VPBpi2r1egCWehJngMx9S7VJn6yb)　[署名](https://solscan.io/tx/HanQz71mFoKx3VVsd8dmBrEFwwEPpGQ3rsX6HtxbbsMHhZXLThha4HR1YTVHzreD9T2hxBFCnS9k1mQLgME38d7)
+- 2026-12-25T01:33:57　5yftDod1gSNgKFwfk78g5i4KtXpZRCj42TaeNXWjpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/2oGLtG2TX3nWrCu8pBsYDvoWtzGuUYmPE1uuAHj4g88G6EJUja845JxYEieuPGbWSwEPhtDKSMvZfrQ9Bpaf62s1)
 - 2026-12-25T01:33:53　CnLSDfeBjGNTfZQd3iwY4MV2PZ9G6woTPs6KsmL8pump　creator [86skmaeU…QW96W](https://solscan.io/account/86skmaeUh7GtyhF3Gr9E3b8QKwzHqn83cuwEupGQW96W)　[署名](https://solscan.io/tx/ciYm2jtofqN62ebf9SRLBUXsS73uQgTckmkw9NUegDLJkCgrrKMFsEvQ71LBJUjNQFcW2cWLXgk4pxxHb8VVgoY)
 - 2026-12-25T01:33:50　DZZNGpM86ypmiPkx1YXUv9aQKz2dWqWW8ujC1QJgpump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/DWAsm7Dfq54kbFf45xY5XSh12UK6YV9bd4a2HqZGc3C6oigg35yogR7AkSgxUm3tR3gAGuakdLcgkW5oT55hnYk)
 - 2026-12-25T01:33:41　9CYzqxgkKMVHdaGXSiE8ZV2GTg9SEwxybDCiedQKpump　creator [2UMC9B6V…tVpsy](https://solscan.io/account/2UMC9B6VF8jhskNUQqgkkkCKRA6PnUXM3EHxwnWtVpsy)　[署名](https://solscan.io/tx/5Q9rb6ZfV6JftTq24U6jrsPvYJquebtNHSF5RqncnJbjYvVnDz2bEht66hDywdPNRo48hUnC2CSpsELqXsoj77Qb)
