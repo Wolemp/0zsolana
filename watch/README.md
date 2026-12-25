@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:15:11 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:16:00 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:44:51　7SzY1mSjE2i1irK4LR1eqbPcPkdPenncQiMpF1cXpump　creator [CSnQ1SQN…xtbe5](https://solscan.io/account/CSnQ1SQNyJ9nCYiyfqXxPZuVvZ8rzA8NFUZdLubxtbe5)　[署名](https://solscan.io/tx/mQQirchgXrSmvNEuCJWHNavWLxszGav1wnY4pEJw2oQWj3dRqAoGy4sMzWd1mBUPzqLt7JL9kCxfVFUGTi8oCZ4)
+- 2026-12-25T01:44:47　HP7gXPnC6REdurWgM1NswWc35M6GXo7kKmyg61dVpump　creator [26PBLDfG…EuxiM](https://solscan.io/account/26PBLDfGPSp42fKDuNAjirBG2Y4znm7jJzqpuxrEuxiM)　[署名](https://solscan.io/tx/4sHaEzcAepZda2XFMQAKmiWEJPuJbYEPnsSYTV76MYhjwf74M3Ko1ugfCMA9vjQ25GXt5MYB31e2aC8jC3Tzk2QY)
+- 2026-12-25T01:44:44　HMpxzV3awgE8WfpJnE6ZWRfDajwWvjyL4zkqtZAYpump　creator [7x7kwsvp…e56kH](https://solscan.io/account/7x7kwsvpEzDMhTqArMc2rqTUiLV2piEfL4p1uKe56kH)　[署名](https://solscan.io/tx/bawyDfp1Mg6RqEBnz7WR156V4QCs7vjx8aEpRzCym1UBpUCP7PkqqLFCVUsmZQRWdiecnkm6orUs3629xtgENJX)
 - 2026-12-25T01:44:38　XZFX8Y1RUYvRZ7WN4dooF4bbHkJKUQhSHnC75Jgpump　creator [Gj1zNhmP…qe7LQ](https://solscan.io/account/Gj1zNhmPDaHmLm5vc42fbAmFjvQFqwDjVgmwLxvqe7LQ)　[署名](https://solscan.io/tx/22bPsbWBM19X5FGf7dPU3cA6Pwi6AhBP46xfCjPFCv4SCTBssPSBXzD1LSiTE8DZGqVUMeQVMqKaFrRNPfN9xLCY)
 - 2026-12-25T01:44:30　3vvWxpEa9nU5oqEpU7Mrt5AUanvZHG9NQzrR3UEcpump　creator [74SvyEev…ozMN2](https://solscan.io/account/74SvyEevRdSrwpDBkEaUf3S9EYj9C7oaJLVCuNPozMN2)　[署名](https://solscan.io/tx/XPdqFZ23CBKxqyZXcihBrRRryuPNvfj9f1eh8VGYKnYXbet8jmFBYC9pUdogAAJ11ux18MJ1VJGyJm6dp5Smptp)
 - 2026-12-25T01:44:27　4BRprP5hfmrjymiCuZhd9dtbpdBAbrYdJ72caQNbpump　creator [CEC8SGJe…wD2hD](https://solscan.io/account/CEC8SGJea2R4gUrL9C3cCJDa9ChhLie2NmCSFZfwD2hD)　[署名](https://solscan.io/tx/34TdWXgZvM5ypfMVKaXrN4pUtt9ZmrBUX2mtXiK38cNHYWaDbeQA2ddRLFaDuRqF8sehVfd3Jy5JaBpbNdD8CT21)
