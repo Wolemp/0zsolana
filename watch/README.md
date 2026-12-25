@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 16:13:12 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 16:14:07 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T02:35:42　BiPKP3cdjaAU2PrPrwxnnoiwFPJemAbkQN3315XKpump　creator [8aSdQC3W…f4qQt](https://solscan.io/account/8aSdQC3WdU9TxyBWLzeGXG3bQkDvhYv8QYyWQavf4qQt)　[署名](https://solscan.io/tx/4JpJimeyLJs9ie2vBbq4DrEpCCJB8y7KdGPvycLx199bgdLw7sV3Zgs6rLehpqHTx4MjsxAJuUXjcEJc2vsiGAyn)
+- 2026-12-25T02:35:38　C3iLoJu495gsbgfxtLnA28YyUrwZtLgUw4Rc8cEbpump　creator [4goCPY3Y…VnFk5](https://solscan.io/account/4goCPY3YAzBKiFsTpLRDVuvGGvb6ojsNQ9eATUCVnFk5)　[署名](https://solscan.io/tx/3Jcu1j3nXM3Wxtb6KZStzc1WrAZ9gM3rEEJtY24zTdZYyphskwnobfKHTyAAD3qXopxu5UnA6VjPQVHGSB6VUh6o)
+- 2026-12-25T02:35:34　yoBAGBpJXnrfbt7hkFqFgjtnGRdyDhiMTwJeAYapump　creator [AJFATJFd…x59y2](https://solscan.io/account/AJFATJFdvaC3fyC1WkaquG3vHgWRY6yEDqBNb5cx59y2)　[署名](https://solscan.io/tx/4HgMM9mjsRQCp4EERd12sWSx5a5FSYfoPwdJJYP1Yt822hXWQ7tfFdyhxkPQEzVPrWRfejQuMZ1HQrxQWqoLRbh5)
 - 2026-12-25T02:35:25　2tPthzGLzq4xVApBGCT4NBToreWr2hbdEDrD1Bktpump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/36u8SUenkBRA8mssmhQJr4rrdDkA4ZsUHViTpqNUpUGbN52zZHPPyf7Rs1n6kBWJodacu8A85VV3LpupiDpDiNze)
 - 2026-12-25T02:35:24　2GqfmBCS716mniRnm58s1JL8hZt3Yvzi2vpbfR9Apump　creator [6Sbq1xCp…ETiPS](https://solscan.io/account/6Sbq1xCpTyzgjNz6iFgsiAd3ub4uG7dmtNL7QBxETiPS)　[署名](https://solscan.io/tx/4QA3Re9z8JQhqVW96HVCPB6hSEiySnMdHtGQEduwsMQtCkBQYyMR2bRLHgTK1GSiT9DdyH9jdzwCcNxTn4A3CvNa)
 - 2026-12-25T02:35:22　C1QQHjqCNq1F2wPN3pG4eyWitLGVVCs7BerWRFy8pump　creator [GSqcJ7nH…oK37D](https://solscan.io/account/GSqcJ7nHZxckm9VvKfZ7V8rQg9vEuL7YEqaZLThoK37D)　[署名](https://solscan.io/tx/2Sv8VgquvRbmnYiyonJpUCH8ZPXbe3rXGoMuGTfMVYf7v4HCRi79hDkLSJDMNyD2YkFCAyZaugrs3F83J5vmXN9t)
