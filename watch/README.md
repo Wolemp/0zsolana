@@ -1,6 +1,6 @@
 # ZReaL　発行記録と資金移動の続報
 
-2026-12-25 11:53:25 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
+2026-12-25 11:54:15 JST 更新。直近14日間を集計。最終確認時刻は各データ取得時刻に依存する。
 
 [残高差](activity.csv) ｜ [個別の移動](moves.csv) ｜ [追跡先](branches.csv) ｜ [新たなミント](mints.csv) ｜ [12月24日22時までの調査](../2026-12-24/pairs.md)
 
@@ -15,6 +15,9 @@
 
 発行命令の検出と公式認定は別。外部の告知は正確なCA、署名、指定creatorを突き合わせて確認する。画像・銘柄名や共通の交換経路は本人確認にならない。
 
+- 2026-12-25T01:51:40　5FGUTNFFWvF7UHs6aJZuokJnnnK6vEjnALa4HsJRpump　creator [6zEfhPu3…K3qf1](https://solscan.io/account/6zEfhPu3LBwSG2CCDfYomLXGXg4Y1MrGxMNoRrAK3qf1)　[署名](https://solscan.io/tx/FV2mvyz1govgpSnhGKBkjoPVAGBGpyURd97nhbrjU2iXQNTQmYduzEZrAf5xeCfZo7RzFDoH54bUKMe7H7SaTqE)
+- 2026-12-25T01:51:40　4muaAmWMHXhQfkWvKQwRQiEUscpmroWMzeFAQxh1pump　creator [8kh1citf…MefhX](https://solscan.io/account/8kh1citfFeZCYu83xZ7SPu8HhhqU37SxAPBufhVMefhX)　[署名](https://solscan.io/tx/brvSS3SwgmxnA9F7hQHWPSyJW4LmGNrAttGtG2BydzVEaBUVSPL5rikUoKk3tr8fbzJVJtPWhTpf9t9uQW5WixY)
+- 2026-12-25T01:51:37　7BpnHActx6YyaekZuP1NiMi21xEy6UGnVtFU9dsWpump　creator [HbMvk1ux…GbR2Q](https://solscan.io/account/HbMvk1uxGCCMBjK7uMsZPX1bMx3TgjYksXCQSD8GbR2Q)　[署名](https://solscan.io/tx/vL1Coxu1qMjaX1uftQwPQsuSdaUMD45qtSsHb5VdEZZXzrsaB5ZAhYaok8ja5QAGy6M52bSCxEmcVvebwDoeQEu)
 - 2026-12-25T01:51:35　6TeaDVjmfq5ZJp9HNe8Ns5pPnXpt4uTrLf5LwktRpump　creator [6PHbRYph…UkuJV](https://solscan.io/account/6PHbRYphuWdPfiyzKRcxEga3XiUTj7B18ga1vJPUkuJV)　[署名](https://solscan.io/tx/4MRyPqnqsdG2weBydVHvPep7Px3ASN6PmYtxtbFJa2gWq6qtnzWWNdnUZNBYSqKFpLHxdy3sKqYZXoesKyd55S69)
 - 2026-12-25T01:51:31　GhrJcgQhZ2XbzFBFDQopLNWajLn6yk7Xuda5oVUApump　creator [DiU8wjhi…8zDe3](https://solscan.io/account/DiU8wjhiBqgidy12SmWpozcfFsBxNETEYyTgPdT8zDe3)　[署名](https://solscan.io/tx/472tza6v3iNfU1AYXQGDMvdMfwQ6a2T5XUDWDnp2aDXCdgQTwyrH2jutjAMueFPUnrkDx7viFGnEQsoWxXkp1y6o)
 - 2026-12-25T01:51:28　4iriAbDteijinvB1ioyeVNRkAdzg87zoRpWnMebUpump　creator [3FGoZqvF…gdiQa](https://solscan.io/account/3FGoZqvFq1a4Q1r2W1XbCU3dGmcLC2i42DhvHBQgdiQa)　[署名](https://solscan.io/tx/4owAXDPBQm8hHxR8oitmpu7dUJygKUknz3VER3GtScjUt57NUgpcDdp3Vq3geh8v8bdxs8SgML9wrFxoAdMpo75k)
